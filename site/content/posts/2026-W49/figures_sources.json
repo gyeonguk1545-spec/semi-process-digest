@@ -1,0 +1,5 @@
+{
+ "dram3d.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=65900", "license": "직접 작성"},
+ "ecr_pecvd.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=65867", "license": "직접 작성", "note": "Wikimedia Commons 검색(ECR plasma)에서 반도체 공정용 자유 라이선스 그림을 찾지 못해 개념도로 대체"},
+ "hbm_bonding.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=65899", "license": "직접 작성"}
+}

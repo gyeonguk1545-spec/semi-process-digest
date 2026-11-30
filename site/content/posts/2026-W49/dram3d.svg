@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="440" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">D램이 '위로' 가는 두 갈래</text>
+
+  <!-- Panel a -->
+  <text x="20" y="62" font-size="14" font-weight="bold" fill="#333">(a) 수직 게이트(VG/VCT) + 셀·주변회로 웨이퍼 접합</text>
+  <rect x="40" y="80" width="360" height="110" fill="#eef4fb" stroke="#5b7fa6"/>
+  <text x="50" y="98" font-size="12" fill="#2b4a6b">셀 웨이퍼</text>
+  <g fill="#7aa5d6" stroke="#2b4a6b">
+    <rect x="80" y="110" width="22" height="60"/><rect x="140" y="110" width="22" height="60"/>
+    <rect x="200" y="110" width="22" height="60"/><rect x="260" y="110" width="22" height="60"/>
+    <rect x="320" y="110" width="22" height="60"/>
+  </g>
+  <text x="80" y="185" font-size="11" fill="#2b4a6b">채널을 수직으로 세워 셀 면적 축소</text>
+  <rect x="40" y="190" width="360" height="10" fill="#f2c94c" stroke="#b58b00"/>
+  <text x="410" y="199" font-size="11" fill="#8a6a00">접합면</text>
+  <rect x="40" y="200" width="360" height="90" fill="#f4f0e8" stroke="#8c7b5a"/>
+  <text x="50" y="220" font-size="12" fill="#5c4d30">주변회로(페리) 웨이퍼</text>
+  <g fill="#c9b48a" stroke="#5c4d30">
+    <rect x="70" y="240" width="60" height="25"/><rect x="170" y="240" width="60" height="25"/><rect x="270" y="240" width="60" height="25"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="4">
+    <line x1="120" y1="150" x2="120" y2="240"/><line x1="300" y1="150" x2="300" y2="240"/>
+  </g>
+  <text x="50" y="315" font-size="11.5" fill="#333">SK하이닉스: 퓨전 본딩 + 심층 실리콘 관통전극(DSV, 빨강)</text>
+  <text x="50" y="333" font-size="11.5" fill="#333">CXMT: 하이브리드 본딩으로 접합면에서 전극 직접 연결</text>
+  <text x="50" y="351" font-size="11.5" fill="#666">(ISSCC 2027 발표 예정, 디일렉 보도)</text>
+
+  <!-- Panel b -->
+  <text x="450" y="62" font-size="14" font-weight="bold" fill="#333">(b) 3D D램: 셀 자체를 층층이 쌓기</text>
+  <g stroke="#555" stroke-width="0.8">
+    <rect x="470" y="90" width="260" height="14" fill="#b9d3ee"/><rect x="470" y="104" width="260" height="14" fill="#f5d7a1"/>
+    <rect x="470" y="118" width="260" height="14" fill="#b9d3ee"/><rect x="470" y="132" width="260" height="14" fill="#f5d7a1"/>
+    <rect x="470" y="146" width="260" height="14" fill="#b9d3ee"/><rect x="470" y="160" width="260" height="14" fill="#f5d7a1"/>
+    <rect x="470" y="174" width="260" height="14" fill="#b9d3ee"/><rect x="470" y="188" width="260" height="14" fill="#f5d7a1"/>
+  </g>
+  <text x="740" y="115" font-size="11" fill="#2b4a6b">Si</text>
+  <text x="740" y="129" font-size="11" fill="#8a5a00">SiGe</text>
+  <text x="740" y="160" font-size="11" fill="#333">반복 적층</text>
+  <text x="740" y="175" font-size="11" fill="#333">→ 식각</text>
+  <rect x="560" y="85" width="16" height="122" fill="#ffffff" stroke="#c0392b" stroke-dasharray="4 2"/>
+  <text x="512" y="222" font-size="11" fill="#c0392b">깊은 식각: 층수↑ → 난도↑</text>
+
+  <g font-size="12" fill="#333">
+    <text x="470" y="255">기사에 나온 숫자 (SK하이닉스 최강식 DE)</text>
+    <text x="480" y="277">· 10나노급 D램 집적도 ≈ 약 75층</text>
+    <text x="480" y="297">· 첫 제품: 100층부터, 2031년께 상용화 전망</text>
+    <text x="480" y="317">· 200~300층 이상: 전용 장비 필요</text>
+    <text x="480" y="337">· 장기: 다중 적층 + 하이브리드 본딩으로 1000층 이상 검토</text>
+    <text x="480" y="357">· 셀렉터 구조, IGZO 채널(수소 신뢰성 과제)</text>
+  </g>
+  <text x="20" y="420" font-size="11" fill="#777">개념도이며 실제 셀 구조·치수와 다르다. 색은 구분용.</text>
+</svg>

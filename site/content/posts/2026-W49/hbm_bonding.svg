@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">범프로 잇기 vs 맞붙여 잇기 — 하이브리드 본딩</text>
+
+  <!-- a: microbump -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 마이크로범프 + 언더필</text>
+  <rect x="40" y="80" width="300" height="40" fill="#b9d3ee" stroke="#2b4a6b"/>
+  <text x="150" y="105" font-size="12" fill="#2b4a6b">D램 다이</text>
+  <rect x="40" y="120" width="300" height="30" fill="#f3efe0"/>
+  <g fill="#9aa0a6" stroke="#555">
+    <circle cx="80" cy="135" r="11"/><circle cx="140" cy="135" r="11"/><circle cx="200" cy="135" r="11"/><circle cx="260" cy="135" r="11"/><circle cx="320" cy="135" r="11"/>
+  </g>
+  <rect x="40" y="150" width="300" height="40" fill="#b9d3ee" stroke="#2b4a6b"/>
+  <text x="150" y="175" font-size="12" fill="#2b4a6b">D램 다이</text>
+  <text x="350" y="139" font-size="11" fill="#7a6a3a">범프+언더필 틈</text>
+  <text x="40" y="215" font-size="11.5" fill="#333">(배경) 틈이 두께·열저항을 늘리고 범프 간격이 피치를 제한</text>
+
+  <!-- b: hybrid -->
+  <text x="470" y="62" font-size="14" font-weight="bold" fill="#333">(b) 하이브리드 본딩</text>
+  <rect x="480" y="80" width="300" height="50" fill="#b9d3ee" stroke="#2b4a6b"/>
+  <text x="590" y="105" font-size="12" fill="#2b4a6b">상부 다이/웨이퍼</text>
+  <rect x="480" y="130" width="300" height="50" fill="#b9d3ee" stroke="#2b4a6b"/>
+  <text x="590" y="165" font-size="12" fill="#2b4a6b">하부 다이/웨이퍼</text>
+  <g fill="#d68a3c" stroke="#8a4f12">
+    <rect x="510" y="118" width="18" height="24"/><rect x="560" y="118" width="18" height="24"/><rect x="610" y="118" width="18" height="24"/>
+    <rect x="660" y="118" width="18" height="24"/><rect x="710" y="118" width="18" height="24"/>
+  </g>
+  <line x1="480" y1="130" x2="780" y2="130" stroke="#2b4a6b" stroke-dasharray="3 3"/>
+  <text x="790" y="128" font-size="11" fill="#8a4f12">Cu–Cu</text>
+  <text x="790" y="143" font-size="11" fill="#2b4a6b">+ 절연막</text>
+  <text x="480" y="205" font-size="11.5" fill="#333">(배경) 절연막끼리 붙인 뒤 열처리로 구리 패드를 직접 접합</text>
+
+  <!-- c: news -->
+  <rect x="20" y="240" width="820" height="150" fill="#fbfaf4" stroke="#ddd"/>
+  <text x="35" y="265" font-size="13.5" font-weight="bold" fill="#333">ISSCC 2027 메모리 세션에 나온 본딩 (디일렉 보도)</text>
+  <g font-size="12" fill="#333">
+    <text x="35" y="290">· 화웨이 맞춤형 HBM(cHBM): 메모리 컨트롤러를 HBM에 통합, 5층 웨이퍼 하이브리드 본딩</text>
+    <text x="35" y="312">· 삼성전자 HBM4E: 48GB, 핀당 17Gb/s (HBM4는 12단 36GB, 11.7Gb/s)</text>
+    <text x="35" y="334">· CXMT 32Gb DDR5: 하이브리드 본딩 / SK하이닉스 16Gb DDR5: 퓨전 본딩 + DSV</text>
+    <text x="35" y="356">· 삼성전자 500단급 1.5Tb 낸드: 웨이퍼 본딩</text>
+    <text x="35" y="378" fill="#777">개념도이며 각 사 실제 구조가 아니다.</text>
+  </g>
+</svg>

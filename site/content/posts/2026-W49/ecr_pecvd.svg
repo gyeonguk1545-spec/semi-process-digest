@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">CCP와 ECR 플라즈마, 그리고 비정질탄소 하드마스크가 쓰이는 자리</text>
+
+  <!-- CCP -->
+  <text x="40" y="62" font-size="14" font-weight="bold" fill="#333">(a) 용량 결합 플라즈마(CCP)</text>
+  <rect x="40" y="75" width="230" height="200" fill="#f7f7f7" stroke="#888"/>
+  <rect x="60" y="95" width="190" height="12" fill="#999"/>
+  <text x="100" y="90" font-size="11" fill="#444">상부 전극 (RF 인가)</text>
+  <rect x="60" y="115" width="190" height="90" fill="#e9d7f5" opacity="0.8"/>
+  <text x="115" y="165" font-size="12" fill="#6a3d8f">플라즈마</text>
+  <rect x="80" y="215" width="150" height="8" fill="#5b7fa6"/>
+  <rect x="60" y="223" width="190" height="14" fill="#999"/>
+  <text x="95" y="255" font-size="11" fill="#444">하부 전극 + 웨이퍼</text>
+  <text x="40" y="295" font-size="11.5" fill="#333">평행판 사이 고주파 전력으로 방전</text>
+
+  <!-- ECR -->
+  <text x="320" y="62" font-size="14" font-weight="bold" fill="#333">(b) 전자 사이클로트론 공명(ECR)</text>
+  <rect x="400" y="72" width="60" height="30" fill="#f2c94c" stroke="#b58b00"/>
+  <text x="408" y="92" font-size="11" fill="#5c4400">마이크로파</text>
+  <rect x="360" y="102" width="140" height="110" fill="#f7f7f7" stroke="#888"/>
+  <g fill="#c0392b" opacity="0.85">
+    <rect x="335" y="110" width="20" height="30"/><rect x="505" y="110" width="20" height="30"/>
+    <rect x="335" y="150" width="20" height="30"/><rect x="505" y="150" width="20" height="30"/>
+  </g>
+  <text x="528" y="135" font-size="11" fill="#c0392b">자석 코일</text>
+  <ellipse cx="430" cy="150" rx="62" ry="12" fill="none" stroke="#6a3d8f" stroke-dasharray="5 3"/>
+  <text x="530" y="160" font-size="11" fill="#6a3d8f">공명 영역</text>
+  <rect x="362" y="125" width="136" height="85" fill="#e9d7f5" opacity="0.6"/>
+  <path d="M380 212 L360 240 L500 240 L480 212 Z" fill="#f2ecf8" stroke="#888"/>
+  <rect x="380" y="245" width="100" height="8" fill="#5b7fa6"/>
+  <text x="375" y="270" font-size="11" fill="#444">웨이퍼 (하류 쪽)</text>
+  <text x="320" y="295" font-size="11.5" fill="#333">자기장 속 전자의 회전과 마이크로파가 공명</text>
+  <text x="320" y="312" font-size="11.5" fill="#333">→ 낮은 압력에서도 고밀도 플라즈마 (ISTE 설명)</text>
+
+  <!-- process flow -->
+  <text x="620" y="62" font-size="14" font-weight="bold" fill="#333">(c) 하드마스크 공정 흐름</text>
+  <g font-size="12" fill="#222">
+    <rect x="620" y="75" width="220" height="30" rx="5" fill="#eef4fb" stroke="#5b7fa6"/><text x="632" y="95">① 비정질탄소막(ACL) 증착</text>
+    <rect x="620" y="115" width="220" height="30" rx="5" fill="#fff" stroke="#999"/><text x="632" y="135">② 위에 PR 도포·노광·현상</text>
+    <rect x="620" y="155" width="220" height="30" rx="5" fill="#fff" stroke="#999"/><text x="632" y="175">③ 패턴을 ACL로 옮겨 식각</text>
+    <rect x="620" y="195" width="220" height="30" rx="5" fill="#fff" stroke="#999"/><text x="632" y="215">④ ACL을 마스크로 하부막 식각</text>
+    <rect x="620" y="235" width="220" height="30" rx="5" fill="#fff" stroke="#999"/><text x="632" y="255">⑤ 산소 애싱으로 ACL 제거</text>
+  </g>
+  <g stroke="#777" fill="none"><path d="M730 105 v10 M730 145 v10 M730 185 v10 M730 225 v10"/></g>
+
+  <rect x="20" y="340" width="820" height="100" fill="#fbfaf4" stroke="#ddd"/>
+  <g font-size="12" fill="#333">
+    <text x="35" y="362">기사: ISTE, 'ECR 플라즈마 기반 비정질탄소 박막 증착용 차세대 양산 장비' 국책 선정 — 300mm급, 10나노 이하 공정 겨냥</text>
+    <text x="35" y="384">목표 막 특성: 고선택비 · 고밀도 · 고투명 / 공동 연구: 프랑스 CNRS 산하 LPSC, 대전대 / 목표: 2029년까지 납품</text>
+    <text x="35" y="406">(배경) 고선택비 = 식각에서 덜 깎여 얇게도 버팀, 고투명 = 아래 정렬 마크를 광학으로 읽기 쉬움</text>
+    <text x="35" y="428" fill="#777">개념도이며 실제 ISTE 장비 구조가 아니다. (c)는 일반적인 하드마스크 흐름.</text>
+  </g>
+</svg>
