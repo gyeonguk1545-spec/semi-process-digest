@@ -1,0 +1,29 @@
+{
+ "stack_cell.png": {
+  "title": "File:DRAM-Zelle (stack).svg",
+  "artist": "Cepheiden (Wikimedia Commons)",
+  "license": "CC BY-SA 2.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:DRAM-Zelle_(stack).svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DRAM-Zelle_%28stack%29.svg",
+  "desc": "Cross-section of a stacked-capacitor DRAM cell (German labels). Used unmodified as a 960 px PNG rendering from Commons."
+ },
+ "retention.png": {
+  "title": "File:Discharge storage capacitor DRAM Retention time.svg",
+  "artist": "Shiny-bit (Wikimedia Commons)",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Discharge_storage_capacitor_DRAM_Retention_time.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Discharge_storage_capacitor_DRAM_Retention_time.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Discharge_storage_capacitor_DRAM_Retention_time.svg",
+  "desc": "Leakage discharge of a DRAM storage capacitor and retention time. Used unmodified as a 960 px PNG rendering from Commons."
+ },
+ "hbm_schematic.png": {
+  "title": "File:High Bandwidth Memory schematic.svg",
+  "artist": "ScotXW (Wikimedia Commons)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Bandwidth_Memory_schematic.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/High_Bandwidth_Memory_schematic.svg",
+  "desc": "Schematic of an HBM stack beside a GPU on a silicon interposer (first-generation numbers). Used unmodified as a 960 px PNG rendering from Commons."
+ }
+}

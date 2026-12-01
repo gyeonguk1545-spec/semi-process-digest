@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="400" fill="#ffffff"/>
+  <!-- (a) 6F2 -->
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">(a) 6F² 셀</text>
+  <g transform="translate(40,70)">
+    <!-- grid 1 F = 50 px; 3F x 2F -->
+    <rect x="0" y="0" width="150" height="100" fill="#dbe8f7" stroke="#1f5fa8" stroke-width="2.5"/>
+    <g stroke="#9bb7da" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="50" y1="0" x2="50" y2="100"/><line x1="100" y1="0" x2="100" y2="100"/><line x1="0" y1="50" x2="150" y2="50"/>
+    </g>
+    <text x="55" y="122" font-size="13" fill="#222">가로 3F</text>
+    <text x="158" y="55" font-size="13" fill="#222">세로 2F</text>
+    <text x="0" y="150" font-size="13" fill="#444">셀 면적 = 3F × 2F = 6F²</text>
+    <text x="0" y="170" font-size="13" fill="#444">평면(매립) 트랜지스터가 옆으로 누움</text>
+    <text x="0" y="190" font-size="13" fill="#444">→ 현재 양산 D램의 주류</text>
+  </g>
+  <!-- (b) 4F2 -->
+  <text x="290" y="30" font-size="17" font-weight="bold" fill="#222">(b) 4F² 셀</text>
+  <g transform="translate(310,70)">
+    <rect x="0" y="0" width="100" height="100" fill="#fde7d4" stroke="#e67e22" stroke-width="2.5"/>
+    <g stroke="#efb98a" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="50" y1="0" x2="50" y2="100"/><line x1="0" y1="50" x2="100" y2="50"/>
+    </g>
+    <text x="28" y="122" font-size="13" fill="#222">가로 2F</text>
+    <text x="108" y="55" font-size="13" fill="#222">세로 2F</text>
+    <text x="0" y="150" font-size="13" fill="#444">셀 면적 = 2F × 2F = 4F²</text>
+    <text x="0" y="170" font-size="13" fill="#444">교차점 하나에 셀 하나</text>
+    <text x="0" y="190" font-size="13" fill="#444">→ 같은 F에서 6F²보다 1.5배 조밀</text>
+    <text x="0" y="210" font-size="13" fill="#444">→ 트랜지스터를 세워야 가능</text>
+  </g>
+  <!-- (c) VCT cross-section -->
+  <text x="560" y="30" font-size="17" font-weight="bold" fill="#222">(c) 수직 채널 트랜지스터 (VCT/VG)</text>
+  <g transform="translate(590,50)">
+    <!-- capacitor on top -->
+    <rect x="70" y="0" width="60" height="70" rx="6" fill="#e8daef" stroke="#8e44ad" stroke-width="2"/>
+    <text x="140" y="30" font-size="13" fill="#8e44ad">셀 커패시터</text>
+    <text x="140" y="48" font-size="13" fill="#8e44ad">(위)</text>
+    <!-- top contact -->
+    <rect x="82" y="70" width="36" height="16" fill="#aab7c4"/>
+    <!-- pillar channel -->
+    <rect x="82" y="86" width="36" height="140" fill="#cfd8dc" stroke="#555" stroke-width="1.5"/>
+    <text x="88" y="160" font-size="12" fill="#222" transform="rotate(-90 100 156)">채널(세로)</text>
+    <!-- gate oxide + word lines on both sides -->
+    <rect x="70" y="110" width="12" height="90" fill="#c0392b"/>
+    <rect x="118" y="110" width="12" height="90" fill="#c0392b"/>
+    <text x="140" y="150" font-size="13" fill="#c0392b">워드라인(게이트)</text>
+    <text x="140" y="168" font-size="13" fill="#c0392b">기둥 옆면을 감쌈</text>
+    <!-- bit line buried -->
+    <rect x="20" y="226" width="160" height="22" fill="#1f5fa8"/>
+    <text x="40" y="242" font-size="13" fill="#ffffff">매립 비트라인 (아래)</text>
+    <!-- current arrow -->
+    <line x1="40" y1="200" x2="40" y2="100" stroke="#27ae60" stroke-width="2.5"/>
+    <polygon points="34,104 46,104 40,92" fill="#27ae60"/>
+    <text x="-30" y="290" font-size="13" fill="#444">전류가 위아래로 흐른다 → 게이트 길이를</text>
+    <text x="-30" y="308" font-size="13" fill="#444">높이로 확보하면서 바닥 면적은 4F²에 맞춤</text>
+    <text x="-30" y="326" font-size="13" fill="#444">난제: 매립 BL 저항, 기둥 사이 간섭, 플로팅 바디</text>
+  </g>
+  <text x="20" y="390" font-size="12" fill="#777">F = 그 공정의 최소 선폭(피처 크기). 그림은 개념도이며 실제 배치·비율과 다르다.</text>
+</svg>

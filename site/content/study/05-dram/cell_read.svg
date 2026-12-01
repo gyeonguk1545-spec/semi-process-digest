@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="420" fill="#ffffff"/>
+  <!-- (a) 1T1C cell -->
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">(a) 1T1C 셀</text>
+  <!-- bit line -->
+  <line x1="90" y1="60" x2="90" y2="390" stroke="#1f5fa8" stroke-width="4"/>
+  <text x="60" y="56" font-size="14" fill="#1f5fa8" font-weight="bold">비트라인(BL)</text>
+  <!-- word line -->
+  <line x1="40" y1="120" x2="380" y2="120" stroke="#c0392b" stroke-width="4"/>
+  <text x="300" y="110" font-size="14" fill="#c0392b" font-weight="bold">워드라인(WL)</text>
+  <!-- transistor: drain from BL horizontal -->
+  <line x1="90" y1="200" x2="150" y2="200" stroke="#222" stroke-width="2.5"/>
+  <line x1="150" y1="200" x2="150" y2="230" stroke="#222" stroke-width="2.5"/>
+  <!-- channel -->
+  <line x1="150" y1="230" x2="230" y2="230" stroke="#222" stroke-width="4"/>
+  <!-- gate -->
+  <line x1="150" y1="216" x2="230" y2="216" stroke="#222" stroke-width="3"/>
+  <line x1="190" y1="216" x2="190" y2="120" stroke="#c0392b" stroke-width="2.5"/>
+  <circle cx="190" cy="120" r="5" fill="#c0392b"/>
+  <circle cx="90" cy="200" r="5" fill="#1f5fa8"/>
+  <line x1="230" y1="230" x2="230" y2="200" stroke="#222" stroke-width="2.5"/>
+  <line x1="230" y1="200" x2="290" y2="200" stroke="#222" stroke-width="2.5"/>
+  <text x="152" y="258" font-size="13" fill="#444">셀 트랜지스터 (nMOS)</text>
+  <!-- capacitor -->
+  <line x1="290" y1="200" x2="290" y2="280" stroke="#222" stroke-width="2.5"/>
+  <line x1="262" y1="280" x2="318" y2="280" stroke="#222" stroke-width="4"/>
+  <line x1="262" y1="294" x2="318" y2="294" stroke="#222" stroke-width="4"/>
+  <line x1="290" y1="294" x2="290" y2="340" stroke="#222" stroke-width="2.5"/>
+  <line x1="270" y1="340" x2="310" y2="340" stroke="#222" stroke-width="2.5"/>
+  <text x="326" y="286" font-size="13" fill="#444">셀 커패시터 C_s</text>
+  <text x="326" y="304" font-size="13" fill="#444">(전하 있음=1, 없음=0)</text>
+  <text x="320" y="345" font-size="13" fill="#444">플레이트 (보통 V_DD/2)</text>
+  <!-- bit line parasitic capacitance -->
+  <line x1="90" y1="330" x2="120" y2="330" stroke="#888" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="120" y1="318" x2="120" y2="342" stroke="#888" stroke-width="3"/>
+  <line x1="130" y1="318" x2="130" y2="342" stroke="#888" stroke-width="3"/>
+  <text x="40" y="398" font-size="12" fill="#666">BL 기생 용량 C_BL (C_s의 수 배)</text>
+  <!-- divider -->
+  <line x1="440" y1="20" x2="440" y2="400" stroke="#ddd" stroke-width="1.5"/>
+  <!-- (b) read waveform -->
+  <text x="460" y="30" font-size="17" font-weight="bold" fill="#222">(b) 읽기: 전하 공유 → 감지 증폭</text>
+  <line x1="490" y1="370" x2="840" y2="370" stroke="#222" stroke-width="1.5"/>
+  <line x1="490" y1="370" x2="490" y2="60" stroke="#222" stroke-width="1.5"/>
+  <text x="815" y="392" font-size="13" fill="#222">시간</text>
+  <text x="455" y="88" font-size="13" fill="#222">V_DD</text>
+  <text x="440" y="224" font-size="13" fill="#222">V_DD/2</text>
+  <text x="470" y="374" font-size="13" fill="#222">0</text>
+  <line x1="490" y1="84" x2="840" y2="84" stroke="#eee" stroke-width="1"/>
+  <line x1="490" y1="220" x2="840" y2="220" stroke="#eee" stroke-width="1"/>
+  <!-- phase markers -->
+  <line x1="580" y1="60" x2="580" y2="370" stroke="#bbb" stroke-dasharray="4 4"/>
+  <line x1="680" y1="60" x2="680" y2="370" stroke="#bbb" stroke-dasharray="4 4"/>
+  <text x="500" y="56" font-size="12" fill="#555">① 프리차지</text>
+  <text x="588" y="56" font-size="12" fill="#555">② WL 켬</text>
+  <text x="690" y="56" font-size="12" fill="#555">③ 센스앰프 켬</text>
+  <!-- BL (stored 1) -->
+  <polyline points="490,220 580,220 600,200 680,200 720,92 840,84" fill="none" stroke="#1f5fa8" stroke-width="3"/>
+  <!-- BLB -->
+  <polyline points="490,220 680,220 720,355 840,368" fill="none" stroke="#e67e22" stroke-width="3"/>
+  <text x="760" y="110" font-size="13" fill="#1f5fa8" font-weight="bold">BL ('1' 저장 셀)</text>
+  <text x="740" y="352" font-size="13" fill="#e67e22" font-weight="bold">BL바 (기준)</text>
+  <!-- delta V annotation -->
+  <line x1="640" y1="200" x2="640" y2="220" stroke="#222" stroke-width="1.2"/>
+  <text x="500" y="250" font-size="13" fill="#222">ΔV (수십~백여 mV)</text>
+  <text x="500" y="300" font-size="12" fill="#555">ΔV ≈ (V_DD/2)·C_s/(C_s+C_BL)</text>
+  <text x="735" y="180" font-size="12" fill="#555">증폭 후 셀에 다시 씀</text>
+  <text x="735" y="196" font-size="12" fill="#555">(파괴적 읽기 → 복원)</text>
+</svg>
