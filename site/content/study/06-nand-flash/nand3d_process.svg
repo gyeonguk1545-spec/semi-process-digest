@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="440" fill="#ffffff"/>
+  <!-- (a) stack + channel hole -->
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#222">(a) 몰드 적층 → 채널 홀 식각 → 게이트 교체</text>
+  <g transform="translate(30,50)">
+    <!-- step 1 -->
+    <text x="0" y="0" font-size="13" fill="#333">① 산화막/질화막 교대 적층</text>
+    <g transform="translate(0,12)">
+      <rect x="0" y="0" width="150" height="200" fill="#ffffff" stroke="#555"/>
+      <g>
+        <rect x="0" y="0" width="150" height="20" fill="#dbeafe"/><rect x="0" y="20" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="40" width="150" height="20" fill="#dbeafe"/><rect x="0" y="60" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="80" width="150" height="20" fill="#dbeafe"/><rect x="0" y="100" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="120" width="150" height="20" fill="#dbeafe"/><rect x="0" y="140" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="160" width="150" height="20" fill="#dbeafe"/><rect x="0" y="180" width="150" height="20" fill="#fde68a"/>
+      </g>
+      <rect x="0" y="200" width="150" height="16" fill="#9ca3af"/>
+      <text x="75" y="212" font-size="11" text-anchor="middle" fill="#fff">하부(소스/기판)</text>
+    </g>
+    <!-- step 2 -->
+    <text x="190" y="0" font-size="13" fill="#333">② 채널 홀 식각 + 막 채우기</text>
+    <g transform="translate(190,12)">
+      <g>
+        <rect x="0" y="0" width="150" height="20" fill="#dbeafe"/><rect x="0" y="20" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="40" width="150" height="20" fill="#dbeafe"/><rect x="0" y="60" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="80" width="150" height="20" fill="#dbeafe"/><rect x="0" y="100" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="120" width="150" height="20" fill="#dbeafe"/><rect x="0" y="140" width="150" height="20" fill="#fde68a"/>
+        <rect x="0" y="160" width="150" height="20" fill="#dbeafe"/><rect x="0" y="180" width="150" height="20" fill="#fde68a"/>
+      </g>
+      <rect x="0" y="200" width="150" height="16" fill="#9ca3af"/>
+      <!-- tapered hole -->
+      <polygon points="55,0 95,0 88,200 62,200" fill="#f0abfc" stroke="#555"/>
+      <polygon points="63,0 87,0 82,200 68,200" fill="#fb923c"/>
+      <polygon points="69,0 81,0 78,200 72,200" fill="#e5e7eb"/>
+      <rect x="0" y="0" width="150" height="216" fill="none" stroke="#555"/>
+      <text x="75" y="236" font-size="11" text-anchor="middle" fill="#444">위는 넓고 아래는 좁은 테이퍼</text>
+    </g>
+    <!-- step 3 -->
+    <text x="380" y="0" font-size="13" fill="#333">③ 질화막 제거 → 금속(W) 워드라인</text>
+    <g transform="translate(380,12)">
+      <g>
+        <rect x="0" y="0" width="150" height="20" fill="#dbeafe"/><rect x="0" y="20" width="150" height="20" fill="#4b5563"/>
+        <rect x="0" y="40" width="150" height="20" fill="#dbeafe"/><rect x="0" y="60" width="150" height="20" fill="#4b5563"/>
+        <rect x="0" y="80" width="150" height="20" fill="#dbeafe"/><rect x="0" y="100" width="150" height="20" fill="#4b5563"/>
+        <rect x="0" y="120" width="150" height="20" fill="#dbeafe"/><rect x="0" y="140" width="150" height="20" fill="#4b5563"/>
+        <rect x="0" y="160" width="150" height="20" fill="#dbeafe"/><rect x="0" y="180" width="150" height="20" fill="#4b5563"/>
+      </g>
+      <rect x="0" y="200" width="150" height="16" fill="#9ca3af"/>
+      <polygon points="55,0 95,0 88,200 62,200" fill="#f0abfc" stroke="#555"/>
+      <polygon points="63,0 87,0 82,200 68,200" fill="#fb923c"/>
+      <polygon points="69,0 81,0 78,200 72,200" fill="#e5e7eb"/>
+      <rect x="0" y="0" width="150" height="216" fill="none" stroke="#555"/>
+    </g>
+    <!-- legend -->
+    <g transform="translate(0,262)" font-size="12" fill="#333">
+      <rect x="0" y="0" width="14" height="14" fill="#dbeafe" stroke="#888"/><text x="20" y="12">산화막(층간 절연)</text>
+      <rect x="130" y="0" width="14" height="14" fill="#fde68a" stroke="#888"/><text x="150" y="12">질화막(희생층)</text>
+      <rect x="250" y="0" width="14" height="14" fill="#4b5563"/><text x="270" y="12">텅스텐 워드라인</text>
+      <rect x="0" y="22" width="14" height="14" fill="#f0abfc" stroke="#888"/><text x="20" y="34">블로킹 산화막·전하 트랩 질화막·터널 산화막</text>
+      <rect x="300" y="22" width="14" height="14" fill="#fb923c"/><text x="320" y="34">폴리Si 채널</text>
+      <rect x="410" y="22" width="14" height="14" fill="#e5e7eb" stroke="#888"/><text x="430" y="34">코어 절연막</text>
+    </g>
+  </g>
+  <!-- (b) CMOS placement -->
+  <line x1="600" y1="40" x2="600" y2="420" stroke="#ccc" stroke-dasharray="4 4"/>
+  <text x="615" y="28" font-size="16" font-weight="bold" fill="#222">(b) 주변회로(CMOS) 배치</text>
+  <g transform="translate(620,55)" font-size="12">
+    <text x="0" y="0" fill="#333">옆에 두기 (초기)</text>
+    <rect x="0" y="10" width="140" height="40" fill="#fde68a" stroke="#555"/><text x="70" y="35" text-anchor="middle">셀 어레이</text>
+    <rect x="142" y="10" width="60" height="40" fill="#bbf7d0" stroke="#555"/><text x="172" y="35" text-anchor="middle">CMOS</text>
+    <rect x="0" y="50" width="202" height="10" fill="#9ca3af"/>
+
+    <text x="0" y="98" fill="#333">아래 두기 (CMOS 하부 배치)</text>
+    <rect x="0" y="108" width="202" height="40" fill="#fde68a" stroke="#555"/><text x="101" y="133" text-anchor="middle">셀 어레이</text>
+    <rect x="0" y="148" width="202" height="26" fill="#bbf7d0" stroke="#555"/><text x="101" y="166" text-anchor="middle">CMOS</text>
+    <rect x="0" y="174" width="202" height="10" fill="#9ca3af"/>
+    <text x="0" y="200" fill="#555" font-size="11">한 웨이퍼에서 CMOS 먼저 → 셀이 받는 열이 CMOS에도</text>
+
+    <text x="0" y="236" fill="#333">따로 만들어 붙이기 (웨이퍼 본딩)</text>
+    <rect x="0" y="246" width="202" height="10" fill="#9ca3af"/>
+    <rect x="0" y="256" width="202" height="36" fill="#fde68a" stroke="#555"/><text x="101" y="279" text-anchor="middle">셀 웨이퍼 (뒤집음)</text>
+    <line x1="0" y1="295" x2="202" y2="295" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 3"/>
+    <rect x="0" y="298" width="202" height="26" fill="#bbf7d0" stroke="#555"/><text x="101" y="316" text-anchor="middle">CMOS 웨이퍼</text>
+    <rect x="0" y="324" width="202" height="10" fill="#9ca3af"/>
+    <text x="0" y="352" fill="#dc2626" font-size="11">접합면(Cu–Cu 연결)</text>
+  </g>
+</svg>

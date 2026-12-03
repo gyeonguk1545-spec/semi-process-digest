@@ -1,0 +1,38 @@
+{
+ "fg_cell.png": {
+  "title": "File:Floating gate transistor-en.svg",
+  "artist": "Д.Ильин, English text by Wdwd (Wikimedia Commons)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Floating_gate_transistor-en.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Floating_gate_transistor-en.svg",
+  "desc": "Sectional view of a floating gate transistor. Used unmodified as a 960 px PNG rendering from Commons."
+ },
+ "nand_string.png": {
+  "title": "File:Nand flash structure.svg",
+  "artist": "Cyferz at English Wikipedia (Wikimedia Commons)",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Nand_flash_structure.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Nand_flash_structure.svg",
+  "desc": "Wiring and structure of NAND flash cells. Used unmodified as a 960 px PNG rendering from Commons."
+ },
+ "vt_levels.png": {
+  "title": "File:NAND levels.png",
+  "artist": "David Gianluigi Refaldi (Wikimedia Commons)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NAND_levels.png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/NAND_levels.png",
+  "desc": "Threshold-voltage distributions of SLC, MLC and TLC NAND. Used unmodified as a 960 px rendering from Commons."
+ },
+ "nand_vertical.png": {
+  "title": "File:NAND vertical.png",
+  "artist": "David Gianluigi Refaldi (Wikimedia Commons)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NAND_vertical.png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/NAND_vertical.png",
+  "desc": "Scheme of a 3D NAND cell: pillar cross-section and full vertical string. Used unmodified as a 960 px rendering from Commons."
+ }
+}
