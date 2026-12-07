@@ -1,0 +1,26 @@
+{
+ "highna.svg": {"source": "직접 작성", "based_on": "https://research.ibm.com/blog/first-light-brings-high-na-euv-research-to-albany", "license": "직접 작성", "note": "레일리 식·필드 치수는 일반 배경 지식"},
+ "highna_contrast.png": {
+  "title": "File:High-NA EUV.png",
+  "artist": "Guiding light",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:High-NA_EUV.png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/High-NA_EUV.png",
+  "desc": "Illumination tuned for tightest pitch: H-V asymmetry from telecentricity, degraded contrast at other pitches. Ref.: Proc. SPIE 8522, 852211 (2012).",
+  "downloaded": true
+ },
+ "interconnect.svg": {"source": "직접 작성", "based_on": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors", "license": "직접 작성"},
+ "package.svg": {"source": "직접 작성", "based_on": ["https://www.thelec.kr/news/articleView.html?idxno=66414", "https://www.thelec.kr/news/articleView.html?idxno=66378"], "license": "직접 작성", "note": "기사 사진(CoWoS-L 구조도 등)은 쓰지 않고 내용 기반으로 다시 그림"},
+ "interposer.jpg": {
+  "title": "File:AMD@14nm@GCN 5th gen@Vega10@Radeon RX Vega 64@ES-Sample@ DSCx1 interposer closeup.jpg",
+  "artist": "FritzchensFritz",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:AMD@14nm@GCN_5th_gen@Vega10@Radeon_RX_Vega_64@ES-Sample@_DSCx1_interposer_closeup.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AMD%4014nm%40GCN_5th_gen%40Vega10%40Radeon_RX_Vega_64%40ES-Sample%40_DSCx1_interposer_closeup.jpg",
+  "desc": "Vega 10 Interposer (가로 1200px 로 축소)",
+  "downloaded": true
+ },
+ "tags.svg": {"source": "직접 작성 (collector/week_input.py 자동 생성)", "license": "직접 작성"}
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">커지는 AI 패키지 — 어떻게 잇고, 어디서 만들까</text>
+
+  <!-- (a) interposer -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 실리콘 인터포저 방식 (2.5D)</text>
+  <rect x="40" y="200" width="380" height="30" fill="#cfe3c9" stroke="#3d7a3a"/>
+  <text x="230" y="220" font-size="12" fill="#3d7a3a" text-anchor="middle">패키지 기판</text>
+  <rect x="60" y="165" width="340" height="30" fill="#d8d8e8" stroke="#555"/>
+  <text x="230" y="185" font-size="12" fill="#333" text-anchor="middle">실리콘 인터포저 (칩 전체를 받치는 넓은 판)</text>
+  <rect x="70" y="105" width="55" height="55" fill="#b9d3ee" stroke="#2b4a6b"/><text x="97" y="137" font-size="11" fill="#2b4a6b" text-anchor="middle">HBM</text>
+  <rect x="140" y="95" width="180" height="65" fill="#f3c4a3" stroke="#c0622a"/><text x="230" y="132" font-size="12" fill="#a04a1a" text-anchor="middle">GPU / 연산 칩</text>
+  <rect x="335" y="105" width="55" height="55" fill="#b9d3ee" stroke="#2b4a6b"/><text x="362" y="137" font-size="11" fill="#2b4a6b" text-anchor="middle">HBM</text>
+  <text x="40" y="255" font-size="11.5" fill="#333">인터포저 면적이 커질수록 웨이퍼 한 장당 나오는 수↓,</text>
+  <text x="40" y="272" font-size="11.5" fill="#333">레티클보다 크면 여러 번 나눠 찍고 이어야 함</text>
+
+  <!-- (b) bridge -->
+  <text x="460" y="62" font-size="14" font-weight="bold" fill="#333">(b) 기판 속 실리콘 브리지 방식 (EMIB)</text>
+  <rect x="460" y="165" width="380" height="65" fill="#cfe3c9" stroke="#3d7a3a"/>
+  <text x="650" y="220" font-size="12" fill="#3d7a3a" text-anchor="middle">패키지 기판</text>
+  <rect x="520" y="166" width="55" height="16" fill="#d8d8e8" stroke="#555"/>
+  <rect x="725" y="166" width="55" height="16" fill="#d8d8e8" stroke="#555"/>
+  <text x="547" y="199" font-size="10.5" fill="#333" text-anchor="middle">브리지</text>
+  <text x="752" y="199" font-size="10.5" fill="#333" text-anchor="middle">브리지</text>
+  <rect x="480" y="105" width="65" height="55" fill="#b9d3ee" stroke="#2b4a6b"/><text x="512" y="137" font-size="11" fill="#2b4a6b" text-anchor="middle">HBM</text>
+  <rect x="555" y="95" width="190" height="65" fill="#f3c4a3" stroke="#c0622a"/><text x="650" y="132" font-size="12" fill="#a04a1a" text-anchor="middle">연산 칩</text>
+  <rect x="755" y="105" width="65" height="55" fill="#b9d3ee" stroke="#2b4a6b"/><text x="787" y="137" font-size="11" fill="#2b4a6b" text-anchor="middle">HBM</text>
+  <text x="460" y="255" font-size="11.5" fill="#333">칩이 맞닿는 가장자리에만 작은 실리콘 조각을 묻음</text>
+  <text x="460" y="272" font-size="11.5" fill="#333">→ 패키지 대형화·원가에 유리(인텔 설명), 기판 수율이 관건</text>
+
+  <!-- (c) wafer vs panel -->
+  <text x="30" y="310" font-size="14" font-weight="bold" fill="#333">(c) 원형 웨이퍼 vs 사각 패널 (PLP) — 큰 사각형을 몇 개 담을 수 있나</text>
+  <circle cx="160" cy="385" r="70" fill="#eef0f4" stroke="#555"/>
+  <g fill="#f3c4a3" stroke="#c0622a">
+    <rect x="113" y="338" width="44" height="44"/><rect x="163" y="338" width="44" height="44"/>
+    <rect x="113" y="388" width="44" height="44"/><rect x="163" y="388" width="44" height="44"/>
+  </g>
+  <text x="160" y="465" font-size="11.5" fill="#333" text-anchor="middle">300 mm 웨이퍼: 가장자리 낭비 큼</text>
+  <rect x="330" y="315" width="140" height="140" fill="#eef0f4" stroke="#555"/>
+  <g fill="#f3c4a3" stroke="#c0622a">
+    <rect x="336" y="321" width="41" height="41"/><rect x="380" y="321" width="41" height="41"/><rect x="424" y="321" width="41" height="41"/>
+    <rect x="336" y="365" width="41" height="41"/><rect x="380" y="365" width="41" height="41"/><rect x="424" y="365" width="41" height="41"/>
+    <rect x="336" y="409" width="41" height="41"/><rect x="380" y="409" width="41" height="41"/><rect x="424" y="409" width="41" height="41"/>
+  </g>
+  <text x="400" y="465" font-size="11.5" fill="#333" text-anchor="middle">310 × 310 mm 패널 (TSMC 시험)</text>
+  <rect x="520" y="320" width="320" height="130" rx="8" fill="#fff7ef" stroke="#c0622a"/>
+  <text x="535" y="345" font-size="12.5" fill="#333">PLP 과제 (기사)</text>
+  <text x="535" y="370" font-size="12" fill="#333">· 패널 규격 표준이 아직 없음</text>
+  <text x="535" y="393" font-size="12" fill="#333">· 패널이 클수록 노광 초점·정렬 유지가 어려움</text>
+  <text x="535" y="416" font-size="12" fill="#333">· 테크인사이츠: 본격 양산은 2029년 이후</text>
+  <text x="535" y="440" font-size="10.5" fill="#666">칩 개수는 비교용 예시. 실제 배치 수와 다름.</text>
+</svg>

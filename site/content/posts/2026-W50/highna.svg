@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="440" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">High-NA EUV — 렌즈(거울)를 키우면 얻는 것과 잃는 것</text>
+
+  <!-- (a) NA cones -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 개구수(NA) 비교 — 빛이 모이는 각도</text>
+  <!-- 0.33 -->
+  <rect x="60" y="80" width="160" height="14" fill="#c9d8ea" stroke="#2b4a6b"/>
+  <text x="140" y="91" font-size="11" fill="#2b4a6b" text-anchor="middle">투영 광학계</text>
+  <polygon points="100,94 180,94 140,250" fill="#7b5ea7" fill-opacity="0.25" stroke="#7b5ea7"/>
+  <rect x="50" y="250" width="180" height="10" fill="#d9d9d9" stroke="#666"/>
+  <text x="140" y="280" font-size="13" fill="#333" text-anchor="middle">NA 0.33 (기존 EUV)</text>
+  <!-- 0.55 -->
+  <rect x="260" y="80" width="200" height="14" fill="#c9d8ea" stroke="#2b4a6b"/>
+  <text x="360" y="91" font-size="11" fill="#2b4a6b" text-anchor="middle">더 큰 투영 광학계</text>
+  <polygon points="275,94 445,94 360,250" fill="#7b5ea7" fill-opacity="0.25" stroke="#7b5ea7"/>
+  <rect x="270" y="250" width="180" height="10" fill="#d9d9d9" stroke="#666"/>
+  <text x="360" y="280" font-size="13" fill="#333" text-anchor="middle">NA 0.55 (High-NA)</text>
+
+  <rect x="40" y="300" width="430" height="120" rx="8" fill="#f4f1fa" stroke="#7b5ea7"/>
+  <text x="55" y="325" font-size="13" fill="#333">해상도(최소 선폭)  CD = k₁ · λ / NA   → NA↑ 이면 더 가는 선</text>
+  <text x="55" y="350" font-size="13" fill="#333">초점 심도  DOF ∝ λ / NA²   → NA↑ 이면 공정 여유 감소</text>
+  <text x="55" y="375" font-size="13" fill="#333">λ = 13.5 nm (EUV, 두 장비 같음)</text>
+  <text x="55" y="400" font-size="11.5" fill="#666">레일리 식은 일반 교과서 관계식(배경). k₁ 은 공정 난이도 계수.</text>
+
+  <!-- (b) field size -->
+  <text x="510" y="62" font-size="14" font-weight="bold" fill="#333">(b) 한 번에 찍는 면적(필드)</text>
+  <rect x="530" y="90" width="130" height="165" fill="#e7f0e4" stroke="#3d7a3a" stroke-width="1.5"/>
+  <text x="595" y="170" font-size="12" fill="#3d7a3a" text-anchor="middle">기존 EUV</text>
+  <text x="595" y="188" font-size="12" fill="#3d7a3a" text-anchor="middle">풀 필드</text>
+  <text x="595" y="272" font-size="11.5" fill="#333" text-anchor="middle">26 × 33 mm</text>
+  <rect x="690" y="90" width="130" height="82" fill="#fbe9dd" stroke="#c0622a" stroke-width="1.5"/>
+  <rect x="690" y="173" width="130" height="82" fill="none" stroke="#c0622a" stroke-dasharray="5 4"/>
+  <text x="755" y="128" font-size="12" fill="#c0622a" text-anchor="middle">High-NA</text>
+  <text x="755" y="146" font-size="12" fill="#c0622a" text-anchor="middle">하프 필드</text>
+  <text x="755" y="215" font-size="11" fill="#c0622a" text-anchor="middle">나머지 절반은</text>
+  <text x="755" y="231" font-size="11" fill="#c0622a" text-anchor="middle">한 번 더 노광 + 이어붙임</text>
+  <text x="755" y="272" font-size="11.5" fill="#333" text-anchor="middle">26 × 16.5 mm</text>
+  <rect x="510" y="300" width="330" height="120" rx="8" fill="#fff7ef" stroke="#c0622a"/>
+  <text x="525" y="325" font-size="12.5" fill="#333">· 큰 칩은 두 번 찍어 경계를 이어야 함(스티칭)</text>
+  <text x="525" y="350" font-size="12.5" fill="#333">· 같은 웨이퍼를 찍는 노광 횟수↑ → 처리량 부담</text>
+  <text x="525" y="375" font-size="12.5" fill="#333">· 대신 여러 번 나눠 찍던 패턴(멀티패터닝)을</text>
+  <text x="525" y="395" font-size="12.5" fill="#333">  한 번에 찍을 가능성</text>
+  <text x="525" y="414" font-size="10.5" fill="#666">필드 치수는 업계 일반 값(배경). 기사는 '필드가 줄어든다'고만 씀.</text>
+</svg>

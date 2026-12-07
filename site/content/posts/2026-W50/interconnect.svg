@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">가늘어질수록 나빠지는 구리, 가늘어질수록 좋아지는 토폴로지 도체</text>
+
+  <!-- (a) trend chart (schematic) -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 선폭에 따른 비저항 경향 (개념도, 눈금 없음)</text>
+  <line x1="80" y1="370" x2="420" y2="370" stroke="#333" stroke-width="1.5"/>
+  <line x1="80" y1="370" x2="80" y2="85" stroke="#333" stroke-width="1.5"/>
+  <text x="250" y="400" font-size="12" fill="#333" text-anchor="middle">선폭 (오른쪽일수록 굵음) →</text>
+  <text x="60" y="230" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 60 230)">비저항 ↑</text>
+  <!-- copper -->
+  <path d="M 95 110 C 140 230, 200 290, 270 305 S 380 315, 415 316" fill="none" stroke="#c0622a" stroke-width="3"/>
+  <text x="110" y="105" font-size="12.5" fill="#c0622a">구리</text>
+  <!-- topological -->
+  <path d="M 95 335 C 150 320, 230 290, 300 268 S 380 250, 415 246" fill="none" stroke="#2b6cb0" stroke-width="3"/>
+  <text x="330" y="240" font-size="12.5" fill="#2b6cb0">토폴로지 도체</text>
+  <!-- markers -->
+  <line x1="270" y1="370" x2="270" y2="95" stroke="#999" stroke-dasharray="4 4"/>
+  <text x="270" y="388" font-size="11" fill="#666" text-anchor="middle">~40 nm</text>
+  <line x1="140" y1="370" x2="140" y2="95" stroke="#999" stroke-dasharray="4 4"/>
+  <text x="140" y="388" font-size="11" fill="#666" text-anchor="middle">~10 nm</text>
+  <text x="285" y="140" font-size="11" fill="#666">구리 저항이 오르기 시작</text>
+  <text x="150" y="160" font-size="11" fill="#666">성능 한계 구간</text>
+
+  <!-- (b) cross sections -->
+  <text x="470" y="62" font-size="14" font-weight="bold" fill="#333">(b) 단면에서 본 전자의 흐름</text>
+  <!-- copper wire -->
+  <rect x="490" y="90" width="150" height="150" fill="#e8e8e8" stroke="#666"/>
+  <rect x="502" y="102" width="126" height="126" fill="#f2c79a" stroke="#c0622a"/>
+  <text x="565" y="258" font-size="12" fill="#333" text-anchor="middle">구리 + 배리어/라이너</text>
+  <g stroke="#7a3d10" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+    <path d="M 520 140 L 560 110 L 590 150"/>
+    <path d="M 540 200 L 515 170 L 545 135"/>
+    <path d="M 585 205 L 615 180 L 600 130"/>
+  </g>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#7a3d10"/></marker>
+  <marker id="ab" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#2b6cb0"/></marker></defs>
+  <text x="565" y="278" font-size="11" fill="#666" text-anchor="middle">표면·결정립 경계에 부딪혀 산란</text>
+  <!-- topological wire -->
+  <rect x="680" y="90" width="150" height="150" fill="#dbe7f5" stroke="#2b6cb0"/>
+  <rect x="680" y="90" width="150" height="150" fill="none" stroke="#2b6cb0" stroke-width="7" stroke-opacity="0.55"/>
+  <g stroke="#2b6cb0" stroke-width="2" fill="none" marker-end="url(#ab)">
+    <path d="M 700 98 L 810 98"/>
+    <path d="M 822 110 L 822 220"/>
+    <path d="M 810 232 L 700 232"/>
+    <path d="M 688 220 L 688 110"/>
+  </g>
+  <text x="755" y="170" font-size="12" fill="#2b6cb0" text-anchor="middle">내부</text>
+  <text x="755" y="258" font-size="12" fill="#333" text-anchor="middle">토폴로지 도체 (NbP, CoSi 등)</text>
+  <text x="755" y="278" font-size="11" fill="#666" text-anchor="middle">표면 상태가 전류를 잘 나름</text>
+
+  <rect x="480" y="300" width="360" height="105" rx="8" fill="#f1f6fc" stroke="#2b6cb0"/>
+  <text x="495" y="325" font-size="12.5" fill="#333">· 선이 가늘수록 (표면/부피) 비율 ↑</text>
+  <text x="495" y="348" font-size="12.5" fill="#333">· 구리: 표면 비율↑ = 산란↑ → 저항↑</text>
+  <text x="495" y="371" font-size="12.5" fill="#333">· 토폴로지 도체: 표면 비율↑ = 전도 통로↑ → 저항↓</text>
+  <text x="495" y="394" font-size="10.5" fill="#666">곡선 모양·전자 경로는 설명용 예시. 수치는 본문(IEEE Spectrum 기사) 참고.</text>
+</svg>
