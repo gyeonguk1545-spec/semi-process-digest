@@ -1,0 +1,38 @@
+{
+ "cz_process.png": {
+  "title": "File:Czochralski Process.svg",
+  "artist": "Twisp (Wikimedia Commons)",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Czochralski_Process.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Czochralski_Process.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Czochralski_Process.svg",
+  "desc": "Czochralski process, silicon monocrystal fabrication. Used unmodified as a 960 px PNG rendering from Commons."
+ },
+ "si_ingot.jpg": {
+  "title": "File:Monocrystalline silicon ingot.jpg",
+  "artist": "ArticCynda (Wikimedia Commons)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Monocrystalline_silicon_ingot.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Monocrystalline_silicon_ingot.jpg",
+  "desc": "A monocrystalline silicon ingot and several silicon rods on display in the Museum of Mineralogy in Munich. Used unmodified as a 960 px rendering from Commons."
+ },
+ "notch_flat.jpg": {
+  "title": "File:Notch and Flat 01.jpg",
+  "artist": "Armin Kübelbeck (Kuebi), Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Notch_and_Flat_01.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Notch_and_Flat_01.jpg",
+  "desc": "Flat (top) and notch (below) of semiconductor wafers (6 inch and 200 mm silicon). Used unmodified as a 960 px rendering from Commons."
+ },
+ "smartcut_soi.png": {
+  "title": "File:Smart Cut SOI Wafer Manufacturing Schema.svg",
+  "artist": "Cyferz at English Wikipedia (Wikimedia Commons)",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Smart_Cut_SOI_Wafer_Manufacturing_Schema.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Smart_Cut_SOI_Wafer_Manufacturing_Schema.svg",
+  "desc": "Schematic of the Smart Cut method of manufacturing silicon-on-insulator wafers. Used unmodified as a 500 px PNG rendering from Commons."
+ }
+}

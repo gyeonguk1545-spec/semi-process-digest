@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <text x="430" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">모래에서 웨이퍼까지 — 단순화한 제조 흐름</text>
+
+  <!-- row 1 -->
+  <g font-size="13" fill="#222">
+    <rect x="20" y="55" width="150" height="80" rx="8" fill="#f3e9d2" stroke="#b08d4a"/>
+    <text x="95" y="82" text-anchor="middle" font-weight="bold">① 원료 정제</text>
+    <text x="95" y="102" text-anchor="middle">규석 → 금속급 Si</text>
+    <text x="95" y="120" text-anchor="middle">(약 98~99%)</text>
+
+    <rect x="190" y="55" width="150" height="80" rx="8" fill="#f3e9d2" stroke="#b08d4a"/>
+    <text x="265" y="82" text-anchor="middle" font-weight="bold">② 고순도화</text>
+    <text x="265" y="102" text-anchor="middle">염화물 증류 → CVD</text>
+    <text x="265" y="120" text-anchor="middle">전자급 폴리Si (9N 이상)</text>
+
+    <rect x="360" y="55" width="150" height="80" rx="8" fill="#dce8f5" stroke="#4a76a8"/>
+    <text x="435" y="82" text-anchor="middle" font-weight="bold">③ 단결정 성장</text>
+    <text x="435" y="102" text-anchor="middle">CZ (대부분)</text>
+    <text x="435" y="120" text-anchor="middle">FZ (고저항·전력용)</text>
+
+    <rect x="530" y="55" width="150" height="80" rx="8" fill="#dce8f5" stroke="#4a76a8"/>
+    <text x="605" y="82" text-anchor="middle" font-weight="bold">④ 잉곳 가공</text>
+    <text x="605" y="102" text-anchor="middle">양끝 절단·외경 연삭</text>
+    <text x="605" y="120" text-anchor="middle">노치(플랫) 가공</text>
+
+    <rect x="700" y="55" width="140" height="80" rx="8" fill="#dce8f5" stroke="#4a76a8"/>
+    <text x="770" y="82" text-anchor="middle" font-weight="bold">⑤ 슬라이싱</text>
+    <text x="770" y="102" text-anchor="middle">와이어 쏘로</text>
+    <text x="770" y="120" text-anchor="middle">얇은 원판 절단</text>
+  </g>
+  <g stroke="#555" stroke-width="2" marker-end="url(#a)">
+    <line x1="170" y1="95" x2="186" y2="95"/>
+    <line x1="340" y1="95" x2="356" y2="95"/>
+    <line x1="510" y1="95" x2="526" y2="95"/>
+    <line x1="680" y1="95" x2="696" y2="95"/>
+    <path d="M770,135 L770,165 L95,165 L95,186" fill="none"/>
+  </g>
+
+  <!-- row 2 -->
+  <g font-size="13" fill="#222">
+    <rect x="20" y="190" width="150" height="80" rx="8" fill="#e3f0df" stroke="#5a8f4e"/>
+    <text x="95" y="217" text-anchor="middle" font-weight="bold">⑥ 에지 그라인딩</text>
+    <text x="95" y="237" text-anchor="middle">가장자리 둥글게</text>
+    <text x="95" y="255" text-anchor="middle">(깨짐·파티클 방지)</text>
+
+    <rect x="190" y="190" width="150" height="80" rx="8" fill="#e3f0df" stroke="#5a8f4e"/>
+    <text x="265" y="217" text-anchor="middle" font-weight="bold">⑦ 래핑·연삭</text>
+    <text x="265" y="237" text-anchor="middle">두께·평탄도 맞춤</text>
+    <text x="265" y="255" text-anchor="middle">톱자국 제거</text>
+
+    <rect x="360" y="190" width="150" height="80" rx="8" fill="#e3f0df" stroke="#5a8f4e"/>
+    <text x="435" y="217" text-anchor="middle" font-weight="bold">⑧ 식각</text>
+    <text x="435" y="237" text-anchor="middle">기계 손상층 제거</text>
+    <text x="435" y="255" text-anchor="middle">(화학 식각)</text>
+
+    <rect x="530" y="190" width="150" height="80" rx="8" fill="#e3f0df" stroke="#5a8f4e"/>
+    <text x="605" y="217" text-anchor="middle" font-weight="bold">⑨ 경면 연마</text>
+    <text x="605" y="237" text-anchor="middle">CMP 방식</text>
+    <text x="605" y="255" text-anchor="middle">거울면 + 평탄도</text>
+
+    <rect x="700" y="190" width="140" height="80" rx="8" fill="#e3f0df" stroke="#5a8f4e"/>
+    <text x="770" y="217" text-anchor="middle" font-weight="bold">⑩ 세정·검사</text>
+    <text x="770" y="237" text-anchor="middle">파티클·평탄도·</text>
+    <text x="770" y="255" text-anchor="middle">저항률 측정 → 출하</text>
+  </g>
+  <g stroke="#555" stroke-width="2" marker-end="url(#a)">
+    <line x1="170" y1="230" x2="186" y2="230"/>
+    <line x1="340" y1="230" x2="356" y2="230"/>
+    <line x1="510" y1="230" x2="526" y2="230"/>
+    <line x1="680" y1="230" x2="696" y2="230"/>
+  </g>
+
+  <!-- row 3: product branches -->
+  <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M770,270 L770,300 L160,300 L160,326"/>
+    <path d="M430,300 L430,326"/>
+    <path d="M700,300 L700,326"/>
+  </g>
+  <g font-size="13" fill="#222">
+    <rect x="60" y="330" width="200" height="80" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+    <text x="160" y="357" text-anchor="middle" font-weight="bold">폴리시드(연마) 웨이퍼</text>
+    <text x="160" y="377" text-anchor="middle">가장 기본 제품</text>
+    <text x="160" y="395" text-anchor="middle">D램·낸드 등에 널리</text>
+
+    <rect x="330" y="330" width="200" height="80" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+    <text x="430" y="357" text-anchor="middle" font-weight="bold">에피 웨이퍼</text>
+    <text x="430" y="377" text-anchor="middle">위에 단결정 Si 층을</text>
+    <text x="430" y="395" text-anchor="middle">새로 성장 (결함 적은 표면)</text>
+
+    <rect x="600" y="330" width="200" height="80" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+    <text x="700" y="357" text-anchor="middle" font-weight="bold">SOI 웨이퍼</text>
+    <text x="700" y="377" text-anchor="middle">Si / 매립 산화막 / Si</text>
+    <text x="700" y="395" text-anchor="middle">(본딩 + 박막화)</text>
+  </g>
+</svg>
