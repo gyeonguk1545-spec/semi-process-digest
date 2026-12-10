@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+    <marker id="k" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  </defs>
+  <text x="430" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Deal-Grove 모델 — 산화제의 세 단계 이동과 두께 성장 곡선</text>
+
+  <!-- left: flux picture -->
+  <text x="210" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">(가) 산화제(O₂ 또는 H₂O)가 지나가는 길</text>
+  <rect x="30" y="80" width="120" height="270" fill="#eaf2fb"/>
+  <rect x="150" y="80" width="110" height="270" fill="#fbd9b5" stroke="#b9770e"/>
+  <rect x="260" y="80" width="130" height="270" fill="#c9c2c2"/>
+  <text x="90" y="372" text-anchor="middle" font-size="13" fill="#333">기체</text>
+  <text x="205" y="372" text-anchor="middle" font-size="13" fill="#333">SiO₂ (두께 x)</text>
+  <text x="325" y="372" text-anchor="middle" font-size="13" fill="#333">Si 기판</text>
+  <line x1="260" y1="80" x2="260" y2="350" stroke="#7d3c98" stroke-width="3"/>
+  <text x="262" y="398" text-anchor="middle" font-size="12" fill="#7d3c98">Si/SiO₂ 계면 (반응 위치)</text>
+
+  <line x1="45" y1="130" x2="140" y2="130" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+  <text x="92" y="118" text-anchor="middle" font-size="13" fill="#c0392b">F₁</text>
+  <text x="92" y="152" text-anchor="middle" font-size="11" fill="#333">① 기체 → 표면</text>
+  <line x1="158" y1="200" x2="252" y2="200" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+  <text x="205" y="188" text-anchor="middle" font-size="13" fill="#c0392b">F₂</text>
+  <text x="205" y="222" text-anchor="middle" font-size="11" fill="#333">② 산화막 속 확산</text>
+  <text x="205" y="238" text-anchor="middle" font-size="11" fill="#333">(두꺼울수록 느림)</text>
+  <circle cx="262" cy="280" r="12" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <text x="325" y="276" text-anchor="middle" font-size="13" fill="#c0392b">F₃</text>
+  <text x="325" y="296" text-anchor="middle" font-size="11" fill="#333">③ 계면 반응</text>
+  <text x="325" y="312" text-anchor="middle" font-size="11" fill="#333">Si + O₂ → SiO₂</text>
+  <text x="210" y="425" text-anchor="middle" font-size="12" fill="#555">정상 상태에서 F₁ = F₂ = F₃ → 가장 느린 단계가 속도를 정한다</text>
+
+  <!-- right: curve -->
+  <text x="635" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">(나) 산화 시간 t 에 따른 두께 x</text>
+  <line x1="470" y1="350" x2="830" y2="350" stroke="#333" stroke-width="1.5" marker-end="url(#k)"/>
+  <line x1="470" y1="350" x2="470" y2="80" stroke="#333" stroke-width="1.5" marker-end="url(#k)"/>
+  <text x="820" y="372" text-anchor="end" font-size="13" fill="#333">시간 t</text>
+  <text x="478" y="92" font-size="13" fill="#333">두께 x</text>
+  <!-- x^2 + A x = B t with A=1,B=... sample curve -->
+  <path d="M470,350 L490,330 L510,313 L530,299 L550,287 L580,271 L610,257 L650,241 L690,226 L730,213 L770,201 L810,190" fill="none" stroke="#1f4e79" stroke-width="3"/>
+  <line x1="470" y1="350" x2="560" y2="260" stroke="#27ae60" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="560" y="250" font-size="12" fill="#27ae60">얇을 때: x ≈ (B/A)·t</text>
+  <text x="560" y="266" font-size="11" fill="#27ae60">직선 영역 — 계면 반응이 율속</text>
+  <text x="640" y="180" font-size="12" fill="#b9770e">두꺼울 때: x ≈ √(B·t)</text>
+  <text x="640" y="196" font-size="11" fill="#b9770e">포물선 영역 — 확산이 율속</text>
+  <rect x="490" y="392" width="330" height="34" rx="6" fill="#f4f6f7" stroke="#aab7b8"/>
+  <text x="655" y="414" text-anchor="middle" font-size="13" fill="#222">x² + A·x = B·(t + τ)</text>
+  <text x="430" y="438" text-anchor="middle" font-size="10" fill="#888">곡선은 개념을 보이기 위한 모양이며 실제 값이 아니다</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="400" fill="#ffffff"/>
+  <defs><marker id="k" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <text x="430" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">게이트 절연막의 변천 — 같은 정전용량을 더 두꺼운 막으로</text>
+
+  <!-- stack 1 -->
+  <g font-size="12" fill="#222">
+    <text x="140" y="62" text-anchor="middle" font-size="14" font-weight="bold">① SiO₂ + 폴리Si 게이트</text>
+    <rect x="70" y="75" width="140" height="80" fill="#d6eaf8" stroke="#555"/><text x="140" y="120" text-anchor="middle">n⁺/p⁺ 폴리실리콘</text>
+    <rect x="70" y="155" width="140" height="14" fill="#fbd9b5" stroke="#555"/>
+    <text x="220" y="166" font-size="11" fill="#7e5109">SiO₂ (k≈3.9)</text>
+    <rect x="70" y="169" width="140" height="70" fill="#c9c2c2" stroke="#555"/><text x="140" y="210" text-anchor="middle">Si 채널</text>
+    <text x="140" y="262" text-anchor="middle">얇게 만들수록 정전용량↑</text>
+    <text x="140" y="280" text-anchor="middle" fill="#c0392b">약 2 nm 아래 → 직접 터널링</text>
+    <text x="140" y="298" text-anchor="middle" fill="#c0392b">누설 전류 급증</text>
+  </g>
+  <line x1="262" y1="150" x2="312" y2="150" stroke="#555" stroke-width="2" marker-end="url(#k)"/>
+
+  <!-- stack 2 -->
+  <g font-size="12" fill="#222">
+    <text x="430" y="62" text-anchor="middle" font-size="14" font-weight="bold">② 질화 산화막(SiON)</text>
+    <rect x="360" y="75" width="140" height="80" fill="#d6eaf8" stroke="#555"/><text x="430" y="120" text-anchor="middle">폴리실리콘</text>
+    <rect x="360" y="155" width="140" height="14" fill="#f9e79f" stroke="#555"/>
+    <text x="510" y="166" font-size="11" fill="#7d6608">SiON</text>
+    <rect x="360" y="169" width="140" height="70" fill="#c9c2c2" stroke="#555"/><text x="430" y="210" text-anchor="middle">Si 채널</text>
+    <text x="430" y="262" text-anchor="middle">질소로 k 를 조금 높이고</text>
+    <text x="430" y="280" text-anchor="middle">붕소 확산 침투를 막음</text>
+    <text x="430" y="298" text-anchor="middle" fill="#c0392b">근본 해결은 아님</text>
+  </g>
+  <line x1="548" y1="150" x2="598" y2="150" stroke="#555" stroke-width="2" marker-end="url(#k)"/>
+
+  <!-- stack 3 -->
+  <g font-size="12" fill="#222">
+    <text x="720" y="62" text-anchor="middle" font-size="14" font-weight="bold">③ High-k + 메탈 게이트</text>
+    <rect x="650" y="75" width="140" height="62" fill="#aeb6bf" stroke="#555"/><text x="720" y="112" text-anchor="middle">금속 게이트</text>
+    <rect x="650" y="137" width="140" height="26" fill="#a9dfbf" stroke="#555"/>
+    <text x="720" y="155" text-anchor="middle" font-size="11">HfO₂ 계열 (k≈20~25)</text>
+    <rect x="650" y="163" width="140" height="6" fill="#fbd9b5" stroke="#555"/>
+    <text x="800" y="170" font-size="10" fill="#7e5109">계면 SiO₂</text>
+    <rect x="650" y="169" width="140" height="70" fill="#c9c2c2" stroke="#555"/><text x="720" y="210" text-anchor="middle">Si 채널</text>
+    <text x="720" y="262" text-anchor="middle">물리 두께는 두껍게(누설↓)</text>
+    <text x="720" y="280" text-anchor="middle">전기적 두께(EOT)는 얇게</text>
+    <text x="720" y="298" text-anchor="middle" fill="#1e8449">2007년 45 nm 세대부터 양산</text>
+  </g>
+
+  <rect x="140" y="326" width="580" height="52" rx="8" fill="#f4f6f7" stroke="#aab7b8"/>
+  <text x="430" y="348" text-anchor="middle" font-size="14" fill="#222">EOT = t(High-k) × 3.9 / k(High-k)</text>
+  <text x="430" y="368" text-anchor="middle" font-size="12" fill="#555">예: k = 20 인 막 4 nm ≈ SiO₂ 0.8 nm 와 같은 정전용량 (계면층 제외 단순 계산)</text>
+</svg>

@@ -1,0 +1,20 @@
+{
+ "si_consumption.png": {
+  "title": "File:Thermische Oxidation von Silizium (Schema).svg",
+  "artist": "Cepheiden (Wikimedia Commons)",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Thermische_Oxidation_von_Silizium_(Schema).svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thermische_Oxidation_von_Silizium_(Schema).svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Thermische_Oxidation_von_Silizium_%28Schema%29.svg",
+  "desc": "Consumption of silicon during thermal oxidation. Used unmodified as a 960 px PNG rendering from Commons (German labels)."
+ },
+ "oxidation_furnace.jpg": {
+  "title": "File:Centrotherm diffusion furnace at LAAS 0489.jpg",
+  "artist": "Guillaume Paumier (user:guillom), Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Centrotherm_diffusion_furnace_at_LAAS_0489.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Centrotherm_diffusion_furnace_at_LAAS_0489.jpg",
+  "desc": "Furnaces used for diffusion and thermal oxidation at LAAS technological facility in Toulouse, France. Used unmodified as a 960 px rendering from Commons."
+ }
+}
