@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">EUV 마스크 — 무엇을 찾고, 검사기와 리뷰기는 어떻게 나눠 일하나</text>
+
+  <!-- (a) mask cross-section -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 반사형 EUV 마스크 단면 (배경)</text>
+  <rect x="40" y="200" width="380" height="40" fill="#e6e6e6" stroke="#777"/>
+  <text x="230" y="225" font-size="12" fill="#444" text-anchor="middle">저열팽창 유리 기판</text>
+  <g>
+    <rect x="40" y="150" width="380" height="50" fill="#cfe0f2" stroke="#2b4a6b"/>
+    <g stroke="#7d9fc4" stroke-width="1">
+      <line x1="40" y1="160" x2="420" y2="160"/><line x1="40" y1="170" x2="420" y2="170"/>
+      <line x1="40" y1="180" x2="420" y2="180"/><line x1="40" y1="190" x2="420" y2="190"/>
+    </g>
+    <text x="230" y="180" font-size="11" fill="#2b4a6b" text-anchor="middle">Mo/Si 다층 반사막 + 캡층</text>
+  </g>
+  <g fill="#555">
+    <rect x="60" y="120" width="40" height="30"/>
+    <rect x="130" y="120" width="40" height="30"/>
+    <rect x="200" y="120" width="18" height="30"/><rect x="226" y="120" width="14" height="30"/>
+    <rect x="270" y="120" width="40" height="30"/><rect x="306" y="134" width="20" height="16"/><rect x="326" y="120" width="40" height="30"/>
+  </g>
+  <path d="M380,120 l4,6 l-4,6 l4,6 l-4,6 l4,6 l36,0 l0,-30 z" fill="#555"/>
+  <circle cx="115" cy="112" r="6" fill="#d23b3b"/>
+  <text x="80" y="108" font-size="10.5" fill="#333">흡수체 패턴</text>
+  <g font-size="10.5" fill="#b03030" text-anchor="middle">
+    <text x="115" y="96">이물</text>
+    <text x="220" y="112">끊김</text>
+    <text x="316" y="112">붙음</text>
+    <text x="398" y="112">거친 가장자리</text>
+  </g>
+  <text x="230" y="265" font-size="11.5" fill="#333" text-anchor="middle">빛은 렌즈를 투과하지 않고 다층막에서 반사되어 웨이퍼로 간다 (배경)</text>
+  <text x="230" y="283" font-size="11.5" fill="#b03030" text-anchor="middle">기사: 검사기는 패턴을 설계 데이터와 비교해 끊김·붙음·거친 선을 찾는다</text>
+
+  <!-- (b) inspection vs review -->
+  <text x="450" y="62" font-size="14" font-weight="bold" fill="#333">(b) 검사기 → 리뷰기</text>
+  <rect x="460" y="80" width="170" height="170" fill="#f4f4f4" stroke="#555"/>
+  <text x="545" y="270" font-size="11" fill="#333" text-anchor="middle">마스크 전체 (가로세로 10 cm 넘음)</text>
+  <g stroke="#3d7a3a" stroke-width="1.2" fill="none">
+    <path d="M468,92 H622 M622,92 V104 M622,104 H468 M468,104 V116 M468,116 H622 M622,116 V128 M622,128 H468"/>
+  </g>
+  <text x="545" y="150" font-size="11" fill="#3d7a3a" text-anchor="middle">빠르게 훑기</text>
+  <g fill="#d23b3b"><circle cx="500" cy="190" r="4"/><circle cx="585" cy="215" r="4"/><circle cx="560" cy="170" r="4"/></g>
+  <text x="545" y="240" font-size="10.5" fill="#b03030" text-anchor="middle">의심 좌표</text>
+  <line x1="590" y1="215" x2="690" y2="170" stroke="#999" stroke-dasharray="4 3"/>
+  <rect x="690" y="110" width="140" height="120" fill="#fff" stroke="#2b4a6b" stroke-width="1.5"/>
+  <g fill="#555"><rect x="705" y="125" width="30" height="90"/><rect x="745" y="125" width="30" height="90"/><rect x="785" y="125" width="30" height="90"/></g>
+  <rect x="735" y="160" width="10" height="16" fill="#d23b3b"/>
+  <text x="760" y="248" font-size="11" fill="#2b4a6b" text-anchor="middle">리뷰기: µm 영역 정밀 판정</text>
+
+  <g font-size="11.5" fill="#333">
+    <text x="460" y="300"><tspan font-weight="bold">검사기</tspan>: 마스크 전 영역을 3시간 안에 훑어야 함</text>
+    <text x="460" y="318">  식각·세정 후, 펠리클 부착 전후, 사용 중 이물 점검 → 수요가 많다</text>
+    <text x="460" y="340"><tspan font-weight="bold">리뷰기</tspan>: 의심 지점만 고배율로 관찰</text>
+    <text x="460" y="358">  이솔 FREM — 기존 EUV·High-NA 노광 조건을 한 장비에서 재현</text>
+  </g>
+
+  <rect x="30" y="385" width="800" height="62" fill="#f7f2e6" stroke="#c9b27a"/>
+  <g font-size="11.5" fill="#333">
+    <text x="45" y="406">기사 수치 (보도·"알려졌다" 기준): 검사기 대당 약 1000억원 · 연 생산 약 20대 · 주문~인도 약 3년 · 일본 업체 독점</text>
+    <text x="45" y="426">이솔: 자체 EUV 광원으로 검사 방식 개발 중, 2027년 말까지 원리 검증 목표</text>
+  </g>
+  <text x="30" y="462" font-size="10.5" fill="#777">직접 작성. (a)의 마스크 구조는 일반 배경 지식, 빨간 문구와 (b)·하단 수치는 디일렉 기사 내용. 크기 비율은 실제와 다름.</text>
+</svg>

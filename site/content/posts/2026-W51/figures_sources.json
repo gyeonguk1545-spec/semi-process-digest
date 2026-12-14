@@ -1,0 +1,6 @@
+{
+ "hb_particle.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=66582", "license": "직접 작성", "note": "기사 사진(SK하이닉스 제공)은 쓰지 않고 내용 기반으로 그림. 공정 순서는 일반 배경 지식"},
+ "mask_inspect.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=66499", "license": "직접 작성", "note": "마스크 단면 구조는 일반 배경 지식. 기사 장비 사진은 쓰지 않음"},
+ "wafer_zones.svg": {"source": "직접 작성", "based_on": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/", "license": "직접 작성", "note": "척·초점 설명은 일반 배경 지식"},
+ "tags.svg": {"source": "직접 작성 (collector/week_input.py 자동 생성)", "license": "직접 작성"}
+}

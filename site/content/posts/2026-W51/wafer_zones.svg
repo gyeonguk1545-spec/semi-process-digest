@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="450" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">웨이퍼의 세 구역 — 앞면, 가장자리, 뒷면</text>
+
+  <!-- (a) top view -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) 위에서 본 웨이퍼</text>
+  <circle cx="190" cy="215" r="135" fill="#f6d5d5" stroke="#b03030"/>
+  <circle cx="190" cy="215" r="118" fill="#dfe9f5" stroke="#2b4a6b"/>
+  <g stroke="#7d9fc4" stroke-width="1" fill="none">
+    <path d="M90,150 H290 M78,185 H302 M74,220 H306 M78,255 H302 M92,290 H288"/>
+    <path d="M110,110 V320 M150,100 V330 M190,97 V333 M230,100 V330 M270,110 V320"/>
+  </g>
+  <text x="190" y="215" font-size="12" fill="#2b4a6b" text-anchor="middle">완전한 다이 영역</text>
+  <text x="190" y="232" font-size="10.5" fill="#2b4a6b" text-anchor="middle">CMP 등 후 국부 결함 +</text>
+  <text x="190" y="246" font-size="10.5" fill="#2b4a6b" text-anchor="middle">웨이퍼 전체 신호(signature)</text>
+  <text x="190" y="372" font-size="11.5" fill="#b03030" text-anchor="middle">가장자리: 부분 다이·베벨의 파티클, 엣지 결함</text>
+  <text x="190" y="390" font-size="11" fill="#666" text-anchor="middle">완전한 다이만 보면 이 띠는 검사에서 빠진다</text>
+
+  <!-- (b) cross-section -->
+  <text x="400" y="62" font-size="14" font-weight="bold" fill="#333">(b) 옆에서 본 단면과 뒷면 파티클 (일부 배경)</text>
+  <rect x="420" y="250" width="400" height="22" fill="#cccccc" stroke="#666"/>
+  <text x="620" y="266" font-size="11" fill="#333" text-anchor="middle">노광 장비 웨이퍼 척 (배경)</text>
+  <circle cx="610" cy="243" r="7" fill="#d23b3b"/>
+  <path d="M430,236 L560,236 Q610,206 660,236 L790,236 Q808,236 812,224 L812,206 Q808,196 790,196 L660,196 Q610,166 560,196 L430,196 Q412,196 408,206 L408,224 Q412,236 430,236 Z" fill="#dfe9f5" stroke="#2b4a6b"/>
+  <text x="480" y="220" font-size="11" fill="#2b4a6b">웨이퍼</text>
+  <text x="610" y="160" font-size="11" fill="#b03030" text-anchor="middle">국부적으로 들뜬 표면</text>
+  <text x="408" y="190" font-size="10.5" fill="#b03030">베벨</text>
+  <text x="610" y="292" font-size="11" fill="#b03030" text-anchor="middle">뒷면 파티클</text>
+  <g font-size="11.5" fill="#333">
+    <text x="410" y="322">기사: 뒷면 파티클·토포그래피 변동이 리소그래피 핫스팟,</text>
+    <text x="410" y="340">후속 패터닝 불량과 상관될 수 있다 → 문제 웨이퍼를 더 일찍 골라낸다</text>
+    <text x="410" y="366" fill="#666">(배경) 노광은 초점 심도가 얕아, 척 위에서 웨이퍼가 국부적으로</text>
+    <text x="410" y="384" fill="#666">들리면 그 자리만 초점이 어긋나 패턴 불량이 날 수 있다</text>
+  </g>
+  <text x="30" y="430" font-size="10.5" fill="#777">직접 작성 (Onto Innovation 기고문, SemiEngineering 2026-12-08 내용 기반). 회색 문구와 척 구조는 일반 배경 지식. 크기·휨 정도는 과장됨.</text>
+</svg>

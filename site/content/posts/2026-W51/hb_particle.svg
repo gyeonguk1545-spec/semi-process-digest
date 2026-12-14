@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="520" fill="#ffffff"/>
+  <text x="20" y="30" font-size="17" font-weight="bold" fill="#222">왜 하이브리드 본딩은 파티클에 훨씬 민감한가</text>
+
+  <!-- (a) TC bonding -->
+  <text x="30" y="62" font-size="14" font-weight="bold" fill="#333">(a) TC 본딩 — 마이크로범프 + 언더필</text>
+  <rect x="40" y="80" width="360" height="40" fill="#d8d8e8" stroke="#555"/>
+  <text x="220" y="105" font-size="12" fill="#333" text-anchor="middle">위 D램 다이</text>
+  <rect x="40" y="185" width="360" height="40" fill="#d8d8e8" stroke="#555"/>
+  <text x="220" y="210" font-size="12" fill="#333" text-anchor="middle">아래 D램 다이</text>
+  <rect x="40" y="120" width="360" height="65" fill="#fbf0c9" stroke="none"/>
+  <text x="220" y="140" font-size="11" fill="#8a6d1a" text-anchor="middle">언더필 (절연 소재)</text>
+  <g fill="#c98b3a" stroke="#8a5a1a">
+    <rect x="70" y="120" width="26" height="65" rx="6"/>
+    <rect x="160" y="120" width="26" height="65" rx="6"/>
+    <rect x="250" y="120" width="26" height="65" rx="6"/>
+    <rect x="340" y="120" width="26" height="65" rx="6"/>
+  </g>
+  <circle cx="212" cy="165" r="9" fill="#d23b3b"/>
+  <text x="212" y="250" font-size="11.5" fill="#333" text-anchor="middle">범프 사이에 남은 파티클은 접합을 막지 않으면 괜찮다</text>
+  <text x="212" y="268" font-size="11.5" fill="#b03030" text-anchor="middle">기사: 허용 파티클 약 1.5 µm 수준 · 범프 피치는 5~10 µm에서 정체</text>
+
+  <!-- (b) hybrid bonding -->
+  <text x="450" y="62" font-size="14" font-weight="bold" fill="#333">(b) 하이브리드 본딩 — Cu 패드·절연막 직접 접합</text>
+  <rect x="460" y="80" width="360" height="60" fill="#d8d8e8" stroke="#555"/>
+  <text x="640" y="100" font-size="12" fill="#333" text-anchor="middle">위 D램 다이</text>
+  <rect x="460" y="150" width="360" height="60" fill="#d8d8e8" stroke="#555"/>
+  <text x="640" y="200" font-size="12" fill="#333" text-anchor="middle">아래 D램 다이</text>
+  <rect x="460" y="128" width="360" height="12" fill="#a9c7e8"/>
+  <rect x="460" y="150" width="360" height="12" fill="#a9c7e8"/>
+  <g fill="#c98b3a">
+    <rect x="480" y="128" width="24" height="12"/><rect x="480" y="150" width="24" height="12"/>
+    <rect x="530" y="128" width="24" height="12"/><rect x="530" y="150" width="24" height="12"/>
+    <rect x="730" y="128" width="24" height="12"/><rect x="730" y="150" width="24" height="12"/>
+    <rect x="780" y="128" width="24" height="12"/><rect x="780" y="150" width="24" height="12"/>
+  </g>
+  <!-- void region -->
+  <path d="M580,140 Q640,124 700,140 L700,150 Q640,166 580,150 Z" fill="#ffffff" stroke="#d23b3b" stroke-dasharray="4 3"/>
+  <circle cx="640" cy="145" r="5" fill="#d23b3b"/>
+  <text x="640" y="232" font-size="11.5" fill="#333" text-anchor="middle">절연막(파랑)과 Cu 패드(주황)가 범프 없이 맞붙는다</text>
+  <text x="640" y="250" font-size="11.5" fill="#b03030" text-anchor="middle">끼인 파티클 주변이 들떠 보이드(점선)가 생긴다</text>
+  <text x="640" y="268" font-size="11.5" fill="#b03030" text-anchor="middle">기사: 약 500 nm 입자도 수율에 영향 (TC의 약 1/3)</text>
+
+  <!-- (c) flow -->
+  <text x="30" y="315" font-size="14" font-weight="bold" fill="#333">(c) 다이 투 웨이퍼 하이브리드 본딩 흐름과 기사에서 짚은 문제 지점</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="30" y="335" width="120" height="48" rx="6" fill="#f6d5d5" stroke="#b03030"/><text x="90" y="356">다이싱</text><text x="90" y="373" font-size="10.5">블레이드·레이저</text>
+    <rect x="170" y="335" width="120" height="48" rx="6" fill="#eeeeee" stroke="#666"/><text x="230" y="356">세정</text><text x="230" y="373" font-size="10.5">(배경) 습식·건식</text>
+    <rect x="310" y="335" width="120" height="48" rx="6" fill="#f6d5d5" stroke="#b03030"/><text x="370" y="356">CMP</text><text x="370" y="373" font-size="10.5">Cu 패드 높이 제어</text>
+    <rect x="450" y="335" width="120" height="48" rx="6" fill="#f6d5d5" stroke="#b03030"/><text x="510" y="356">플라즈마 활성화</text><text x="510" y="373" font-size="10.5">표면 처리</text>
+    <rect x="590" y="335" width="120" height="48" rx="6" fill="#eeeeee" stroke="#666"/><text x="650" y="356">정렬·접합</text><text x="650" y="373" font-size="10.5">절연막끼리 먼저</text>
+    <rect x="730" y="335" width="110" height="48" rx="6" fill="#eeeeee" stroke="#666"/><text x="785" y="356">열처리</text><text x="785" y="373" font-size="10.5">Cu 팽창 → 접합</text>
+  </g>
+  <g stroke="#666" stroke-width="1.5">
+    <line x1="150" y1="359" x2="170" y2="359"/><line x1="290" y1="359" x2="310" y2="359"/>
+    <line x1="430" y1="359" x2="450" y2="359"/><line x1="570" y1="359" x2="590" y2="359"/><line x1="710" y1="359" x2="730" y2="359"/>
+  </g>
+  <g font-size="11" fill="#b03030">
+    <text x="30" y="408">① 다이싱 입자가 칩 윗면·옆면·밑면에 붙고, 세정으로도 잘 안 떨어진다</text>
+    <text x="30" y="426">   대안: 플라즈마 다이싱 — imec ECTC 2024, Cu 패드 간격 2 µm에서 전기적 수율 85% 이상. 단, 장당 세정 2시간 이상·5단계로 양산성 의문</text>
+    <text x="30" y="444">② 미세 피치일수록 슬러리 입자가 패드 개구부에 비해 커지고, Cu가 과하게 깎이면 열처리 후 위아래 패드가 닿지 않을 수 있다</text>
+    <text x="30" y="462">③ 플라즈마 처리는 Cu 패드 산화를 억제하면서 절연막 접합력을 높이는 조건을 찾아야 한다</text>
+  </g>
+  <text x="30" y="500" font-size="10.5" fill="#777">빨간 상자·문구 = 디일렉 기사(베스트본 진호태 대표 발언) 내용, 회색 상자 = 일반 공정 순서(배경). 크기 비율은 실제와 다름.</text>
+</svg>
