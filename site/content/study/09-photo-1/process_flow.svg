@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="400" viewBox="0 0 860 400" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker>
+  </defs>
+  <text x="430" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">포토 공정의 기본 순서 (포지티브 감광액 기준)</text>
+  <!-- legend -->
+  <rect x="250" y="42" width="14" height="10" fill="#9e9e9e"/><text x="270" y="52" font-size="12" fill="#333">기판(웨이퍼+가공할 막)</text>
+  <rect x="420" y="42" width="14" height="10" fill="#f4a7a7"/><text x="440" y="52" font-size="12" fill="#333">감광액(PR)</text>
+  <rect x="530" y="42" width="14" height="10" fill="#d63a3a"/><text x="550" y="52" font-size="12" fill="#333">노광된 PR</text>
+
+  <!-- row 1 -->
+  <g font-size="13" fill="#222">
+    <!-- 1 HMDS -->
+    <rect x="20" y="70" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="115" y="92" text-anchor="middle" font-weight="bold">① 표면 처리 (HMDS)</text>
+    <rect x="45" y="140" width="140" height="30" fill="#9e9e9e"/>
+    <line x1="45" y1="137" x2="185" y2="137" stroke="#3b7d3b" stroke-width="3" stroke-dasharray="4,3"/>
+    <text x="115" y="192" text-anchor="middle" font-size="12">수분 제거 후 표면을 소수성으로</text>
+    <text x="115" y="206" text-anchor="middle" font-size="12">→ PR 접착력 향상</text>
+
+    <!-- 2 coat -->
+    <rect x="230" y="70" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="325" y="92" text-anchor="middle" font-weight="bold">② 스핀 도포</text>
+    <rect x="255" y="140" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="255" y="124" width="140" height="16" fill="#f4a7a7"/>
+    <path d="M300,108 A25,8 0 1,1 350,108" fill="none" stroke="#555" marker-end="url(#ar)"/>
+    <text x="325" y="192" text-anchor="middle" font-size="12">회전 속도·점도로 두께 결정</text>
+    <text x="325" y="206" text-anchor="middle" font-size="12">(대략 √rpm 에 반비례)</text>
+
+    <!-- 3 soft bake -->
+    <rect x="440" y="70" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="535" y="92" text-anchor="middle" font-weight="bold">③ 소프트베이크</text>
+    <rect x="465" y="140" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="465" y="126" width="140" height="14" fill="#f4a7a7"/>
+    <path d="M490,118 q5,-8 0,-16 M535,118 q5,-8 0,-16 M580,118 q5,-8 0,-16" stroke="#888" fill="none"/>
+    <text x="535" y="192" text-anchor="middle" font-size="12">핫플레이트에서 용매 증발</text>
+    <text x="535" y="206" text-anchor="middle" font-size="12">→ 막 고정, 마스크 오염 방지</text>
+
+    <!-- 4 exposure -->
+    <rect x="650" y="70" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="745" y="92" text-anchor="middle" font-weight="bold">④ 정렬·노광</text>
+    <rect x="675" y="104" width="35" height="6" fill="#222"/><rect x="780" y="104" width="35" height="6" fill="#222"/>
+    <line x1="725" y1="100" x2="725" y2="124" stroke="#6a3fb5" marker-end="url(#ar)"/><line x1="745" y1="100" x2="745" y2="124" stroke="#6a3fb5" marker-end="url(#ar)"/><line x1="765" y1="100" x2="765" y2="124" stroke="#6a3fb5" marker-end="url(#ar)"/>
+    <rect x="675" y="140" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="675" y="126" width="140" height="14" fill="#f4a7a7"/>
+    <rect x="712" y="126" width="66" height="14" fill="#d63a3a"/>
+    <text x="745" y="192" text-anchor="middle" font-size="12">앞 층 정렬 마크에 맞춘 뒤</text>
+    <text x="745" y="206" text-anchor="middle" font-size="12">마스크 상을 축소 투영</text>
+  </g>
+
+  <!-- arrows row1 -->
+  <line x1="210" y1="140" x2="228" y2="140" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="420" y1="140" x2="438" y2="140" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="630" y1="140" x2="648" y2="140" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M745,210 L745,226 L115,226 L115,238" stroke="#555" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- row 2 -->
+  <g font-size="13" fill="#222">
+    <!-- 5 PEB -->
+    <rect x="20" y="240" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="115" y="262" text-anchor="middle" font-weight="bold">⑤ PEB (노광 후 베이크)</text>
+    <rect x="45" y="310" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="45" y="296" width="140" height="14" fill="#f4a7a7"/>
+    <rect x="80" y="296" width="70" height="14" fill="#d63a3a"/>
+    <text x="115" y="285" text-anchor="middle" font-size="11" fill="#b22">H⁺ 확산·촉매 반응</text>
+    <text x="115" y="362" text-anchor="middle" font-size="12">화학증폭 반응 진행,</text>
+    <text x="115" y="376" text-anchor="middle" font-size="12">정재파 무늬 완화</text>
+
+    <!-- 6 develop -->
+    <rect x="230" y="240" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="325" y="262" text-anchor="middle" font-weight="bold">⑥ 현상</text>
+    <rect x="255" y="310" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="255" y="296" width="35" height="14" fill="#f4a7a7"/>
+    <rect x="360" y="296" width="35" height="14" fill="#f4a7a7"/>
+    <text x="325" y="362" text-anchor="middle" font-size="12">알칼리 현상액(TMAH 수용액)이</text>
+    <text x="325" y="376" text-anchor="middle" font-size="12">노광된 부분을 녹임</text>
+
+    <!-- 7 hard bake + inspect -->
+    <rect x="440" y="240" width="190" height="140" rx="8" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="535" y="262" text-anchor="middle" font-weight="bold">⑦ 하드베이크·검사</text>
+    <rect x="465" y="310" width="140" height="30" fill="#9e9e9e"/>
+    <rect x="465" y="296" width="35" height="14" fill="#e88" />
+    <rect x="570" y="296" width="35" height="14" fill="#e88"/>
+    <text x="535" y="288" text-anchor="middle" font-size="11" fill="#1a5">CD·오버레이 측정</text>
+    <text x="535" y="362" text-anchor="middle" font-size="12">PR을 단단하게(식각·주입 내성)</text>
+    <text x="535" y="376" text-anchor="middle" font-size="12">불합격이면 PR 벗기고 재작업</text>
+
+    <!-- 8 transfer -->
+    <rect x="650" y="240" width="190" height="140" rx="8" fill="#fff8ec" stroke="#d1a14a"/>
+    <text x="745" y="262" text-anchor="middle" font-weight="bold">⑧ 식각/주입 → PR 제거</text>
+    <rect x="675" y="320" width="140" height="20" fill="#9e9e9e"/>
+    <rect x="675" y="306" width="35" height="14" fill="#9e9e9e"/>
+    <rect x="780" y="306" width="35" height="14" fill="#9e9e9e"/>
+    <text x="745" y="362" text-anchor="middle" font-size="12">PR 무늬가 아래 막으로 옮겨짐</text>
+    <text x="745" y="376" text-anchor="middle" font-size="12">(11강 식각, 13강 이온주입)</text>
+  </g>
+  <line x1="210" y1="310" x2="228" y2="310" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="420" y1="310" x2="438" y2="310" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="630" y1="310" x2="648" y2="310" stroke="#555" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="16" font-weight="bold" fill="#222">(가) NA ↑ → 더 가는 선, 더 얕은 초점</text>
+
+  <!-- low NA -->
+  <g>
+    <rect x="70" y="60" width="160" height="16" rx="8" fill="#cfe3f7" stroke="#5a8fc6"/>
+    <text x="150" y="54" text-anchor="middle" font-size="12" fill="#333">투영 렌즈 (작은 NA)</text>
+    <path d="M110,76 L150,260 L190,76 Z" fill="#b9a3e8" fill-opacity="0.45" stroke="#6a3fb5"/>
+    <path d="M150,260 L110,380 M150,260 L190,380" stroke="#6a3fb5" stroke-dasharray="4,3"/>
+    <rect x="128" y="215" width="44" height="90" fill="#ffe08a" fill-opacity="0.55" stroke="#c9a227"/>
+    <line x1="182" y1="215" x2="182" y2="305" stroke="#a07c00"/><text x="188" y="265" font-size="12" fill="#7a5c00">DOF 깊음</text>
+    <line x1="150" y1="76" x2="150" y2="260" stroke="#999" stroke-dasharray="2,3"/>
+    <text x="158" y="140" font-size="12" fill="#444">θ 작음</text>
+    <text x="150" y="400" text-anchor="middle" font-size="13" fill="#222">초점 맺힌 점이 크다 → 해상도 ↓</text>
+  </g>
+
+  <!-- high NA -->
+  <g>
+    <rect x="300" y="60" width="200" height="16" rx="8" fill="#cfe3f7" stroke="#5a8fc6"/>
+    <text x="400" y="54" text-anchor="middle" font-size="12" fill="#333">투영 렌즈 (큰 NA)</text>
+    <path d="M310,76 L400,260 L490,76 Z" fill="#b9a3e8" fill-opacity="0.45" stroke="#6a3fb5"/>
+    <path d="M400,260 L330,380 M400,260 L470,380" stroke="#6a3fb5" stroke-dasharray="4,3"/>
+    <rect x="378" y="243" width="44" height="34" fill="#ffe08a" fill-opacity="0.55" stroke="#c9a227"/>
+    <line x1="432" y1="243" x2="432" y2="277" stroke="#a07c00"/><text x="438" y="265" font-size="12" fill="#7a5c00">DOF 얕음</text>
+    <line x1="400" y1="76" x2="400" y2="260" stroke="#999" stroke-dasharray="2,3"/>
+    <text x="408" y="140" font-size="12" fill="#444">θ 큼</text>
+    <text x="400" y="400" text-anchor="middle" font-size="13" fill="#222">점이 작다 → 해상도 ↑, 초점 여유 ↓</text>
+  </g>
+
+  <!-- equations / table -->
+  <g font-size="13" fill="#222">
+    <text x="540" y="30" font-size="16" font-weight="bold">(나) 두 식과 세대별 대략값</text>
+    <rect x="540" y="48" width="300" height="70" rx="6" fill="#f5f7fb" stroke="#8aa0c8"/>
+    <text x="555" y="72">해상도  R = k₁ · λ / NA</text>
+    <text x="555" y="96">초점심도 DOF = k₂ · λ / NA²</text>
+    <text x="555" y="112" font-size="11" fill="#555">NA = n · sinθ  (n: 렌즈와 웨이퍼 사이 매질 굴절률)</text>
+
+    <g transform="translate(540,140)">
+      <rect width="300" height="26" fill="#e8edf6"/>
+      <text x="8" y="18" font-weight="bold">광원</text><text x="110" y="18" font-weight="bold">λ</text><text x="175" y="18" font-weight="bold">NA</text><text x="225" y="18" font-weight="bold">R (k₁=0.3)</text>
+      <text x="8" y="48">KrF</text><text x="110" y="48">248 nm</text><text x="175" y="48">~0.8</text><text x="230" y="48">~93 nm</text>
+      <text x="8" y="74">ArF (건식)</text><text x="110" y="74">193 nm</text><text x="175" y="74">~0.93</text><text x="230" y="74">~62 nm</text>
+      <text x="8" y="100">ArF 액침</text><text x="110" y="100">193 nm</text><text x="175" y="100">1.35</text><text x="230" y="100">~43 nm</text>
+      <text x="8" y="126">EUV</text><text x="110" y="126">13.5 nm</text><text x="175" y="126">0.33</text><text x="230" y="126">~12 nm</text>
+      <text x="8" y="152">High-NA EUV</text><text x="110" y="152">13.5 nm</text><text x="175" y="152">0.55</text><text x="230" y="152">~7 nm</text>
+      <line x1="0" y1="56" x2="300" y2="56" stroke="#ddd"/><line x1="0" y1="82" x2="300" y2="82" stroke="#ddd"/><line x1="0" y1="108" x2="300" y2="108" stroke="#ddd"/><line x1="0" y1="134" x2="300" y2="134" stroke="#ddd"/>
+      <text x="0" y="182" font-size="11" fill="#555">R은 반피치 기준 단순 계산값. k₁을 0.3으로 고정한 비교용이며</text>
+      <text x="0" y="198" font-size="11" fill="#555">실제 양산 해상도는 공정·레지스트·마스크 기술에 따라 다르다.</text>
+    </g>
+  </g>
+</svg>
