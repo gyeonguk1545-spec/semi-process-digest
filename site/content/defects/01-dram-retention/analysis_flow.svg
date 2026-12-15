@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="760" height="600" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker></defs>
+<rect x="230" y="14" width="300" height="40" rx="8" fill="#2f3b52" stroke="#2f3b52" stroke-width="1.4"/>
+<text x="380.0" y="38.5" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700">고온 리프레시 테스트에서 리텐션 불량</text>
+<path d="M380,54 L380,78" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="260" y="80" width="240" height="38" rx="8" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="1.4"/>
+<text x="380.0" y="103.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">불량 비트는 어떤 모양으로 모였나?</text>
+<path d="M380,118 L380,134 L135,134 L135,150" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,118 L380,150" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,134 L625,134 L625,150" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="152" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="135.0" y="171.5" font-size="12.5" fill="#222" text-anchor="middle">행·열·블록 단위로 줄지어</text>
+<rect x="265" y="152" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="380.0" y="171.5" font-size="12.5" fill="#222" text-anchor="middle">랜덤한 단일 비트</text>
+<rect x="510" y="152" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="625.0" y="171.5" font-size="12.5" fill="#222" text-anchor="middle">웨이퍼 특정 위치에 뭉침</text>
+<path d="M135,182 L135,198" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M625,182 L625,198" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,182 L380,198" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="200" width="230" height="64" rx="8" fill="#fff6e5" stroke="#e08a1e" stroke-width="1.4"/>
+<text x="135.0" y="219.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">셀이 아닌 회로 쪽 의심</text>
+<text x="135.0" y="236.5" font-size="12.5" fill="#222" text-anchor="middle">워드라인·비트라인 단락·저항,</text>
+<text x="135.0" y="253.5" font-size="12.5" fill="#222" text-anchor="middle">센스앰프 → 다른 케이스로</text>
+<rect x="510" y="200" width="230" height="64" rx="8" fill="#fff6e5" stroke="#e08a1e" stroke-width="1.4"/>
+<text x="625.0" y="219.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">국부 결함 의심</text>
+<text x="625.0" y="236.5" font-size="12.5" fill="#222" text-anchor="middle">결함 검사 맵과 겹쳐 보기,</text>
+<text x="625.0" y="253.5" font-size="12.5" fill="#222" text-anchor="middle">장비·챔버·슬롯 이력 추적</text>
+<rect x="265" y="200" width="230" height="40" rx="8" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="1.4"/>
+<text x="380.0" y="224.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">온도를 바꿔 활성화 에너지(Ea)</text>
+<path d="M380,240 L380,276 L135,276 L135,290" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,240 L380,290" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,276 L625,276 L625,290" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="292" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="135.0" y="311.5" font-size="12.5" fill="#222" text-anchor="middle">Ea ≈ 0.55–0.6 eV</text>
+<rect x="265" y="292" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="380.0" y="311.5" font-size="12.5" fill="#222" text-anchor="middle">Ea 작음 (온도에 둔감)</text>
+<rect x="510" y="292" width="230" height="30" rx="8" fill="#f4f4f2" stroke="#bbb" stroke-width="1.4"/>
+<text x="625.0" y="311.5" font-size="12.5" fill="#222" text-anchor="middle">Cs 부족·셀 Vth 이상 동반</text>
+<path d="M135,322 L135,338" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M625,322 L625,338" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M380,322 L380,338" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="340" width="230" height="98" rx="8" fill="#fbe3e6" stroke="#c62f45" stroke-width="1.4"/>
+<text x="135.0" y="359.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">중간갭 트랩을 통한 생성</text>
+<text x="135.0" y="376.5" font-size="12.5" fill="#222" text-anchor="middle">→ 금속 오염: TXRF·VPD-ICP-MS,</text>
+<text x="135.0" y="393.5" font-size="12.5" fill="#222" text-anchor="middle">   소수 캐리어 수명(μ-PCD·SPV)</text>
+<text x="135.0" y="410.5" font-size="12.5" fill="#222" text-anchor="middle">→ 주입·식각 손상: 결함 TEM</text>
+<text x="135.0" y="427.5" font-size="12.5" fill="#222" text-anchor="middle">→ 열처리·수소 패시베이션 이력</text>
+<rect x="510" y="340" width="230" height="98" rx="8" fill="#fbe3e6" stroke="#c62f45" stroke-width="1.4"/>
+<text x="625.0" y="359.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">셀 자체 특성 문제</text>
+<text x="625.0" y="376.5" font-size="12.5" fill="#222" text-anchor="middle">→ 커패시터 누설·용량: Case 2·3</text>
+<text x="625.0" y="393.5" font-size="12.5" fill="#222" text-anchor="middle">→ 셀 트랜지스터 서브스레숄드:</text>
+<text x="625.0" y="410.5" font-size="12.5" fill="#222" text-anchor="middle">   WAT 셀 Vth·Ioff, 게이트 CD,</text>
+<text x="625.0" y="427.5" font-size="12.5" fill="#222" text-anchor="middle">   워드라인 리세스 깊이</text>
+<rect x="265" y="340" width="230" height="56" rx="8" fill="#e8f0fb" stroke="#1f5fa8" stroke-width="1.4"/>
+<text x="380.0" y="364.0" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">워드라인 음전압을 키우면</text>
+<text x="380.0" y="381.0" font-size="12.5" fill="#222" text-anchor="middle">더 나빠지나?</text>
+<path d="M430,396 L430,470" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M330,396 L330,454 L135,454 L135,468" fill="none" stroke="#666" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="232" y="448" font-size="12" fill="#1f5fa8" text-anchor="middle" font-weight="700">예</text>
+<text x="440" y="440" font-size="12" fill="#1f5fa8" font-weight="700">아니오</text>
+<rect x="20" y="470" width="230" height="98" rx="8" fill="#fbe3e6" stroke="#c62f45" stroke-width="1.4"/>
+<text x="135.0" y="489.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">GIDL (밴드 간 터널링)</text>
+<text x="135.0" y="506.5" font-size="12.5" fill="#222" text-anchor="middle">→ 게이트–접합 겹침 길이,</text>
+<text x="135.0" y="523.5" font-size="12.5" fill="#222" text-anchor="middle">   SN 접합 도핑 급준도(SIMS),</text>
+<text x="135.0" y="540.5" font-size="12.5" fill="#222" text-anchor="middle">→ 워드라인 리세스 깊이·</text>
+<text x="135.0" y="557.5" font-size="12.5" fill="#222" text-anchor="middle">   게이트 산화막 두께</text>
+<rect x="265" y="472" width="230" height="98" rx="8" fill="#fbe3e6" stroke="#c62f45" stroke-width="1.4"/>
+<text x="380.0" y="491.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">전계 증강 트랩 누설</text>
+<text x="380.0" y="508.5" font-size="12.5" fill="#222" text-anchor="middle">→ 접합이 너무 급격(전계↑):</text>
+<text x="380.0" y="525.5" font-size="12.5" fill="#222" text-anchor="middle">   SN 주입 도즈·에너지,</text>
+<text x="380.0" y="542.5" font-size="12.5" fill="#222" text-anchor="middle">   열처리로 퍼진 정도</text>
+<text x="380.0" y="559.5" font-size="12.5" fill="#222" text-anchor="middle">→ 국부 전계 시뮬레이션(TCAD)</text>
+<rect x="510" y="470" width="230" height="98" rx="8" fill="#fff6e5" stroke="#e08a1e" stroke-width="1.4"/>
+<text x="625.0" y="489.5" font-size="12.5" fill="#222" text-anchor="middle" font-weight="700">VRT 셀 의심</text>
+<text x="625.0" y="506.5" font-size="12.5" fill="#222" text-anchor="middle">반복 측정하면 통과/실패가</text>
+<text x="625.0" y="523.5" font-size="12.5" fill="#222" text-anchor="middle">들쭉날쭉 → 결함 하나가</text>
+<text x="625.0" y="540.5" font-size="12.5" fill="#222" text-anchor="middle">두 상태를 오감</text>
+<text x="625.0" y="557.5" font-size="12.5" fill="#222" text-anchor="middle">→ 스크리닝 반복·여유 확대</text>
+<text x="750" y="592" font-size="11" fill="#999" text-anchor="end">실제 분석은 여러 갈래를 동시에 확인한다 (단순화한 흐름)</text>
+</svg>

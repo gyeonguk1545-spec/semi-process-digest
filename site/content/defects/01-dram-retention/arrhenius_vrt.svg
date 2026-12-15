@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 380" width="780" height="380" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="780" height="380" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="70" y="30" font-size="14" font-weight="700" fill="#222">(가) 온도를 바꿔 원인 가르기</text>
+<rect x="70" y="50" width="220" height="250" fill="none" stroke="#888"/>
+<text x="180.0" y="322" font-size="12" fill="#333" text-anchor="middle">1000 / T  (오른쪽 = 낮은 온도)</text>
+<text x="30" y="175.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 30 175.0)">리텐션 시간 (로그)</text>
+<text x="85" y="44" font-size="11" fill="#888" text-anchor="middle">125 °C</text>
+<text x="150" y="44" font-size="11" fill="#888" text-anchor="middle">85 °C</text>
+<text x="275" y="44" font-size="11" fill="#888" text-anchor="middle">25 °C</text>
+<line x1="80" y1="275" x2="280" y2="70" stroke="#1f5fa8" stroke-width="2.6"/>
+<text x="298" y="70" font-size="12" fill="#1f5fa8" font-weight="700">Ea ≈ 1.1 eV</text>
+<text x="298" y="86" font-size="12" fill="#1f5fa8">확산 전류 (≈ Eg)</text>
+<line x1="80" y1="275" x2="280" y2="150" stroke="#c62f45" stroke-width="2.6"/>
+<text x="298" y="150" font-size="12" fill="#c62f45" font-weight="700">Ea ≈ 0.55–0.6 eV</text>
+<text x="298" y="166" font-size="12" fill="#c62f45">트랩 생성 (≈ Eg/2)</text>
+<line x1="80" y1="275" x2="280" y2="225" stroke="#e08a1e" stroke-width="2.6"/>
+<text x="298" y="225" font-size="12" fill="#e08a1e" font-weight="700">Ea 작음 (&lt; 0.5 eV)</text>
+<text x="298" y="241" font-size="12" fill="#e08a1e">전계 증강·터널링</text>
+<text x="80" y="350" font-size="11.5" fill="#555">기울기 = 활성화 에너지. t ∝ exp(Ea / kT)</text>
+<text x="470" y="30" font-size="14" font-weight="700" fill="#222">(나) 가변 리텐션 시간(VRT) 셀</text>
+<rect x="470" y="50" width="280" height="250" fill="none" stroke="#888"/>
+<text x="610.0" y="322" font-size="12" fill="#333" text-anchor="middle">같은 셀을 반복 측정 (시간 →)</text>
+<text x="454" y="175.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 454 175.0)">리텐션 시간</text>
+<line x1="470" y1="190" x2="750" y2="190" stroke="#c62f45" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="475" y="205" font-size="11" fill="#c62f45">리프레시 한계</text>
+<path d="M470,110 L545,110 L545,235 L568,235 L568,110 L620,110 L620,235 L634,235 L634,110 L700,110 L700,235 L725,235 L725,110 L750,110" fill="none" stroke="#333" stroke-width="2.4"/>
+<text x="478" y="98" font-size="12" fill="#333">높은 상태: 통과</text>
+<text x="478" y="257" font-size="12" fill="#c62f45">낮은 상태: 불량</text>
+<text x="470" y="350" font-size="11.5" fill="#555">한 번 통과해도 나중에 실패 → 스크리닝이 어렵다</text>
+<text x="770" y="372" font-size="11" fill="#999" text-anchor="end">개념도 — 숫자는 가상의 예시</text>
+</svg>

@@ -131,3 +131,4 @@ a:hover { text-decoration: underline; }
   .post-head h1 { font-size: 1.5rem; }
   .thumb { width: 84px; height: 64px; }
 }
+.lesson-list .pts b { color: var(--fg, inherit); font-weight: 600; margin-right: 4px; }

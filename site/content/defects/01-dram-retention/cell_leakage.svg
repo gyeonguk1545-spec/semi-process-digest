@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62f45"/></marker>
+  </defs>
+  <rect width="800" height="470" fill="#fff"/>
+  <!-- 층간 절연막 -->
+  <rect x="30" y="10" width="500" height="160" fill="#f7f7f5"/>
+  <!-- 기판 -->
+  <rect x="30" y="170" width="500" height="260" fill="#efe8da"/>
+  <text x="60" y="418" font-size="13" fill="#6b5a3a">p형 웰 (기판)</text>
+  <!-- STI -->
+  <rect x="30" y="170" width="40" height="170" fill="#dcdcdc"/>
+  <rect x="490" y="170" width="40" height="170" fill="#dcdcdc"/>
+  <text x="510" y="262" font-size="12" fill="#555" text-anchor="middle">STI</text>
+  <text x="50" y="262" font-size="12" fill="#555" text-anchor="middle">STI</text>
+  <!-- N+ 영역 -->
+  <rect x="70" y="170" width="78" height="36" fill="#9cc3e6"/>
+  <rect x="202" y="170" width="126" height="32" fill="#9cc3e6"/>
+  <rect x="382" y="170" width="108" height="40" fill="#9cc3e6"/>
+  <text x="225" y="194" font-size="12" fill="#1d4f7a">N+</text>
+  <text x="470" y="198" font-size="12" fill="#1d4f7a" text-anchor="middle">N+</text>
+  <!-- 공핍층 -->
+  <path d="M376 170 L376 226 L490 226" fill="none" stroke="#1d4f7a" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <!-- 매립 워드라인 2개 -->
+  <g>
+    <rect x="148" y="170" width="54" height="152" rx="10" fill="#f2c94c"/>
+    <rect x="153" y="170" width="44" height="147" rx="8" fill="#cfe0f0"/>
+    <rect x="153" y="236" width="44" height="81" rx="8" fill="#56657f"/>
+    <text x="175" y="282" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">WL</text>
+  </g>
+  <g>
+    <rect x="328" y="170" width="54" height="152" rx="10" fill="#f2c94c"/>
+    <rect x="333" y="170" width="44" height="147" rx="8" fill="#cfe0f0"/>
+    <rect x="333" y="236" width="44" height="81" rx="8" fill="#56657f"/>
+    <text x="355" y="282" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">WL</text>
+  </g>
+  <!-- 비트라인 -->
+  <rect x="245" y="120" width="40" height="50" fill="#b5b5b5"/>
+  <rect x="200" y="104" width="130" height="18" fill="#5f8f5f"/>
+  <text x="265" y="117" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">BL</text>
+  <!-- 오른쪽 셀: SNC + 커패시터 -->
+  <rect x="410" y="105" width="50" height="65" fill="#b5b5b5"/>
+  <text x="435" y="146" font-size="12" fill="#333" text-anchor="middle">SNC</text>
+  <rect x="400" y="22" width="70" height="83" rx="6" fill="#d6d6d6" stroke="#555"/>
+  <rect x="410" y="30" width="50" height="75" fill="#f2c94c"/>
+  <rect x="414" y="34" width="42" height="71" fill="#9a9a9a"/>
+  <text x="478" y="48" font-size="12" fill="#333">커패시터</text>
+  <text x="478" y="64" font-size="12" fill="#333">(Cs)</text>
+  <!-- 왼쪽 이웃 셀 (흐리게) -->
+  <g opacity="0.45">
+    <rect x="85" y="105" width="44" height="65" fill="#b5b5b5"/>
+    <rect x="76" y="22" width="62" height="83" rx="6" fill="#d6d6d6" stroke="#555"/>
+    <rect x="85" y="30" width="44" height="75" fill="#f2c94c"/>
+    <rect x="89" y="34" width="36" height="71" fill="#9a9a9a"/>
+  </g>
+  <text x="107" y="140" font-size="12" fill="#777" text-anchor="middle">이웃 셀</text>
+
+  <!-- 누설 경로 -->
+  <line x1="448" y1="212" x2="448" y2="268" stroke="#c62f45" stroke-width="2.6" marker-end="url(#ar)"/>
+  <circle cx="470" cy="256" r="11" fill="#c62f45"/><text x="470" y="261" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+
+  <line x1="393" y1="200" x2="418" y2="240" stroke="#c62f45" stroke-width="2.6" marker-end="url(#ar)"/>
+  <circle cx="420" cy="262" r="11" fill="#c62f45"/><text x="420" y="267" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+
+  <path d="M386 214 Q398 352 355 348 Q312 352 322 210" fill="none" stroke="#c62f45" stroke-width="2.6" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+  <circle cx="355" cy="370" r="11" fill="#c62f45"/><text x="355" y="375" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+
+  <line x1="440" y1="70" x2="392" y2="70" stroke="#c62f45" stroke-width="2.6" marker-end="url(#ar)"/>
+  <circle cx="375" cy="70" r="11" fill="#c62f45"/><text x="375" y="75" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+
+  <!-- 범례 -->
+  <text x="550" y="34" font-size="15" font-weight="700" fill="#222">저장된 전하가 새는 길</text>
+  <g font-size="12.5" fill="#333">
+    <circle cx="560" cy="64" r="9" fill="#c62f45"/><text x="560" y="68.5" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+    <text x="576" y="68" font-weight="700">접합 누설</text>
+    <text x="576" y="86">공핍층 속 결함(트랩)을 거쳐</text>
+    <text x="576" y="102">전자–정공이 생성됨. 금속 오염·</text>
+    <text x="576" y="118">주입·식각 손상, 강한 전계에서 ↑</text>
+
+    <circle cx="560" cy="148" r="9" fill="#c62f45"/><text x="560" y="152.5" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+    <text x="576" y="152" font-weight="700">GIDL (게이트 유발 드레인 누설)</text>
+    <text x="576" y="170">워드라인과 N+ 접합이 겹친 곳의</text>
+    <text x="576" y="186">밴드 간 터널링. WL 음전압·</text>
+    <text x="576" y="202">높은 도핑에서 ↑</text>
+
+    <circle cx="560" cy="232" r="9" fill="#c62f45"/><text x="560" y="236.5" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+    <text x="576" y="236" font-weight="700">셀 트랜지스터 서브스레숄드</text>
+    <text x="576" y="254">꺼진 채널로 비트라인 쪽 누설.</text>
+    <text x="576" y="270">셀 Vth 가 낮으면 ↑</text>
+
+    <circle cx="560" cy="300" r="9" fill="#c62f45"/><text x="560" y="304.5" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+    <text x="576" y="304" font-weight="700">커패시터 유전막 누설</text>
+    <text x="576" y="322">High-k 막의 결함·얇은 곳 (Case 3)</text>
+  </g>
+  <line x1="550" y1="350" x2="780" y2="350" stroke="#ddd"/>
+  <g font-size="12" fill="#555">
+    <rect x="552" y="364" width="16" height="12" fill="#f2c94c"/><text x="576" y="375">게이트 산화막·유전막</text>
+    <rect x="552" y="386" width="16" height="12" fill="#9cc3e6"/><text x="576" y="397">N+ 접합 (점선: 공핍층 경계)</text>
+    <rect x="552" y="408" width="16" height="12" fill="#56657f"/><text x="576" y="419">워드라인 금속 (매립형)</text>
+    <rect x="552" y="430" width="16" height="12" fill="#cfe0f0"/><text x="576" y="441">캡핑 절연막</text>
+  </g>
+</svg>
