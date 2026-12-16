@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 430" width="870" height="430" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="870" height="430" fill="#fff"/>
+<text x="20" y="26" font-size="14" font-weight="bold" fill="#222">(가) 저전압 EDS 불량 다이 맵</text>
+<circle cx="215" cy="215" r="165" fill="#f4f4f4" stroke="#555" stroke-width="1.5"/>
+<rect x="62" y="172" width="20" height="20" fill="#e07a7a"/>
+<rect x="62" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="62" y="216" width="20" height="20" fill="#e07a7a"/>
+<rect x="62" y="238" width="20" height="20" fill="#e07a7a"/>
+<rect x="84" y="128" width="20" height="20" fill="#e07a7a"/>
+<rect x="84" y="150" width="20" height="20" fill="#e07a7a"/>
+<rect x="84" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="84" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="84" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="84" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="84" y="260" width="20" height="20" fill="#e07a7a"/>
+<rect x="84" y="282" width="20" height="20" fill="#e07a7a"/>
+<rect x="106" y="106" width="20" height="20" fill="#e07a7a"/>
+<rect x="106" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="106" y="304" width="20" height="20" fill="#e07a7a"/>
+<rect x="128" y="84" width="20" height="20" fill="#e07a7a"/>
+<rect x="128" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="128" y="326" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="84" width="20" height="20" fill="#e07a7a"/>
+<rect x="150" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="150" y="326" width="20" height="20" fill="#e07a7a"/>
+<rect x="172" y="62" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="84" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="128" width="20" height="20" fill="#e07a7a"/>
+<rect x="172" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="326" width="20" height="20" fill="#cfe3cf"/>
+<rect x="172" y="348" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="62" width="20" height="20" fill="#e07a7a"/>
+<rect x="194" y="84" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="172" width="20" height="20" fill="#e07a7a"/>
+<rect x="194" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="326" width="20" height="20" fill="#cfe3cf"/>
+<rect x="194" y="348" width="20" height="20" fill="#e07a7a"/>
+<rect x="216" y="62" width="20" height="20" fill="#e07a7a"/>
+<rect x="216" y="84" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="216" width="20" height="20" fill="#e07a7a"/>
+<rect x="216" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="326" width="20" height="20" fill="#cfe3cf"/>
+<rect x="216" y="348" width="20" height="20" fill="#e07a7a"/>
+<rect x="238" y="62" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="84" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="260" width="20" height="20" fill="#e07a7a"/>
+<rect x="238" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="326" width="20" height="20" fill="#cfe3cf"/>
+<rect x="238" y="348" width="20" height="20" fill="#e07a7a"/>
+<rect x="260" y="84" width="20" height="20" fill="#e07a7a"/>
+<rect x="260" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="260" y="304" width="20" height="20" fill="#e07a7a"/>
+<rect x="260" y="326" width="20" height="20" fill="#e07a7a"/>
+<rect x="282" y="84" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="106" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="304" width="20" height="20" fill="#cfe3cf"/>
+<rect x="282" y="326" width="20" height="20" fill="#e07a7a"/>
+<rect x="304" y="106" width="20" height="20" fill="#e07a7a"/>
+<rect x="304" y="128" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="150" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="260" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="282" width="20" height="20" fill="#cfe3cf"/>
+<rect x="304" y="304" width="20" height="20" fill="#e07a7a"/>
+<rect x="326" y="128" width="20" height="20" fill="#e07a7a"/>
+<rect x="326" y="150" width="20" height="20" fill="#e07a7a"/>
+<rect x="326" y="172" width="20" height="20" fill="#cfe3cf"/>
+<rect x="326" y="194" width="20" height="20" fill="#cfe3cf"/>
+<rect x="326" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="326" y="238" width="20" height="20" fill="#cfe3cf"/>
+<rect x="326" y="260" width="20" height="20" fill="#e07a7a"/>
+<rect x="326" y="282" width="20" height="20" fill="#e07a7a"/>
+<rect x="348" y="172" width="20" height="20" fill="#e07a7a"/>
+<rect x="348" y="194" width="20" height="20" fill="#e07a7a"/>
+<rect x="348" y="216" width="20" height="20" fill="#cfe3cf"/>
+<rect x="348" y="238" width="20" height="20" fill="#e07a7a"/>
+<path d="M208,380 L215,372 L222,380" fill="#fff" stroke="#555"/>
+<rect x="60" y="398" width="14" height="14" fill="#cfe3cf"/><text x="80" y="410" font-size="12" fill="#333">통과</text>
+<rect x="130" y="398" width="14" height="14" fill="#e07a7a"/><text x="150" y="410" font-size="12" fill="#333">불량 (가장자리 링에 집중)</text>
+<text x="440" y="26" font-size="14" font-weight="bold" fill="#222">(나) 반경별 Cs TEG (중심 = 100 %)</text>
+<line x1="500" y1="330" x2="840" y2="330" stroke="#333" stroke-width="1.4"/><line x1="500" y1="60" x2="500" y2="330" stroke="#333" stroke-width="1.4"/>
+<text x="500" y="346" font-size="11" fill="#444" text-anchor="middle">0</text>
+<text x="568" y="346" font-size="11" fill="#444" text-anchor="middle">30</text>
+<text x="636" y="346" font-size="11" fill="#444" text-anchor="middle">60</text>
+<text x="704" y="346" font-size="11" fill="#444" text-anchor="middle">90</text>
+<text x="772" y="346" font-size="11" fill="#444" text-anchor="middle">120</text>
+<text x="840" y="346" font-size="11" fill="#444" text-anchor="middle">150</text>
+<text x="494" y="334" font-size="11" fill="#444" text-anchor="end">85</text>
+<text x="494" y="266" font-size="11" fill="#444" text-anchor="end">90</text>
+<text x="494" y="199" font-size="11" fill="#444" text-anchor="end">95</text>
+<text x="494" y="132" font-size="11" fill="#444" text-anchor="end">100</text>
+<text x="494" y="64" font-size="11" fill="#444" text-anchor="end">105</text>
+<text x="670" y="370" font-size="13" fill="#222" text-anchor="middle">웨이퍼 반경 (mm)</text>
+<text x="448" y="195" font-size="13" fill="#222" text-anchor="middle" transform="rotate(-90 448 195)">Cs (%)</text>
+<line x1="500" y1="195.0" x2="840" y2="195.0" stroke="#c62f45" stroke-dasharray="6 4" stroke-width="1.5"/>
+<text x="508" y="211" font-size="11" fill="#c62f45">하한 관리선 (가정 95 %)</text>
+<polyline fill="none" stroke="#c62f45" stroke-width="2.5" points="500.0,127.5 509.1,127.5 518.1,127.5 527.2,127.5 536.3,127.5 545.3,127.5 554.4,127.5 563.5,127.5 572.5,127.5 581.6,127.5 590.7,127.5 599.7,127.5 608.8,127.5 617.9,127.5 626.9,127.5 636.0,127.5 645.1,127.5 654.1,127.5 663.2,127.5 672.3,127.5 681.3,127.5 690.4,127.5 699.5,127.5 708.5,127.5 717.6,127.5 726.7,127.5 735.7,127.5 744.8,128.3 753.9,131.8 762.9,138.1 772.0,147.2 781.1,159.1 790.1,173.8 799.2,191.4 808.3,211.7 817.3,234.8 826.4,260.8 835.5,289.5"/>
+<polyline fill="none" stroke="#1d4f7a" stroke-width="2.5" points="500.0,127.5 509.1,127.5 518.1,127.5 527.2,127.5 536.3,127.5 545.3,127.5 554.4,127.5 563.5,127.5 572.5,127.5 581.6,127.5 590.7,127.5 599.7,127.5 608.8,127.5 617.9,127.5 626.9,127.5 636.0,127.5 645.1,127.5 654.1,127.5 663.2,127.5 672.3,127.5 681.3,127.5 690.4,127.5 699.5,127.5 708.5,127.5 717.6,127.5 726.7,127.5 735.7,127.5 744.8,127.7 753.9,128.4 762.9,129.7 772.0,131.6 781.1,134.1 790.1,137.2 799.2,140.8 808.3,145.0 817.3,149.9 826.4,155.3 835.5,161.2"/>
+<text x="636" y="107" font-size="12" fill="#1d4f7a">정상 로트 / 조치 후</text>
+<text x="677" y="303" font-size="12" fill="#c62f45">불량 로트: 가장자리 Cs↓</text>
+<text x="440" y="410" font-size="11" fill="#666">예: 식각 에지 링 마모 → 가장자리 홀 기울어짐·깊이↓. 숫자는 가상의 예시.</text>
+</svg>
