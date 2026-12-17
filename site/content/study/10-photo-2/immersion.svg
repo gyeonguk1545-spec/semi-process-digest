@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="860" height="470" fill="#ffffff"/>
+  <text x="20" y="30" font-size="16" font-weight="bold" fill="#222">(가) 건식 ArF와 액침 ArF — 렌즈 아래를 물로 채우면 NA가 1을 넘는다</text>
+
+  <!-- dry -->
+  <g>
+    <text x="210" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">건식 (렌즈–공기–웨이퍼)</text>
+    <path d="M120,80 L300,80 L300,120 Q210,150 120,120 Z" fill="#cfe3f7" stroke="#5a8fc6"/>
+    <text x="210" y="105" text-anchor="middle" font-size="12" fill="#2a5a8a">마지막 렌즈</text>
+    <rect x="80" y="210" width="260" height="22" fill="#9aa5b1"/>
+    <rect x="80" y="200" width="260" height="10" fill="#e9a3a3"/>
+    <text x="210" y="226" text-anchor="middle" font-size="12" fill="#fff">웨이퍼</text>
+    <text x="350" y="208" font-size="11" fill="#a33">PR</text>
+    <line x1="170" y1="132" x2="210" y2="200" stroke="#6a3fb5" stroke-width="2"/>
+    <line x1="250" y1="132" x2="210" y2="200" stroke="#6a3fb5" stroke-width="2"/>
+    <line x1="130" y1="128" x2="105" y2="150" stroke="#c0392b" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="40" y="168" font-size="11" fill="#c0392b">큰 각의 빛은</text>
+    <text x="40" y="182" font-size="11" fill="#c0392b">계면에서 전반사</text>
+    <text x="262" y="178" font-size="12" fill="#444">공기 n = 1</text>
+    <text x="210" y="258" text-anchor="middle" font-size="13" fill="#222">NA = 1 × sinθ &lt; 1 (실제 약 0.93)</text>
+  </g>
+
+  <!-- immersion -->
+  <g>
+    <text x="640" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">액침 (렌즈–물–웨이퍼)</text>
+    <path d="M550,80 L730,80 L730,120 Q640,150 550,120 Z" fill="#cfe3f7" stroke="#5a8fc6"/>
+    <text x="640" y="105" text-anchor="middle" font-size="12" fill="#2a5a8a">마지막 렌즈</text>
+    <path d="M520,128 Q640,150 760,128 L775,200 L505,200 Z" fill="#bfe8f5" fill-opacity="0.8" stroke="#3aa0c8"/>
+    <rect x="490" y="210" width="300" height="22" fill="#9aa5b1"/>
+    <rect x="490" y="200" width="300" height="10" fill="#e9a3a3"/>
+    <text x="640" y="226" text-anchor="middle" font-size="12" fill="#fff">웨이퍼 (스캔하며 이동)</text>
+    <line x1="570" y1="132" x2="640" y2="200" stroke="#6a3fb5" stroke-width="2"/>
+    <line x1="710" y1="132" x2="640" y2="200" stroke="#6a3fb5" stroke-width="2"/>
+    <line x1="600" y1="138" x2="640" y2="200" stroke="#6a3fb5" stroke-width="1.5" opacity="0.6"/>
+    <line x1="680" y1="138" x2="640" y2="200" stroke="#6a3fb5" stroke-width="1.5" opacity="0.6"/>
+    <text x="512" y="192" font-size="12" fill="#1f6f8b">초순수 n ≈ 1.44</text>
+    <text x="640" y="258" text-anchor="middle" font-size="13" fill="#222">NA = 1.44 × sinθ → 최대 약 1.35</text>
+  </g>
+
+  <!-- generations -->
+  <text x="20" y="300" font-size="16" font-weight="bold" fill="#222">(나) 광원 세대와 대략적 단일 노광 한계 (R = k₁·λ/NA, k₁ = 0.3으로 단순 계산)</text>
+  <g font-size="13" fill="#222">
+    <rect x="20" y="315" width="820" height="28" fill="#eef2f7"/>
+    <text x="40" y="334" font-weight="bold">광원</text><text x="250" y="334" font-weight="bold">파장</text><text x="380" y="334" font-weight="bold">대표 NA</text><text x="520" y="334" font-weight="bold">R (반피치)</text><text x="660" y="334" font-weight="bold">비고</text>
+    <text x="40" y="364">KrF 엑시머 레이저</text><text x="250" y="364">248 nm</text><text x="380" y="364">~0.9</text><text x="520" y="364">~80 nm</text><text x="660" y="364">덜 미세한 층에 지금도 사용</text>
+    <text x="40" y="390">ArF 건식</text><text x="250" y="390">193 nm</text><text x="380" y="390">~0.93</text><text x="520" y="390">~60 nm</text><text x="660" y="390"></text>
+    <text x="40" y="416">ArF 액침 (ArFi)</text><text x="250" y="416">193 nm</text><text x="380" y="416">1.35</text><text x="520" y="416">~43 nm</text><text x="660" y="416">+ 멀티패터닝으로 연장</text>
+    <text x="40" y="442">EUV (Low-NA / High-NA)</text><text x="250" y="442">13.5 nm</text><text x="380" y="442">0.33 / 0.55</text><text x="520" y="442">~12 / ~7 nm</text><text x="660" y="442">반사 광학계, 진공</text>
+    <line x1="20" y1="372" x2="840" y2="372" stroke="#ddd"/><line x1="20" y1="398" x2="840" y2="398" stroke="#ddd"/><line x1="20" y1="424" x2="840" y2="424" stroke="#ddd"/>
+  </g>
+  <text x="20" y="465" font-size="11" fill="#777">※ (나)의 R은 k₁ = 0.3을 가정한 단순 계산값이다. 실제 양산 한계는 층 종류·공정에 따라 다르다.</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="880" height="520" fill="#ffffff"/>
+<text x="150" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">LELE (노광–식각 ×2)</text>
+<text x="440" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">SADP (자기정렬 2배)</text>
+<text x="730" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">SAQP (자기정렬 4배)</text>
+<rect x="20" y="110" width="260" height="14" fill="#c9d3dd"/>
+<text x="20" y="64" font-size="12" fill="#333">① 1차 노광·식각 (A)</text>
+<rect x="35.0" y="85.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="99.0" y="85.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="163.0" y="85.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="227.0" y="85.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="20" y="210" width="260" height="14" fill="#c9d3dd"/>
+<text x="20" y="164" font-size="12" fill="#333">② 2차 PR 도포·노광 (B)</text>
+<rect x="35.0" y="185.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="99.0" y="185.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="163.0" y="185.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="227.0" y="185.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="20.0" y="175.0" width="260.0" height="10.0" fill="#f4c6c6" stroke="none"/>
+<rect x="67.0" y="175.0" width="20.0" height="10.0" fill="#ffffff" stroke="#c55"/>
+<rect x="131.0" y="175.0" width="20.0" height="10.0" fill="#ffffff" stroke="#c55"/>
+<rect x="195.0" y="175.0" width="20.0" height="10.0" fill="#ffffff" stroke="#c55"/>
+<rect x="259.0" y="175.0" width="20.0" height="10.0" fill="#ffffff" stroke="#c55"/>
+<rect x="20" y="310" width="260" height="14" fill="#c9d3dd"/>
+<text x="20" y="264" font-size="12" fill="#333">③ 2차 식각</text>
+<rect x="35.0" y="285.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="99.0" y="285.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="163.0" y="285.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="227.0" y="285.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="67.0" y="285.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="131.0" y="285.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="195.0" y="285.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="259.0" y="285.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="20" y="410" width="260" height="14" fill="#c9d3dd"/>
+<text x="20" y="364" font-size="12" fill="#333">④ 결과: 피치 절반</text>
+<rect x="35.0" y="385.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="99.0" y="385.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="163.0" y="385.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="227.0" y="385.0" width="20.0" height="25.0" fill="#e07b39" stroke="none"/>
+<rect x="67.0" y="385.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="131.0" y="385.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="195.0" y="385.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<rect x="259.0" y="385.0" width="20.0" height="25.0" fill="#3b7dd8" stroke="none"/>
+<text x="20" y="442" font-size="12" fill="#333">주황 = 1차, 파랑 = 2차 패턴</text>
+<text x="20" y="458" font-size="12" fill="#333">두 노광 사이 오버레이 오차가</text>
+<text x="20" y="474" font-size="12" fill="#b03030">그대로 간격 오차(피치 워크)가 된다</text>
+<rect x="310" y="110" width="260" height="14" fill="#c9d3dd"/>
+<text x="310" y="64" font-size="12" fill="#333">① 맨드릴(희생 패턴) 노광·식각</text>
+<rect x="350.0" y="85.0" width="48.0" height="25.0" fill="#9b8bc4" stroke="none"/>
+<rect x="478.0" y="85.0" width="48.0" height="25.0" fill="#9b8bc4" stroke="none"/>
+<rect x="310" y="210" width="260" height="14" fill="#c9d3dd"/>
+<text x="310" y="164" font-size="12" fill="#333">② 스페이서 막 균일 증착(ALD)</text>
+<rect x="350.0" y="185.0" width="48.0" height="25.0" fill="#9b8bc4" stroke="none"/>
+<path d="M342,210 L342,177 L406,177 L406,210" fill="none" stroke="#3aa676" stroke-width="8"/>
+<line x1="310" y1="207" x2="570" y2="207" stroke="#3aa676" stroke-width="5"/>
+<rect x="478.0" y="185.0" width="48.0" height="25.0" fill="#9b8bc4" stroke="none"/>
+<path d="M470,210 L470,177 L534,177 L534,210" fill="none" stroke="#3aa676" stroke-width="8"/>
+<line x1="310" y1="207" x2="570" y2="207" stroke="#3aa676" stroke-width="5"/>
+<rect x="310" y="310" width="260" height="14" fill="#c9d3dd"/>
+<text x="310" y="264" font-size="12" fill="#333">③ 에치백 → 맨드릴 제거</text>
+<rect x="338.0" y="285.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="398.0" y="285.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="350.0" y="285.0" width="48.0" height="25.0" fill="#ffffff" stroke="#9b8bc4"/>
+<rect x="466.0" y="285.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="526.0" y="285.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="478.0" y="285.0" width="48.0" height="25.0" fill="#ffffff" stroke="#9b8bc4"/>
+<rect x="310" y="410" width="260" height="14" fill="#c9d3dd"/>
+<text x="310" y="364" font-size="12" fill="#333">④ 스페이서 = 새 하드마스크</text>
+<rect x="338.0" y="385.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="398.0" y="385.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="466.0" y="385.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="526.0" y="385.0" width="12.0" height="25.0" fill="#3aa676" stroke="none"/>
+<text x="310" y="442" font-size="12" fill="#333">맨드릴 1개 → 스페이서 2개: 피치 1/2</text>
+<text x="310" y="458" font-size="12" fill="#333">선폭은 증착 두께가 결정 (매우 균일)</text>
+<text x="310" y="474" font-size="12" fill="#b03030">선 끝을 자르는 컷 마스크가 따로 필요</text>
+<rect x="600" y="110" width="260" height="14" fill="#c9d3dd"/>
+<text x="600" y="64" font-size="12" fill="#333">① 1차 맨드릴</text>
+<rect x="670.0" y="85.0" width="120.0" height="25.0" fill="#9b8bc4" stroke="none"/>
+<rect x="600" y="210" width="260" height="14" fill="#c9d3dd"/>
+<text x="600" y="164" font-size="12" fill="#333">② 1차 스페이서 → 2차 맨드릴</text>
+<rect x="640.0" y="185.0" width="30.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="790.0" y="185.0" width="30.0" height="25.0" fill="#3aa676" stroke="none"/>
+<rect x="600" y="310" width="260" height="14" fill="#c9d3dd"/>
+<text x="600" y="264" font-size="12" fill="#333">③ 2차 스페이서 증착·에치백</text>
+<rect x="628.0" y="285.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="670.0" y="285.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="640.0" y="285.0" width="30.0" height="25.0" fill="#ffffff" stroke="#3aa676"/>
+<rect x="778.0" y="285.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="820.0" y="285.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="790.0" y="285.0" width="30.0" height="25.0" fill="#ffffff" stroke="#3aa676"/>
+<rect x="600" y="410" width="260" height="14" fill="#c9d3dd"/>
+<text x="600" y="364" font-size="12" fill="#333">④ 결과: 피치 1/4</text>
+<rect x="628.0" y="385.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="670.0" y="385.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="778.0" y="385.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<rect x="820.0" y="385.0" width="12.0" height="25.0" fill="#d4a017" stroke="none"/>
+<text x="600" y="442" font-size="12" fill="#333">SADP를 두 번 반복: 맨드릴 1개 → 선 4개</text>
+<text x="600" y="458" font-size="12" fill="#333">핀·메모리 라인처럼 규칙적인 선에 적합</text>
+<text x="600" y="474" font-size="12" fill="#b03030">단계·증착·식각이 늘어 비용·변동 증가</text>
+</svg>

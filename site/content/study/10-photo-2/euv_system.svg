@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+  <rect width="880" height="500" fill="#ffffff"/>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#7b3fb5"/></marker></defs>
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#222">(가) EUV 노광 장비의 빛 경로 (개념도, 진공 속 반사 광학계)</text>
+  <rect x="15" y="42" width="580" height="440" rx="10" fill="#f6f8fb" stroke="#b8c4d2" stroke-dasharray="6,4"/>
+  <text x="25" y="62" font-size="12" fill="#556">진공 + 수소 분위기 (EUV는 공기·유리에 흡수됨)</text>
+
+  <!-- source -->
+  <rect x="30" y="360" width="90" height="34" rx="5" fill="#f4d6d6" stroke="#c0392b"/>
+  <text x="75" y="381" text-anchor="middle" font-size="12" fill="#8a1f1f">CO₂ 레이저</text>
+  <line x1="120" y1="377" x2="168" y2="377" stroke="#c0392b" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="180" y1="300" x2="180" y2="420" stroke="#999" stroke-dasharray="2,4"/>
+  <circle cx="180" cy="320" r="4" fill="#888"/><circle cx="180" cy="345" r="4" fill="#888"/>
+  <circle cx="180" cy="377" r="9" fill="#f5b041" stroke="#d35400"/>
+  <text x="170" y="318" text-anchor="end" font-size="11" fill="#555">주석(Sn) 방울</text>
+  <text x="196" y="410" font-size="11" fill="#d35400">플라즈마 → 13.5 nm 방출</text>
+  <path d="M120,440 Q180,470 240,440" fill="none" stroke="#5a8fc6" stroke-width="6"/>
+  <text x="180" y="478" text-anchor="middle" font-size="11" fill="#2a5a8a">집광 거울 (collector)</text>
+  <text x="70" y="345" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">① 광원 (LPP)</text>
+
+  <!-- path to illuminator -->
+  <line x1="180" y1="368" x2="260" y2="230" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="232" cy="278" r="3" fill="#7b3fb5"/><text x="240" y="286" font-size="11" fill="#555">중간 초점</text>
+  <rect x="250" y="190" width="70" height="10" fill="#5a8fc6" transform="rotate(-30 285 195)"/>
+  <rect x="320" y="110" width="70" height="10" fill="#5a8fc6" transform="rotate(15 355 115)"/>
+  <line x1="290" y1="190" x2="345" y2="125" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="300" y="240" font-size="12" font-weight="bold" fill="#333">② 조명계 (거울)</text>
+
+  <!-- mask -->
+  <line x1="370" y1="118" x2="440" y2="88" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="410" y="72" width="130" height="14" fill="#3c4a5c"/>
+  <text x="475" y="66" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">③ 반사형 마스크 (아래면이 패턴)</text>
+  <line x1="410" y1="104" x2="540" y2="104" stroke="#3aa676" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="548" y="108" font-size="11" fill="#2b7d55">펠리클</text>
+  <line x1="480" y1="90" x2="520" y2="170" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- projection -->
+  <rect x="490" y="180" width="70" height="10" fill="#5a8fc6" transform="rotate(-20 525 185)"/>
+  <rect x="420" y="245" width="70" height="10" fill="#5a8fc6" transform="rotate(10 455 250)"/>
+  <rect x="500" y="305" width="70" height="10" fill="#5a8fc6" transform="rotate(-10 535 310)"/>
+  <line x1="520" y1="190" x2="465" y2="242" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="462" y1="256" x2="525" y2="302" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="530" y1="316" x2="470" y2="400" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="372" y="300" font-size="12" font-weight="bold" fill="#333">④ 투영 거울</text>
+  <text x="372" y="316" font-size="11" fill="#555">(4배 축소)</text>
+  <rect x="400" y="410" width="140" height="14" fill="#9aa5b1"/><rect x="400" y="404" width="140" height="6" fill="#e9a3a3"/>
+  <text x="470" y="444" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">⑤ 웨이퍼 (EUV 레지스트)</text>
+
+  <!-- right panel: multilayer -->
+  <text x="615" y="62" font-size="15" font-weight="bold" fill="#222">(나) 마스크·거울의 Mo/Si 다층막</text>
+  <g transform="translate(0,40)">
+  <g>
+    <rect x="620" y="215" width="240" height="40" fill="#bcc3cb"/>
+    <text x="740" y="240" text-anchor="middle" font-size="12" fill="#333">저열팽창 유리 기판</text>
+  </g>
+  <g>
+    <rect x="620" y="125" width="240" height="6" fill="#6c7a89"/><rect x="620" y="131" width="240" height="6" fill="#d9e2ec"/>
+    <rect x="620" y="137" width="240" height="6" fill="#6c7a89"/><rect x="620" y="143" width="240" height="6" fill="#d9e2ec"/>
+    <rect x="620" y="149" width="240" height="6" fill="#6c7a89"/><rect x="620" y="155" width="240" height="6" fill="#d9e2ec"/>
+    <rect x="620" y="161" width="240" height="6" fill="#6c7a89"/><rect x="620" y="167" width="240" height="6" fill="#d9e2ec"/>
+    <rect x="620" y="173" width="240" height="6" fill="#6c7a89"/><rect x="620" y="179" width="240" height="6" fill="#d9e2ec"/>
+    <rect x="620" y="185" width="240" height="6" fill="#6c7a89"/><rect x="620" y="191" width="240" height="6" fill="#d9e2ec"/>
+    <text x="740" y="209" text-anchor="middle" font-size="11" fill="#555">⋮ (약 40쌍)</text>
+    <rect x="660" y="105" width="50" height="20" fill="#2c2c2c"/><rect x="770" y="105" width="50" height="20" fill="#2c2c2c"/>
+        <line x1="700" y1="80" x2="738" y2="122" stroke="#7b3fb5" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="742" y1="122" x2="782" y2="80" stroke="#7b3fb5" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#ar)"/>
+    <text x="684" y="76" font-size="11" fill="#7b3fb5">비스듬히 입사</text>
+  </g>
+  <text x="620" y="268" font-size="11" fill="#333">검은 블록 = 흡수체 (빛을 먹어 어둡게 찍히는 부분)</text>
+  <g font-size="12" fill="#333" transform="translate(0,6)">
+    <text x="620" y="285">• 한 쌍(Mo+Si) 약 7 nm, 층마다 조금씩 반사된</text>
+    <text x="632" y="302">빛이 보강 간섭 → 한 장 반사율 약 70%</text>
+    <text x="620" y="326">• 거울이 10장 남짓 → 웨이퍼까지 오는</text>
+    <text x="632" y="343">빛은 광원의 몇 % 수준</text>
+    <text x="620" y="367">• 마스크도 반사형 → 수직 입사 불가,</text>
+    <text x="632" y="384">비스듬히 비추므로 그림자 효과(3D 효과)</text>
+    <text x="620" y="408">• 펠리클은 빛이 두 번 지나므로</text>
+    <text x="632" y="425">극도로 얇고 투과율이 높아야 한다</text>
+  </g>
+  </g>
+  <text x="20" y="496" font-size="11" fill="#777">※ 거울 수·배치·각도는 실제 장비와 다르며 개념만 나타낸다.</text>
+</svg>
