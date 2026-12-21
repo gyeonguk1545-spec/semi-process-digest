@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect width="860" height="480" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" font-weight="bold" fill="#222">마스크 크기와 한 번에 찍는 영역 (비율은 실제에 맞춤)</text>
+<g font-size="14" font-weight="bold" fill="#333"><text x="30" y="64">(a) 기존 EUV</text><text x="310" y="64">(b) High-NA + 6×6인치</text><text x="590" y="64">(c) High-NA + 6×12인치</text></g>
+<g font-size="12" fill="#666"><text x="30" y="84">NA 0.33 · 축소 4배 / 4배</text><text x="310" y="84">NA 0.55 · 축소 4배 / 8배</text><text x="590" y="84">NA 0.55 · 축소 4배 / 8배</text></g>
+<g stroke="#555" fill="#eceff3"><rect x="30" y="226" width="122" height="122"/><rect x="310" y="226" width="122" height="122"/><rect x="590" y="104" width="122" height="244"/></g>
+<g stroke="#2b4a6b" fill="#c9dbef"><rect x="49" y="234" width="83" height="106"/><rect x="329" y="234" width="83" height="106"/><rect x="609" y="120" width="83" height="211"/></g>
+<g font-size="12" fill="#2b4a6b" text-anchor="middle"><text x="90" y="284">마스크 패턴</text><text x="90" y="302">104×132 mm</text><text x="370" y="284">마스크 패턴</text><text x="370" y="302">104×132 mm</text><text x="650" y="222">마스크 패턴</text><text x="650" y="240">104×264 mm</text></g>
+<g stroke="#8a4b08" fill="#fbe3c4"><rect x="180" y="256" width="52" height="66"/><rect x="460" y="256" width="52" height="33"/><rect x="460" y="289" width="52" height="33" fill="#fdf3e4" stroke-dasharray="4 3"/><rect x="740" y="256" width="52" height="66"/></g>
+<line x1="450" y1="289" x2="522" y2="289" stroke="#c22f2f" stroke-width="3"/>
+<g font-size="12" fill="#8a4b08" text-anchor="middle"><text x="206" y="246">웨이퍼</text><text x="206" y="342">26×33 mm</text><text x="486" y="246">웨이퍼</text><text x="486" y="342">26×16.5 mm × 2</text><text x="766" y="246">웨이퍼</text><text x="766" y="342">26×33 mm</text></g>
+<text x="528" y="293" font-size="12" fill="#c22f2f">이음매</text>
+<g font-size="13" fill="#222"><text x="30" y="380">한 번에 전체 필드</text><text x="310" y="380">반쪽 필드. 큰 칩은 두 번</text><text x="310" y="399">찍고 이어 붙인다(스티칭)</text><text x="590" y="380">긴 쪽을 두 배로 늘려</text><text x="590" y="399">한 번에 전체 필드</text></g>
+<text x="20" y="438" font-size="12" fill="#666">마스크 그림과 웨이퍼 그림은 서로 다른 축척이다. 마스크 패턴 크기는 웨이퍼 필드 × 축소 배율로 계산했다.</text>
+<text x="20" y="458" font-size="12" fill="#666">예: 33 mm × 8 = 264 mm → 6인치(약 152 mm) 마스크에는 들어가지 않는다.</text>
+</svg>

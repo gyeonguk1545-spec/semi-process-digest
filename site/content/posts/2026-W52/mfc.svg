@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect width="860" height="460" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" fill="#222" text-anchor="start" font-weight="bold">MFC — 재면서 밸브를 조절하는 폐루프 제어</text>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="20" y="62" font-size="14" fill="#333" text-anchor="start" font-weight="bold">(a) 구조</text>
+<rect x="20" y="150" width="90" height="56" fill="#eceff3" stroke="#555" />
+<text x="65" y="183" font-size="12" fill="#222" text-anchor="middle" >가스 공급</text>
+<rect x="165" y="90" width="370" height="135" fill="#fafbfc" stroke="#2b6cb0" stroke-dasharray="6 4" rx="8"/>
+<text x="180" y="110" font-size="13" fill="#2b6cb0" text-anchor="start" font-weight="bold">MFC</text>
+<rect x="190" y="155" width="110" height="46" fill="#dbe9f6" stroke="#2b4a6b" />
+<text x="245" y="183" font-size="12.5" fill="#222" text-anchor="middle" >유량 센서</text>
+<rect x="410" y="155" width="105" height="46" fill="#fbe3c4" stroke="#8a4b08" />
+<text x="462" y="183" font-size="12.5" fill="#222" text-anchor="middle" >제어 밸브</text>
+<rect x="310" y="98" width="90" height="38" fill="#e4efe5" stroke="#3c6b42" />
+<text x="355" y="122" font-size="12.5" fill="#222" text-anchor="middle" >제어 회로</text>
+<rect x="600" y="140" width="230" height="76" fill="#f3eef8" stroke="#6b4fa0" />
+<text x="715" y="172" font-size="13" fill="#222" text-anchor="middle" >공정 챔버</text>
+<text x="715" y="193" font-size="12" fill="#555" text-anchor="middle" >식각 · 증착</text>
+<path d="M110,178 H188" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M300,178 H408" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M515,178 H598" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M245,155 V117 H308" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M400,117 H462 V153" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M355,66 V96" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="365" y="78" font-size="12" fill="#3c6b42" text-anchor="start" >설정 유량</text>
+<text x="250" y="148" font-size="11" fill="#555" text-anchor="start" >측정값</text>
+<text x="468" y="140" font-size="11" fill="#555" text-anchor="start" >열림 정도</text>
+<text x="20" y="262" font-size="14" fill="#333" text-anchor="start" font-weight="bold">(b) 설정값이 같아도 도달 과정이 다르면 공정이 달라진다</text>
+<path d="M70,285 V415 H520" stroke="#444" stroke-width="1.5" fill="none"/>
+<path d="M70,320 H520" stroke="#999" stroke-dasharray="5 4"/>
+<text x="64" y="300" font-size="12" fill="#444" text-anchor="end" >유량</text>
+<text x="520" y="433" font-size="12" fill="#444" text-anchor="end" >시간</text>
+<text x="524" y="324" font-size="12" fill="#666" text-anchor="start" >설정값</text>
+<polyline points="70,415 100,415.0 104,396.2 108,381.2 112,369.1 116,359.4 120,351.6 124,345.4 128,340.4 132,336.3 136,333.1 140,330.5 144,328.4 148,326.8 152,325.4 156,324.4 160,323.5 164,322.8 168,322.3 172,321.8 176,321.5 180,321.2 184,320.9 188,320.8 192,320.6 196,320.5 200,320.4 204,320.3 208,320.3 212,320.2 216,320.2 220,320.1 224,320.1 228,320.1 232,320.1 236,320.1 240,320.0 244,320.0 248,320.0 252,320.0 256,320.0 260,320.0 264,320.0 268,320.0 272,320.0 276,320.0 280,320.0 284,320.0 288,320.0 292,320.0 296,320.0 300,320.0 304,320.0 308,320.0 312,320.0 316,320.0 320,320.0 324,320.0 328,320.0 332,320.0 336,320.0 340,320.0 344,320.0 348,320.0 352,320.0 356,320.0 360,320.0 364,320.0 368,320.0 372,320.0 376,320.0 380,320.0 384,320.0 388,320.0 392,320.0 396,320.0 400,320.0 404,320.0 408,320.0 412,320.0 416,320.0 420,320.0 424,320.0 428,320.0 432,320.0 436,320.0 440,320.0 444,320.0 448,320.0 452,320.0 456,320.0 460,320.0 464,320.0 468,320.0 472,320.0 476,320.0 480,320.0 484,320.0 488,320.0 492,320.0 496,320.0 500,320.0 504,320.0 508,320.0 512,320.0" fill="none" stroke="#2b6cb0" stroke-width="2.6"/>
+<polyline points="70,415 100,415.0 104,413.7 108,410.2 112,404.8 116,398.0 120,390.0 124,381.4 128,372.3 132,363.2 136,354.2 140,345.6 144,337.5 148,330.0 152,323.4 156,317.6 160,312.6 164,308.6 168,305.4 172,303.0 176,301.4 180,300.5 184,300.3 188,300.5 192,301.3 196,302.4 200,303.9 204,305.5 208,307.3 212,309.2 216,311.1 220,313.0 224,314.8 228,316.5 232,318.0 236,319.4 240,320.6 244,321.6 248,322.4 252,323.1 256,323.6 260,323.9 264,324.1 268,324.1 272,324.0 276,323.9 280,323.6 284,323.3 288,323.0 292,322.6 296,322.2 300,321.8 304,321.4 308,321.1 312,320.7 316,320.4 320,320.1 324,319.9 328,319.7 332,319.5 336,319.4 340,319.3 344,319.2 348,319.2 352,319.1 356,319.2 360,319.2 364,319.2 368,319.3 372,319.4 376,319.5 380,319.5 384,319.6 388,319.7 392,319.8 396,319.9 400,319.9 404,320.0 408,320.0 412,320.1 416,320.1 420,320.1 424,320.2 428,320.2 432,320.2 436,320.2 440,320.2 444,320.2 448,320.2 452,320.1 456,320.1 460,320.1 464,320.1 468,320.1 472,320.1 476,320.0 480,320.0 484,320.0 488,320.0 492,320.0 496,320.0 500,320.0 504,320.0 508,320.0 512,320.0" fill="none" stroke="#c22f2f" stroke-width="2.6"/>
+<path d="M600,300 h28" stroke="#2b6cb0" stroke-width="3"/>
+<text x="636" y="304" font-size="12.5" fill="#222" text-anchor="start" >제품 A: 빠르고 안정적</text>
+<path d="M600,326 h28" stroke="#c22f2f" stroke-width="3"/>
+<text x="636" y="330" font-size="12.5" fill="#222" text-anchor="start" >제품 B: 느리고 출렁임</text>
+<text x="600" y="362" font-size="12.5" fill="#444" text-anchor="start" >짧은 스텝일수록 초반 차이가</text>
+<text x="600" y="381" font-size="12.5" fill="#444" text-anchor="start" >식각 깊이·막 두께 차이로 남는다</text>
+<text x="20" y="453" font-size="11.5" fill="#666" text-anchor="start" >(b)는 가상의 응답 곡선이다. 특정 회사 제품의 측정값이 아니다.</text>
+</svg>

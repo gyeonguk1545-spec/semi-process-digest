@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="500" viewBox="0 0 860 500" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect width="860" height="500" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" fill="#222" text-anchor="start" font-weight="bold">3D 낸드 셀 단면 — 전하 포획층을 끊고 사이에 공기를 넣는다</text>
+<text x="30" y="64" font-size="14" fill="#333" text-anchor="start" font-weight="bold">(a) 연속된 전하 포획층</text>
+<rect x="30" y="84" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="100" y="107" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="30" y="120" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="100" y="153" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="30" y="176" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="100" y="199" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="30" y="212" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="100" y="245" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="30" y="268" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="100" y="291" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="30" y="304" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="100" y="337" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="30" y="360" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="100" y="383" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="220" y="84" width="16" height="312" fill="#dbe9f6" stroke="#555" />
+<rect x="236" y="84" width="30" height="312" fill="#7fae84" stroke="#555" />
+<rect x="266" y="84" width="24" height="312" fill="#ffffff" stroke="#555" />
+<rect x="204" y="84" width="16" height="312" fill="#f2b84b" stroke="#555" />
+<circle cx="212" cy="136" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="148" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="160" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="228" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="240" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="252" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="320" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="332" r="3.5" fill="#c22f2f"/>
+<circle cx="212" cy="344" r="3.5" fill="#c22f2f"/>
+<path d="M212,208 v-22 m-5,7 l5,-7 l5,7 M212,272 v22 m-5,-7 l5,7 l5,-7" stroke="#c22f2f" stroke-width="2" fill="none"/>
+<text x="251" y="414" font-size="11" fill="#3c6b42" text-anchor="middle" >채널</text>
+<path d="M305,148 V240 M300,148 h10 M300,240 h10" stroke="#333" stroke-width="1.5"/>
+<text x="313" y="198.0" font-size="12" fill="#222" text-anchor="start" >Z피치</text>
+<text x="450" y="64" font-size="14" fill="#333" text-anchor="start" font-weight="bold">(b) 셀마다 분리 + 에어갭</text>
+<rect x="450" y="84" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="520" y="107" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="450" y="120" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="520" y="153" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="450" y="176" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="520" y="199" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="450" y="212" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="520" y="245" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="450" y="268" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="520" y="291" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="450" y="304" width="190" height="56" fill="#b8c2cc" stroke="#555" />
+<text x="520" y="337" font-size="12" fill="#222" text-anchor="middle" >워드라인</text>
+<rect x="450" y="360" width="190" height="36" fill="#eef2f5" stroke="#555" />
+<text x="520" y="383" font-size="11" fill="#777" text-anchor="middle" >산화막</text>
+<rect x="640" y="84" width="16" height="312" fill="#dbe9f6" stroke="#555" />
+<rect x="656" y="84" width="30" height="312" fill="#7fae84" stroke="#555" />
+<rect x="686" y="84" width="24" height="312" fill="#ffffff" stroke="#555" />
+<rect x="616" y="123" width="24" height="50" fill="#9b7fc0" stroke="#555" />
+<rect x="622" y="129" width="18" height="38" fill="#f2b84b" stroke="#555" />
+<circle cx="631" cy="138" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="148" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="158" r="3.5" fill="#c22f2f"/>
+<rect x="616" y="215" width="24" height="50" fill="#9b7fc0" stroke="#555" />
+<rect x="622" y="221" width="18" height="38" fill="#f2b84b" stroke="#555" />
+<circle cx="631" cy="230" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="240" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="250" r="3.5" fill="#c22f2f"/>
+<rect x="616" y="307" width="24" height="50" fill="#9b7fc0" stroke="#555" />
+<rect x="622" y="313" width="18" height="38" fill="#f2b84b" stroke="#555" />
+<circle cx="631" cy="322" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="332" r="3.5" fill="#c22f2f"/>
+<circle cx="631" cy="342" r="3.5" fill="#c22f2f"/>
+<rect x="570" y="184" width="64" height="20" fill="#ffffff" stroke="#2b6cb0" rx="8" stroke-dasharray="4 3"/>
+<text x="602" y="198" font-size="11" fill="#2b6cb0" text-anchor="middle" >에어갭</text>
+<rect x="570" y="276" width="64" height="20" fill="#ffffff" stroke="#2b6cb0" rx="8" stroke-dasharray="4 3"/>
+<text x="602" y="290" font-size="11" fill="#2b6cb0" text-anchor="middle" >에어갭</text>
+<text x="671" y="414" font-size="11" fill="#3c6b42" text-anchor="middle" >채널</text>
+<path d="M725,148 V240 M720,148 h10 M720,240 h10" stroke="#333" stroke-width="1.5"/>
+<text x="733" y="198.0" font-size="12" fill="#222" text-anchor="start" >Z피치</text>
+<text x="30" y="436" font-size="13" fill="#c22f2f" text-anchor="start" >전하가 이웃 셀 쪽으로 퍼질 길이 있다</text>
+<text x="450" y="436" font-size="13" fill="#2b6cb0" text-anchor="start" >전하가 셀 안에 갇히고, 이웃 셀 간섭도 준다</text>
+<rect x="30" y="458" width="16" height="14" fill="#f2b84b" stroke="#555" />
+<text x="52" y="470" font-size="12" fill="#222" text-anchor="start" >전하 포획층(SiN)</text>
+<rect x="220" y="458" width="16" height="14" fill="#9b7fc0" stroke="#555" />
+<text x="242" y="470" font-size="12" fill="#222" text-anchor="start" >시드층(HfO₂ 또는 SiN)</text>
+<rect x="410" y="458" width="16" height="14" fill="#dbe9f6" stroke="#555" />
+<text x="432" y="470" font-size="12" fill="#222" text-anchor="start" >터널 산화막</text>
+<rect x="600" y="458" width="16" height="14" fill="#b8c2cc" stroke="#555" />
+<text x="622" y="470" font-size="12" fill="#222" text-anchor="start" >워드라인</text>
+<text x="30" y="492" font-size="11.5" fill="#666" text-anchor="start" >이해를 돕기 위해 단순화했다. 층 두께와 에어갭 모양은 실제 비율이 아니며, 블로킹 산화막은 생략했다.</text>
+</svg>

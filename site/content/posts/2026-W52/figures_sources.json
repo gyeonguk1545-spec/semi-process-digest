@@ -1,0 +1,6 @@
+{
+ "mask_size.svg": {"source": "직접 작성", "based_on": ["https://www.thelec.kr/news/articleView.html?idxno=66902", "https://semiengineering.com/high-na-euv-up-in-stitches/"], "license": "직접 작성", "note": "마스크 패턴 크기는 기사에 나온 웨이퍼 필드 × 축소 배율로 계산. 기사 그래픽은 쓰지 않음"},
+ "nand_ctl.svg": {"source": "직접 작성", "based_on": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/", "license": "직접 작성", "note": "imec 그림은 쓰지 않고 내용 기반으로 단순화. 층 두께는 실제 비율이 아님"},
+ "mfc.svg": {"source": "직접 작성", "based_on": "https://www.thelec.kr/news/articleView.html?idxno=66999", "license": "직접 작성", "note": "(b) 응답 곡선은 가상 예시. 기사 제품 사진은 쓰지 않음"},
+ "tags.svg": {"source": "직접 작성 (collector/week_input.py 자동 생성)", "license": "직접 작성"}
+}
