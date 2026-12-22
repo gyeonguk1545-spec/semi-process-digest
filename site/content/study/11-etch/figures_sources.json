@@ -1,0 +1,20 @@
+{
+ "rie_setup.svg": {
+  "title": "File:Rieoperation.svg",
+  "artist": "Dollhous, modified by Adove1018, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rieoperation.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Rieoperation.svg",
+  "desc": "Diagram of a common RIE setup (electrodes 1 and 4, plasma 2, field 3, samples 5). Used unmodified."
+ },
+ "bosch_sidewall.jpg": {
+  "title": "File:Bosch process sidewall.jpg",
+  "artist": "Pgalajda, Wikimedia Commons",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bosch_process_sidewall.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/Bosch_process_sidewall.jpg",
+  "desc": "SEM image of the undulating (scalloped) sidewall of a silicon structure made by DRIE (Bosch process). Used unmodified (712x484 JPEG)."
+ }
+}

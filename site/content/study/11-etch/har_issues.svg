@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="880" height="420" fill="#ffffff"/>
+<text x="440" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">고종횡비 식각에서 나타나는 대표 불량</text>
+<!-- base films -->
+<g>
+<rect x="20" y="60" width="840" height="270" fill="#cfd8dc"/>
+<rect x="20" y="330" width="840" height="30" fill="#a5d6a7"/>
+<rect x="20" y="46" width="840" height="14" fill="#8d6e63"/>
+</g>
+<text x="852" y="56" text-anchor="end" font-size="10" fill="#fff">하드마스크</text>
+<text x="852" y="350" text-anchor="end" font-size="10" fill="#2e7d32">정지층</text>
+<!-- 1 ideal -->
+<rect x="70" y="46" width="40" height="284" fill="#ffffff"/>
+<text x="90" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">이상적</text>
+<text x="90" y="403" text-anchor="middle" font-size="11" fill="#555">수직·바닥까지</text>
+<!-- 2 ARDE: wide vs narrow -->
+<rect x="185" y="46" width="44" height="284" fill="#ffffff"/>
+<rect x="245" y="46" width="18" height="200" fill="#ffffff"/>
+<text x="224" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">ARDE</text>
+<text x="224" y="403" text-anchor="middle" font-size="11" fill="#555">좁은 홀이 더 늦게 깎임</text>
+<!-- 3 bowing -->
+<path d="M350,46 L390,46 L390,90 Q408,150 390,220 L390,330 L350,330 L350,220 Q332,150 350,90 Z" fill="#ffffff"/>
+<text x="370" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">보잉</text>
+<text x="370" y="403" text-anchor="middle" font-size="11" fill="#555">측벽 중간이 불룩</text>
+<!-- 4 tapered / etch stop -->
+<path d="M470,46 L514,46 L500,250 L484,250 Z" fill="#ffffff"/>
+<text x="492" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">테이퍼·미개구</text>
+<text x="492" y="403" text-anchor="middle" font-size="11" fill="#555">바닥까지 안 뚫림</text>
+<!-- 5 twisting -->
+<path d="M600,46 L640,46 L640,150 Q644,230 668,330 L628,330 Q604,230 600,150 Z" fill="#ffffff"/>
+<text x="625" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">휘어짐(트위스팅)</text>
+<text x="625" y="403" text-anchor="middle" font-size="11" fill="#555">아래로 갈수록 옆으로 틀어짐</text>
+<!-- 6 charging/notching -->
+<path d="M750,46 L790,46 L790,318 L806,330 L734,330 L750,318 Z" fill="#ffffff"/>
+<text x="770" y="385" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">노칭</text>
+<text x="770" y="403" text-anchor="middle" font-size="11" fill="#555">바닥 모서리가 옆으로 파임</text>
+<!-- annotations -->
+<text x="254" y="262" text-anchor="middle" font-size="10" fill="#1565c0">덜 깎임</text>
+<g stroke="#6a1b9a" stroke-width="1.5" fill="none">
+<line x1="365" y1="100" x2="398" y2="160"/>
+</g>
+<text x="404" y="170" font-size="10" fill="#6a1b9a">비스듬한 이온</text>
+<text x="760" y="300" text-anchor="middle" font-size="10" fill="#c62828">− − −</text>
+<text x="770" y="80" text-anchor="middle" font-size="10" fill="#c62828">+ 대전</text>
+</svg>
