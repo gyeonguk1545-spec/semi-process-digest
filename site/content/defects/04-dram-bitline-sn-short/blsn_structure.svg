@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker></defs>
+<rect width="860" height="480" fill="#fff"/>
+<text x="220" y="34" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >(가) 정상: 마스크가 넓어도 SiN이 지켜 준다</text>
+<text x="640" y="34" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >(나) 불량: 어긋남 + SiN 어깨 손실</text>
+<rect x="20" y="80" width="400" height="195" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="20" y="275" width="400" height="75" rx="0" fill="#e9e4da" stroke="none" stroke-width="1" />
+<rect x="140" y="275" width="160" height="28" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<text x="220" y="294" font-size="11" text-anchor="middle" fill="#222" >N+ (스토리지 노드 쪽)</text>
+<rect x="30" y="275" width="66" height="75" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="344" y="275" width="66" height="75" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<text x="63" y="320" font-size="11" text-anchor="middle" fill="#222" >STI</text>
+<text x="377" y="320" font-size="11" text-anchor="middle" fill="#222" >STI</text>
+<text x="220" y="334" font-size="11" text-anchor="middle" fill="#222" >활성 영역 (p형 Si)</text>
+<rect x="94" y="110" width="72" height="165" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<rect x="108" y="180" width="44" height="55" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="108" y="235" width="44" height="40" rx="0" fill="#b9a3d0" stroke="none" stroke-width="1" />
+<text x="130" y="212" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold" >BL</text>
+<rect x="274" y="110" width="72" height="165" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<rect x="288" y="180" width="44" height="55" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="288" y="235" width="44" height="40" rx="0" fill="#b9a3d0" stroke="none" stroke-width="1" />
+<text x="310" y="212" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold" >BL</text>
+<polygon points="155.0,80.0 285.0,80.0 285.0,112.0 274.0,128.0 274.0,281.0 166.0,281.0 166.0,128.0 155.0,112.0" fill="#f0a04b" stroke="#a85f10" stroke-width="1"/>
+<text x="220" y="215" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >SNC</text>
+<rect x="20" y="80" width="400" height="270" rx="0" fill="none" stroke="#999" stroke-width="1" />
+<rect x="440" y="80" width="400" height="195" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="440" y="275" width="400" height="75" rx="0" fill="#e9e4da" stroke="none" stroke-width="1" />
+<rect x="560" y="275" width="160" height="28" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<text x="640" y="294" font-size="11" text-anchor="middle" fill="#222" >N+ (스토리지 노드 쪽)</text>
+<rect x="450" y="275" width="66" height="75" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="764" y="275" width="66" height="75" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<text x="483" y="320" font-size="11" text-anchor="middle" fill="#222" >STI</text>
+<text x="797" y="320" font-size="11" text-anchor="middle" fill="#222" >STI</text>
+<text x="640" y="334" font-size="11" text-anchor="middle" fill="#222" >활성 영역 (p형 Si)</text>
+<rect x="514" y="110" width="72" height="165" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<rect x="528" y="180" width="44" height="55" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="528" y="235" width="44" height="40" rx="0" fill="#b9a3d0" stroke="none" stroke-width="1" />
+<text x="550" y="212" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold" >BL</text>
+<rect x="694" y="110" width="72" height="165" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<rect x="708" y="180" width="44" height="55" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="708" y="235" width="44" height="40" rx="0" fill="#b9a3d0" stroke="none" stroke-width="1" />
+<text x="730" y="212" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold" >BL</text>
+<polygon points="603.0,80.0 743.0,80.0 743.0,122.0 720.0,158.0 709.0,181.0 697.0,215.0 694.0,281.0 608.0,281.0" fill="#f0a04b" stroke="#a85f10" stroke-width="1"/>
+<text x="646" y="215" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >SNC</text>
+<rect x="440" y="80" width="400" height="270" rx="0" fill="none" stroke="#999" stroke-width="1" />
+<polyline points="155.0,66.0 285.0,66.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<text x="220" y="58" font-size="11.5" text-anchor="middle" fill="#1f77b4" >컨택 마스크 개구</text>
+<polyline points="603.0,66.0 743.0,66.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<text x="673" y="58" font-size="11.5" text-anchor="middle" fill="#1f77b4" >오른쪽으로 어긋난 개구</text>
+<circle cx="760" cy="100" r="9" fill="#c62828" stroke="none"/>
+<text x="760" y="104" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >1</text>
+<polyline points="752.0,105.0 735.0,122.0" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)"/>
+<circle cx="692" cy="150" r="9" fill="#c62828" stroke="none"/>
+<text x="692" y="154" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >2</text>
+<polyline points="698.0,157.0 710.0,180.0" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)"/>
+<circle cx="590" cy="260" r="9" fill="#c62828" stroke="none"/>
+<text x="590" y="264" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >3</text>
+<polyline points="599.0,260.0 612.0,260.0" fill="none" stroke="#c62828" stroke-width="1.5" marker-end="url(#r)"/>
+<rect x="24" y="366" width="14" height="14" rx="0" fill="#7fb77e" stroke="#777" stroke-width="1" />
+<text x="43" y="378" font-size="11.5" text-anchor="start" fill="#222" >SiN 캡·스페이서</text>
+<rect x="154" y="366" width="14" height="14" rx="0" fill="#5f6b7a" stroke="#777" stroke-width="1" />
+<text x="173" y="378" font-size="11.5" text-anchor="start" fill="#222" >비트라인 금속(W)</text>
+<rect x="288" y="366" width="14" height="14" rx="0" fill="#b9a3d0" stroke="#777" stroke-width="1" />
+<text x="307" y="378" font-size="11.5" text-anchor="start" fill="#222" >비트라인 하부 폴리</text>
+<rect x="434" y="366" width="14" height="14" rx="0" fill="#f0a04b" stroke="#777" stroke-width="1" />
+<text x="453" y="378" font-size="11.5" text-anchor="start" fill="#222" >스토리지 노드 컨택(SNC)</text>
+<rect x="614" y="366" width="14" height="14" rx="0" fill="#dcebf7" stroke="#777" stroke-width="1" />
+<text x="633" y="378" font-size="11.5" text-anchor="start" fill="#222" >산화막(절연)</text>
+<rect x="726" y="366" width="14" height="14" rx="0" fill="#f6c9c0" stroke="#777" stroke-width="1" />
+<text x="745" y="378" font-size="11.5" text-anchor="start" fill="#222" >N+ 접합</text>
+<circle cx="34" cy="408" r="9" fill="#c62828" stroke="none"/>
+<text x="34" y="412" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >1</text>
+<text x="50" y="412" font-size="12.5" text-anchor="start" fill="#222" >캡 어깨 손실: 식각이 길거나 선택비가 낮으면 이온을 비스듬히 받는 모서리부터 깎인다.</text>
+<circle cx="34" cy="434" r="9" fill="#c62828" stroke="none"/>
+<text x="34" y="438" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >2</text>
+<text x="50" y="438" font-size="12.5" text-anchor="start" fill="#222" >남은 절연 두께가 0에 가까운 곳: 비트라인과 SNC 사이에 누설이 흐르고, 심하면 바로 닿아 단락된다.</text>
+<circle cx="34" cy="460" r="9" fill="#c62828" stroke="none"/>
+<text x="34" y="464" font-size="11.5" text-anchor="middle" fill="#fff" font-weight="bold" >3</text>
+<text x="50" y="464" font-size="12.5" text-anchor="start" fill="#222" >반대쪽 접촉 면적 감소: 같은 어긋남이 SNC 저항도 높인다.</text>
+</svg>
