@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+<rect width="880" height="500" fill="#fff"/>
+<text x="440" y="28" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(가) 같은 도랑에 막을 입혔을 때</text>
+<path d="M30,110 V82 H110 C136,82 142,100 130,116 C120,130 116,160 114,234 V240 H110 V110 Z M270,110 V82 H190 C164,82 158,100 170,116 C180,130 184,160 186,234 V240 H190 V110 Z M114,240 V230 Q150,224 186,230 V240 Z" fill="#ffb74d" stroke="#ef6c00" stroke-width="1"/>
+<text x="150" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">PVD</text>
+<path d="M30,110 H110 V240 H190 V110 H270 V270 H30 Z" fill="#b0bec5" stroke="none" stroke-width="2"/>
+<text x="150" y="292" font-size="12" fill="#444" text-anchor="middle">직진 입자 → 입구에 처마(오버행),</text>
+<text x="150" y="310" font-size="12" fill="#444" text-anchor="middle">측벽·바닥이 얇음</text>
+<path d="M320,110 V86 H408 Q420,88 420,106 L414,224 H466 L460,106 Q460,88 472,86 H560 V110 H480 V240 H400 V110 Z" fill="#ffb74d" stroke="#ef6c00" stroke-width="1"/>
+<text x="440" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">CVD (표면 반응 제한)</text>
+<path d="M320,110 H400 V240 H480 V110 H560 V270 H320 Z" fill="#b0bec5" stroke="none" stroke-width="2"/>
+<text x="440" y="292" font-size="12" fill="#444" text-anchor="middle">대체로 고르지만</text>
+<text x="440" y="310" font-size="12" fill="#444" text-anchor="middle">깊어지면 바닥이 얇아짐</text>
+<path d="M610,110 V94 H706 V224 H754 V94 H850 V110 H770 V240 H690 V110 Z" fill="#ffb74d" stroke="#ef6c00" stroke-width="1"/>
+<text x="730" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">ALD</text>
+<path d="M610,110 H690 V240 H770 V110 H850 V270 H610 Z" fill="#b0bec5" stroke="none" stroke-width="2"/>
+<text x="730" y="292" font-size="12" fill="#444" text-anchor="middle">포화 반응 → 위·옆·바닥</text>
+<text x="730" y="310" font-size="12" fill="#444" text-anchor="middle">두께가 거의 같음</text>
+<text x="440" y="350" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(나) 박막 응력과 웨이퍼 휨 (막이 윗면에 있을 때, 과장해서 그림)</text>
+<path d="M90,405 Q240,445 390,405" fill="none" stroke="#b0bec5" stroke-width="16"/>
+<path d="M90,395 Q240,435 390,395" fill="none" stroke="#ffb74d" stroke-width="6"/>
+<text x="240" y="380" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">인장 응력 (tensile)</text>
+<text x="240" y="465" font-size="12" fill="#444" text-anchor="middle">막이 줄어들려 함 → 가장자리가 위로</text>
+<text x="240" y="483" font-size="12" fill="#444" text-anchor="middle">심하면 막에 크랙</text>
+<path d="M490,445 Q640,405 790,445" fill="none" stroke="#b0bec5" stroke-width="16"/>
+<path d="M490,435 Q640,395 790,435" fill="none" stroke="#ffb74d" stroke-width="6"/>
+<text x="640" y="380" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">압축 응력 (compressive)</text>
+<text x="640" y="465" font-size="12" fill="#444" text-anchor="middle">막이 늘어나려 함 → 가운데가 위로</text>
+<text x="640" y="483" font-size="12" fill="#444" text-anchor="middle">심하면 들뜸·버클링</text>
+</svg>

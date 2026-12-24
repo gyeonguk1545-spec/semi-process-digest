@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+<rect width="880" height="500" fill="#fff"/>
+<text x="440" y="28" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(가) ALD 한 사이클 — TMA + H₂O로 Al₂O₃를 쌓는 예</text>
+<text x="122" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">① 전구체(TMA)</text>
+<rect x="30" y="150" width="185" height="45" fill="#cfd8dc" />
+<circle cx="45" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="45" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="67" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="67" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="89" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="89" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="111" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="111" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="133" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="133" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="155" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="155" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="177" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="177" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="199" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="199" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="55" cy="85" r="7" fill="#2e7d32"/>
+<circle cx="105" cy="98" r="7" fill="#2e7d32"/>
+<circle cx="150" cy="80" r="7" fill="#2e7d32"/>
+<circle cx="195" cy="95" r="7" fill="#2e7d32"/>
+<text x="122" y="215" font-size="12" fill="#444" text-anchor="middle">빈자리(–OH)에만 붙고</text>
+<text x="122" y="233" font-size="12" fill="#444" text-anchor="middle">다 차면 스스로 멈춤</text>
+<text x="334" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">② 퍼지</text>
+<rect x="242" y="150" width="185" height="45" fill="#cfd8dc" />
+<circle cx="257" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="257" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="279" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="279" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="301" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="301" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="323" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="323" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="345" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="345" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="367" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="367" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="389" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="389" cy="128" r="7" fill="#2e7d32"/>
+<circle cx="411" cy="142" r="7" fill="#90a4ae"/>
+<circle cx="411" cy="128" r="7" fill="#2e7d32"/>
+<line x1="262" y1="92" x2="407" y2="92" stroke="#999" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="334" y="215" font-size="12" fill="#444" text-anchor="middle">남은 TMA와</text>
+<text x="334" y="233" font-size="12" fill="#444" text-anchor="middle">부산물(CH₄) 배기</text>
+<text x="546" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">③ 반응물(H₂O)</text>
+<rect x="454" y="150" width="185" height="45" fill="#cfd8dc" />
+<circle cx="469" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="469" cy="130" r="4" fill="#1565c0"/>
+<circle cx="491" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="491" cy="130" r="4" fill="#1565c0"/>
+<circle cx="513" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="513" cy="130" r="4" fill="#1565c0"/>
+<circle cx="535" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="535" cy="130" r="4" fill="#1565c0"/>
+<circle cx="557" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="557" cy="130" r="4" fill="#1565c0"/>
+<circle cx="579" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="579" cy="130" r="4" fill="#1565c0"/>
+<circle cx="601" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="601" cy="130" r="4" fill="#1565c0"/>
+<circle cx="623" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="623" cy="130" r="4" fill="#1565c0"/>
+<circle cx="479" cy="85" r="4" fill="#1565c0"/>
+<circle cx="529" cy="98" r="4" fill="#1565c0"/>
+<circle cx="574" cy="80" r="4" fill="#1565c0"/>
+<circle cx="619" cy="95" r="4" fill="#1565c0"/>
+<text x="546" y="215" font-size="12" fill="#444" text-anchor="middle">붙은 층과 반응해</text>
+<text x="546" y="233" font-size="12" fill="#444" text-anchor="middle">Al–O 층과 새 –OH 생성</text>
+<text x="758" y="58" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">④ 퍼지</text>
+<rect x="666" y="150" width="185" height="45" fill="#cfd8dc" />
+<circle cx="681" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="681" cy="130" r="4" fill="#1565c0"/>
+<circle cx="703" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="703" cy="130" r="4" fill="#1565c0"/>
+<circle cx="725" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="725" cy="130" r="4" fill="#1565c0"/>
+<circle cx="747" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="747" cy="130" r="4" fill="#1565c0"/>
+<circle cx="769" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="769" cy="130" r="4" fill="#1565c0"/>
+<circle cx="791" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="791" cy="130" r="4" fill="#1565c0"/>
+<circle cx="813" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="813" cy="130" r="4" fill="#1565c0"/>
+<circle cx="835" cy="142" r="7" fill="#ef6c00"/>
+<circle cx="835" cy="130" r="4" fill="#1565c0"/>
+<line x1="686" y1="92" x2="831" y2="92" stroke="#999" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="758" y="215" font-size="12" fill="#444" text-anchor="middle">남은 H₂O·부산물 배기</text>
+<text x="758" y="233" font-size="12" fill="#444" text-anchor="middle">→ ①로 되돌아가 반복</text>
+<circle cx="300" cy="258" r="7" fill="#2e7d32"/>
+<text x="312" y="262" font-size="12" fill="#444" text-anchor="start">전구체 흡착층</text>
+<circle cx="420" cy="258" r="7" fill="#ef6c00"/>
+<text x="432" y="262" font-size="12" fill="#444" text-anchor="start">새로 생긴 막</text>
+<circle cx="540" cy="258" r="4" fill="#1565c0"/>
+<text x="550" y="262" font-size="12" fill="#444" text-anchor="start">H₂O / –OH</text>
+<text x="220" y="300" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(나) 공급 시간과 사이클당 두께</text>
+<line x1="70" y1="460" x2="70" y2="320" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="460" x2="400" y2="460" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="235" y="482" font-size="12" fill="#444" text-anchor="middle">전구체 공급 시간</text>
+<text x="54" y="390" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 54 390)">사이클당 두께</text>
+<path d="M70,460 C100,370 130,356 200,354 L385,354" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<path d="M70,460 L225,325" fill="none" stroke="#c62828" stroke-width="2.5"/>
+<text x="310" y="343" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">ALD: 포화</text>
+<text x="236" y="325" font-size="12" fill="#c62828" text-anchor="start" font-weight="bold">CVD: 계속 증가</text>
+<text x="660" y="300" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(다) 사이클 수와 막 두께</text>
+<line x1="510" y1="460" x2="510" y2="320" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="510" y1="460" x2="840" y2="460" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="675" y="482" font-size="12" fill="#444" text-anchor="middle">사이클 수</text>
+<text x="494" y="390" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 494 390)">막 두께</text>
+<path d="M510,460 L810,335" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<text x="690" y="440" font-size="12" fill="#2e7d32" text-anchor="middle">기울기 = 사이클당 두께(GPC)</text>
+</svg>

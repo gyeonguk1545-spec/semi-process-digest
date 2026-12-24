@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="345" viewBox="0 0 880 345" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#444"/></marker></defs>
+<rect width="880" height="345" fill="#fff"/>
+<text x="215" y="28" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(가) CVD 표면에서 일어나는 일</text>
+<text x="650" y="28" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">(나) 온도와 증착 속도</text>
+<rect x="25" y="55" width="385" height="45" fill="#e3f2fd" />
+<text x="217" y="82" font-size="12" fill="#1565c0" text-anchor="middle">가스 흐름 (반응 가스 + 운반 가스)</text>
+<rect x="25" y="100" width="385" height="100" fill="#f5f9fd" />
+<text x="400" y="118" font-size="12" fill="#777" text-anchor="end">경계층</text>
+<rect x="25" y="250" width="385" height="50" fill="#cfd8dc" />
+<text x="217" y="280" font-size="12" fill="#444" text-anchor="middle">웨이퍼</text>
+<rect x="25" y="238" width="385" height="12" fill="#ffcc80" />
+<circle cx="60" cy="130" r="8" fill="#2e7d32"/>
+<circle cx="140" cy="228" r="8" fill="#2e7d32"/>
+<circle cx="60" cy="228" r="8" fill="#2e7d32"/>
+<line x1="60" y1="142" x2="60" y2="216" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="72" y="170" font-size="12" fill="#222" text-anchor="start">① 확산</text>
+<line x1="72" y1="228" x2="128" y2="228" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="60" y="212" font-size="12" fill="#444" text-anchor="middle"></text>
+<text x="100" y="214" font-size="12" fill="#222" text-anchor="middle">② 흡착·이동</text>
+<circle cx="215" cy="232" r="8" fill="#ef6c00"/>
+<circle cx="232" cy="232" r="8" fill="#ef6c00"/>
+<line x1="152" y1="228" x2="202" y2="230" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="225" y="214" font-size="12" fill="#222" text-anchor="middle">③ 반응·핵 생성</text>
+<circle cx="300" cy="150" r="6" fill="#9e9e9e"/>
+<line x1="300" y1="226" x2="300" y2="162" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="310" y="190" font-size="12" fill="#222" text-anchor="start">④ 부산물 탈착</text>
+<text x="217" y="325" font-size="12" fill="#444" text-anchor="middle">①이 느리면 물질 전달 제한, ②·③이 느리면 표면 반응 제한</text>
+<line x1="480" y1="290" x2="480" y2="55" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="480" y1="290" x2="850" y2="290" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="665" y="325" font-size="12" fill="#444" text-anchor="middle">1/T  (왼쪽이 고온, 오른쪽이 저온)</text>
+<text x="462" y="175" font-size="12" fill="#444" text-anchor="middle" transform="rotate(-90 462 175)">증착 속도 (로그)</text>
+<rect x="481" y="60" width="160" height="229" fill="#fff3e0" />
+<rect x="641" y="60" width="195" height="229" fill="#e8f5e9" />
+<path d="M490,105 C570,112 610,116 641,140 C670,162 740,220 820,280" fill="none" stroke="#c62828" stroke-width="3"/>
+<text x="560" y="150" font-size="13" fill="#ef6c00" text-anchor="middle" font-weight="bold">물질 전달 제한</text>
+<text x="560" y="170" font-size="12" fill="#444" text-anchor="middle">가스 공급이 속도를 정함</text>
+<text x="560" y="188" font-size="12" fill="#444" text-anchor="middle">→ 유량·기류 균일도가 중요</text>
+<text x="755" y="95" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">표면 반응 제한</text>
+<text x="752" y="115" font-size="12" fill="#444" text-anchor="middle">온도가 속도를 정함</text>
+<text x="752" y="133" font-size="12" fill="#444" text-anchor="middle">→ 온도 균일도가 중요</text>
+</svg>

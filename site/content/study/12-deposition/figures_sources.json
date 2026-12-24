@@ -1,0 +1,20 @@
+{
+ "pecvd.svg": {
+  "title": "File:PlasmaCVD-en.svg",
+  "artist": "S-kei (original PNG), Д.Ильин (vectorization), Wikimedia Commons",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:PlasmaCVD-en.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/PlasmaCVD-en.svg",
+  "desc": "Schematic diagram of a plasma CVD system. Used unmodified."
+ },
+ "ald_window.png": {
+  "title": "File:Illustration of the ALD temperature window.png",
+  "artist": "Riikka L. Puurunen, J. Ruud van Ommen",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Illustration_of_the_ALD_temperature_window.png",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Illustration_of_the_ALD_temperature_window.png",
+  "desc": "ALD temperature window concept (L1 condensation/physisorption, L2 unsaturated chemisorption, H1 decomposition, H2 desorption). Adapted by the authors from T. Suntola, Materials Science Reports 4 (1989) 261-312, Fig. 1. Used unmodified."
+ }
+}
