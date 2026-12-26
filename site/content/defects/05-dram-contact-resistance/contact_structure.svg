@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker><marker id="u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f77b4"/></marker></defs>
+<rect width="860" height="500" fill="#fff"/>
+<text x="215" y="30" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >(가) 셀 단면과 쓰기 전류의 길</text>
+<text x="645" y="30" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" >(나) SNC 확대: 저항이 커지는 네 곳</text>
+<rect x="20" y="50" width="390" height="370" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="20" y="270" width="390" height="150" rx="0" fill="#e9e4da" stroke="none" stroke-width="1" />
+<rect x="20" y="270" width="40" height="120" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="370" y="270" width="40" height="120" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="60" y="270" width="75" height="34" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<rect x="165" y="270" width="100" height="34" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<rect x="295" y="270" width="75" height="34" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<rect x="135" y="270" width="30" height="105" rx="0" fill="#fff" stroke="#b98" stroke-width="1" />
+<rect x="140" y="310" width="20" height="60" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="140" y="270" width="20" height="40" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<text x="150" y="345" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="bold" >WL</text>
+<rect x="265" y="270" width="30" height="105" rx="0" fill="#fff" stroke="#b98" stroke-width="1" />
+<rect x="270" y="310" width="20" height="60" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<rect x="270" y="270" width="20" height="40" rx="0" fill="#7fb77e" stroke="none" stroke-width="1" />
+<text x="280" y="345" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="bold" >WL</text>
+<rect x="192" y="215" width="46" height="55" rx="0" fill="#b9a3d0" stroke="none" stroke-width="1" />
+<rect x="192" y="175" width="46" height="40" rx="0" fill="#5f6b7a" stroke="none" stroke-width="1" />
+<text x="215" y="200" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold" >BL</text>
+<text x="215" y="247" font-size="11" text-anchor="middle" fill="#222" font-weight="bold" >BLC</text>
+<rect x="75" y="190" width="45" height="80" rx="0" fill="#f0a04b" stroke="#a85f10" stroke-width="1" />
+<text x="93" y="235" font-size="11" text-anchor="middle" fill="#222" font-weight="bold" >SNC</text>
+<rect x="70" y="170" width="55" height="20" rx="0" fill="#8892a0" stroke="none" stroke-width="1" />
+<rect x="73" y="75" width="49" height="95" rx="0" fill="#fff3c4" stroke="#a08020" stroke-width="1" />
+<text x="97" y="120" font-size="11" text-anchor="middle" fill="#222" >셀</text>
+<text x="97" y="136" font-size="10.5" text-anchor="middle" fill="#222" >커패시터</text>
+<rect x="315" y="190" width="45" height="80" rx="0" fill="#f0a04b" stroke="#a85f10" stroke-width="1" />
+<text x="333" y="235" font-size="11" text-anchor="middle" fill="#222" font-weight="bold" >SNC</text>
+<rect x="310" y="170" width="55" height="20" rx="0" fill="#8892a0" stroke="none" stroke-width="1" />
+<rect x="313" y="75" width="49" height="95" rx="0" fill="#fff3c4" stroke="#a08020" stroke-width="1" />
+<text x="337" y="120" font-size="11" text-anchor="middle" fill="#222" >셀</text>
+<text x="337" y="136" font-size="10.5" text-anchor="middle" fill="#222" >커패시터</text>
+<text x="97" y="292" font-size="11" text-anchor="middle" fill="#222" >N+</text>
+<text x="207" y="292" font-size="11" text-anchor="middle" fill="#222" >N+</text>
+<text x="340" y="300" font-size="11" text-anchor="middle" fill="#222" >N+</text>
+<text x="40" y="340" font-size="10.5" text-anchor="middle" fill="#222" >STI</text>
+<text x="390" y="340" font-size="10.5" text-anchor="middle" fill="#222" >STI</text>
+<polyline points="233.0,222.0 233.0,290.0 258.0,298.0 258.0,388.0 303.0,388.0 303.0,294.0 353.0,279.0 353.0,194.0" fill="none" stroke="#c62828" stroke-width="2.5" marker-end="url(#r)"/>
+<text x="215" y="410" font-size="11.5" text-anchor="middle" fill="#c62828" >채널은 매립 워드라인 아래로 돌아간다</text>
+<rect x="20" y="50" width="390" height="370" rx="0" fill="none" stroke="#999" stroke-width="1" />
+<rect x="24" y="438" width="13" height="13" rx="0" fill="#5f6b7a" stroke="#777" stroke-width="1" />
+<text x="42" y="449" font-size="11.5" text-anchor="start" fill="#222" >금속(WL·BL)</text>
+<rect x="130" y="438" width="13" height="13" rx="0" fill="#b9a3d0" stroke="#777" stroke-width="1" />
+<text x="148" y="449" font-size="11.5" text-anchor="start" fill="#222" >비트라인 컨택</text>
+<rect x="246" y="438" width="13" height="13" rx="0" fill="#f6c9c0" stroke="#777" stroke-width="1" />
+<text x="264" y="449" font-size="11.5" text-anchor="start" fill="#222" >N+ 접합</text>
+<rect x="330" y="438" width="13" height="13" rx="0" fill="#8892a0" stroke="#777" stroke-width="1" />
+<text x="348" y="449" font-size="11.5" text-anchor="start" fill="#222" >랜딩 패드</text>
+<rect x="24" y="464" width="13" height="13" rx="0" fill="#f0a04b" stroke="#777" stroke-width="1" />
+<text x="42" y="475" font-size="11.5" text-anchor="start" fill="#222" >스토리지 노드 컨택(SNC, 폴리 Si 등)</text>
+<rect x="260" y="464" width="13" height="13" rx="0" fill="#7fb77e" stroke="#777" stroke-width="1" />
+<text x="278" y="475" font-size="11.5" text-anchor="start" fill="#222" >워드라인 위 SiN 캡</text>
+<rect x="440" y="50" width="400" height="370" rx="0" fill="#dcebf7" stroke="none" stroke-width="1" />
+<rect x="440" y="340" width="400" height="80" rx="0" fill="#e9e4da" stroke="none" stroke-width="1" />
+<rect x="480" y="340" width="150" height="45" rx="0" fill="#f6c9c0" stroke="none" stroke-width="1" />
+<text x="555" y="374" font-size="11.5" text-anchor="middle" fill="#222" >활성 영역 N+</text>
+<rect x="505" y="75" width="100" height="35" rx="0" fill="#8892a0" stroke="none" stroke-width="1" />
+<text x="555" y="97" font-size="11.5" text-anchor="middle" fill="#fff" >금속(W/TiN)</text>
+<rect x="505" y="110" width="100" height="20" rx="0" fill="#6fa8a0" stroke="none" stroke-width="1" />
+<rect x="505" y="130" width="100" height="202" rx="0" fill="#f0a04b" stroke="none" stroke-width="1" />
+<rect x="505" y="332" width="100" height="8" rx="0" fill="#c62828" stroke="none" stroke-width="1" />
+<ellipse cx="555" cy="230" rx="7" ry="48" fill="#fff" stroke="#a85f10"/>
+<polyline points="505.0,160.0 545.0,150.0" fill="none" stroke="#a85f10" stroke-width="1"/>
+<polyline points="605.0,175.0 568.0,190.0" fill="none" stroke="#a85f10" stroke-width="1"/>
+<polyline points="505.0,300.0 543.0,282.0" fill="none" stroke="#a85f10" stroke-width="1"/>
+<polyline points="605.0,295.0 566.0,280.0" fill="none" stroke="#a85f10" stroke-width="1"/>
+<polyline points="638.0,82.0 622.0,82.0 610.0,120.0" fill="none" stroke="#c62828" stroke-width="1.3" marker-end="url(#r)"/>
+<circle cx="650" cy="82" r="10" fill="#c62828"/>
+<text x="650" y="86" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold" >4</text>
+<text x="666" y="83" font-size="12" text-anchor="start" fill="#222" font-weight="bold" >실리사이드 불량</text>
+<text x="666" y="100" font-size="11" text-anchor="start" fill="#222" >미형성·응집, 폴리와의 계면 저항↑</text>
+<polyline points="638.0,162.0 622.0,162.0 563.0,230.0" fill="none" stroke="#c62828" stroke-width="1.3" marker-end="url(#r)"/>
+<circle cx="650" cy="162" r="10" fill="#c62828"/>
+<text x="650" y="166" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold" >3</text>
+<text x="666" y="163" font-size="12" text-anchor="start" fill="#222" font-weight="bold" >심(seam)·보이드</text>
+<text x="666" y="180" font-size="11" text-anchor="start" fill="#222" >전류가 흐를 단면적↓</text>
+<polyline points="638.0,242.0 622.0,242.0 590.0,290.0" fill="none" stroke="#c62828" stroke-width="1.3" marker-end="url(#r)"/>
+<circle cx="650" cy="242" r="10" fill="#c62828"/>
+<text x="650" y="246" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold" >2</text>
+<text x="666" y="243" font-size="12" text-anchor="start" fill="#222" font-weight="bold" >폴리 Si 도핑 부족</text>
+<text x="666" y="260" font-size="11" text-anchor="start" fill="#222" >플러그 저항↑, 계면 장벽 폭↑</text>
+<polyline points="638.0,322.0 622.0,322.0 610.0,336.0" fill="none" stroke="#c62828" stroke-width="1.3" marker-end="url(#r)"/>
+<circle cx="650" cy="322" r="10" fill="#c62828"/>
+<text x="650" y="326" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold" >1</text>
+<text x="666" y="323" font-size="12" text-anchor="start" fill="#222" font-weight="bold" >바닥 자연 산화막·잔류물</text>
+<text x="666" y="340" font-size="11" text-anchor="start" fill="#222" >얇은 절연막을 터널링해야 한다</text>
+<rect x="440" y="50" width="400" height="370" rx="0" fill="none" stroke="#999" stroke-width="1" />
+<text x="640" y="449" font-size="12" text-anchor="middle" fill="#222" >①~④는 직렬이라 가장 나쁜 하나가 전체를 정한다</text>
+</svg>
