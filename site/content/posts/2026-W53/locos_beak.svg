@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg2" height="325.92" width="485" version="1.0">
+
+ <defs id="defs4">
+
+  <marker id="DotM" refY="0" refX="0" orient="auto">
+
+   <path id="path3395" style="marker-start:none;marker-end:none;" d="M-2.5-1c0,2.76-2.24,5-5,5s-5-2.24-5-5,2.24-5,5-5,5,2.24,5,5z" fill-rule="evenodd" transform="matrix(0.4,0,0,0.4,2.96,0.4)" stroke="#000" stroke-width="1pt"/>
+
+  </marker>
+
+ </defs>
+
+ <metadata id="metadata7">
+
+  <rdf:RDF>
+
+   <cc:Work rdf:about="">
+
+    <dc:format>image/svg+xml</dc:format>
+
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+
+    <dc:title/>
+
+   </cc:Work>
+
+  </rdf:RDF>
+
+ </metadata>
+
+ <g id="layer2" transform="translate(0,0.9177011)">
+
+  <g id="g2406">
+
+   <path id="rect2491" d="M0,194.12v130.88h485v-130.88h-485z" fill="#5ca199" fill-rule="nonzero"/>
+
+   <path id="rect3263" fill-rule="nonzero" fill="#aad400" d="M0,83.25v237.75c176.79,0.4,177.21-52.31,257.78-89.56,54.32-25.11,112.69-34.62,227.22-33.47v-9.66c-167.4-0.68-183.21-22.95-238.38-43.93-29.15-17.38-47.84-29.28-90.96-47.736-30.38-13.001-79.006-13.394-155.66-13.394z"/>
+
+   <path id="path3297" fill-rule="evenodd" fill="#a02c2c" d="m185.16,52.719-21,47.594,7.7812,4.5c127.4,73.556,162.07,84.719,304.34,84.719h8.7188v-48h-8.7188c-141.42,0-156.41-11.029-283.34-84.312z"/>
+
+   <switch style="writing-mode:lr-tb;text-anchor:middle;text-align:center;"><text id="text3301-zh" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-stretch="normal" font-variant="normal" y="277.67456" x="305.59723" font-weight="normal" font-style="normal" fill="#000000" systemLanguage="zh"><tspan id="tspan3303-zh" y="277.67456" x="305.59723">硅</tspan></text><text id="text3301" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-stretch="normal" font-variant="normal" y="277.67456" x="305.59723" font-weight="normal" font-style="normal" fill="#000000"><tspan id="tspan3303" y="277.67456" x="305.59723">Silicium</tspan></text></switch>
+
+   <switch style="writing-mode:lr-tb;text-anchor:middle;text-align:center;"><text id="text3305-zh" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-stretch="normal" font-variant="normal" y="184.14513" x="78.012764" font-weight="normal" font-style="normal" fill="#000000" systemLanguage="zh"><tspan id="tspan3307-zh" y="184.14513" x="78.012764">二氧化硅</tspan><tspan id="tspan3309-zh" y="204.14513" x="78.012764">（场氧化）</tspan></text><text id="text3305" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-stretch="normal" font-variant="normal" y="184.14513" x="78.012764" font-weight="normal" font-style="normal" fill="#000000"><tspan id="tspan3307" y="184.14513" x="78.012764">Siliciumdioxid</tspan><tspan id="tspan3309" y="204.14513" x="78.012764">(Feldoxid)</tspan></text></switch>
+
+   <switch style="writing-mode:lr-tb;text-anchor:middle;text-align:center;"><text id="text3311-zh" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-style="normal" font-stretch="normal" line-height="125%" font-variant="normal" y="222.61792" x="423.84412" font-weight="normal" fill="#000000" systemLanguage="zh"><tspan id="tspan3313-zh" y="222.61792" x="423.84412">二氧化硅</tspan><tspan id="tspan3315-zh" y="242.61792" x="423.84412">（衬垫氧化）</tspan></text><text id="text3311" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-style="normal" font-stretch="normal" line-height="125%" font-variant="normal" y="222.61792" x="423.84412" font-weight="normal" fill="#000000"><tspan id="tspan3313" y="222.61792" x="423.84412">Siliciumdioxid</tspan><tspan id="tspan3315" y="242.61792" x="423.84412">(Pad-Oxid)</tspan></text></switch>
+
+   <path id="path3317" stroke-linejoin="miter" style="marker-end:url(#DotM);" d="M427.12,206.21l5.03-12.16" stroke="#000" stroke-linecap="butt" stroke-miterlimit="4" stroke-dasharray="none" stroke-width="2" fill="none"/>
+
+   <switch style="writing-mode:lr-tb;text-anchor:middle;text-align:center;"><text id="text3319-zh" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-style="normal" font-stretch="normal" line-height="125%" font-variant="normal" y="85.791489" x="323.80035" font-weight="normal" fill="#000000" systemLanguage="zh"><tspan id="tspan3321-zh" y="85.791489" x="323.80035">氮化硅</tspan><tspan id="tspan3323-zh" y="105.79149" x="323.80035">掩膜</tspan></text><text id="text3319" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" font-family="DejaVu Sans" xml:space="preserve" font-size="16px" font-style="normal" font-stretch="normal" line-height="125%" font-variant="normal" y="85.791489" x="323.80035" font-weight="normal" fill="#000000"><tspan id="tspan3321" y="85.791489" x="323.80035">Siliciumnitrid</tspan><tspan id="tspan3323" y="105.79149" x="323.80035">(Maske)</tspan></text></switch>
+
+   <path id="path3325" stroke-linejoin="miter" style="marker-end:url(#DotM);" d="m311.66,113.76-36.159,35.721" stroke="#000" stroke-linecap="butt" stroke-miterlimit="4" stroke-dasharray="none" stroke-width="2" fill="none"/>
+
+   <switch style="writing-mode:lr-tb;text-anchor:middle;text-align:center;"><text id="text4628-zh" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="12px" font-stretch="normal" font-variant="normal" y="192.02588" x="251.1638" font-weight="normal" font-style="normal" fill="#000000" systemLanguage="zh"><tspan id="tspan4630-zh" y="192.02588" x="251.1638">鸟喙</tspan><tspan id="tspan4632-zh" y="207.02588" x="251.1638">（英语：</tspan><tspan id="tspan4634-zh" font-style="italic">bird’s beak</tspan><tspan id="tspan46341-zh">）</tspan></text><text id="text4628" style="writing-mode:lr-tb;text-anchor:middle;text-align:center;" line-height="125%" font-family="DejaVu Sans" xml:space="preserve" font-size="12px" font-stretch="normal" font-variant="normal" y="192.02588" x="251.1638" font-weight="normal" font-style="normal" fill="#000000"><tspan id="tspan4630" y="192.02588" x="251.1638">Vogelschnabel</tspan><tspan id="tspan4632" y="207.02588" x="251.1638">(engl. </tspan><tspan id="tspan4634" font-style="italic">bird’s beak</tspan><tspan id="tspan46341">)</tspan></text></switch>
+
+   <path id="path4638" stroke-linejoin="miter" d="M160.03-0.4177v324.14" stroke-dashoffset="0" stroke="#000" stroke-linecap="butt" stroke-miterlimit="4" stroke-dasharray="1, 4" stroke-width="1" fill="none"/>
+
+   <path id="path4640" stroke-linejoin="miter" d="M398.03,248.07v75.65m0-324.14v205.28" stroke-dashoffset="0" stroke="#000" stroke-linecap="butt" stroke-miterlimit="4" stroke-dasharray="1, 3" stroke-width="1" fill="none"/>
+
+  </g>
+
+ </g>
+
+</svg>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2816"
+   version="1.1"
+   inkscape:version="0.47 r22583"
+   width="500"
+   height="450"
+   sodipodi:docname="Optical proximity correction DE.svg">
+  <metadata
+     id="metadata2822">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs2820">
+    <filter
+       inkscape:collect="always"
+       id="filter3686"
+       x="-0.13611498"
+       width="1.27223"
+       y="-0.12812652"
+       height="1.256253"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="7.3728949"
+         id="feGaussianBlur3688" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       id="filter3690"
+       x="-0.13732257"
+       width="1.2746452"
+       y="-0.12707463"
+       height="1.2541493"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="7.095"
+         id="feGaussianBlur3692" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1400"
+     inkscape:window-height="964"
+     id="namedview2818"
+     showgrid="false"
+     inkscape:zoom="1.5955556"
+     inkscape:cx="250"
+     inkscape:cy="223.02783"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="vector"
+     transform="translate(0,-168)">
+    <path
+       style="fill:#0000ff;fill-opacity:1;stroke:none"
+       d="m 141,233 0,115 0,25 25,0 105,0 0,-25 -105,0 0,-115 -25,0 z"
+       id="rect2832" />
+    <path
+       id="path2839"
+       d="m 141,407 0,115 0,25 25,0 105,0 0,-25 -105,0 0,-115 -25,0 z"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <path
+       style="fill:#0000ff;fill-opacity:1;stroke:none;filter:url(#filter3686)"
+       d="m 66.641598,253.08021 c 3.814216,6.20976 0.820348,15.38616 0.78851,36.95121 -0.03703,25.08122 -2.186676,58.37712 -5.312337,94.83827 42.341259,-11.35292 83.132139,-6.38445 123.684209,0 l 0,-25 c -35.21416,3.96478 -59.0027,0.26201 -93.326209,-7.68434 -6.354087,-29.05393 -8.265591,-47.94409 -7.60899,-73.92394 0.208905,-8.26578 -2.036526,-16.60989 -1.368072,-25.1812 l -16.857111,0 z"
+       id="path3613"
+       sodipodi:nodetypes="csccccscc"
+       transform="matrix(0.95,0,0,0.95,81.64115,182.42728)" />
+    <path
+       style="fill:#008000;fill-opacity:1;stroke:none"
+       d="m 318.5,220.5 0,12.5 12.5,0 0,-12.5 -12.5,0 z m 12.5,12.5 0,140 130,0 0,-25 -99,0 0,6.5 -12.5,0 0,-12.5 6.5,0 0,-109 -25,0 z m 25,0 12.5,0 0,-12.5 -12.5,0 0,12.5 z m 105,115 12.5,0 0,-12.5 -12.5,0 0,12.5 z m 0,25 0,12.5 12.5,0 0,-12.5 -12.5,0 z m -130,0 -12.5,0 0,12.5 12.5,0 0,-12.5 z"
+       id="path3654" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       d="m 331,407 0,115 0,25 25,0 105,0 0,-25 -105,0 0,-115 -25,0 z"
+       id="path3656" />
+    <path
+       id="path3660"
+       d="m 335,411 0,111 0,23 21,0 103,0 0,-21 -105,0 0,-113 -19,0 z"
+       style="fill:#008000;fill-opacity:1;stroke:none;filter:url(#filter3690)"
+       sodipodi:nodetypes="ccccccccc" />
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="197.61281"
+       y="200.45605"
+       id="text3702"><tspan
+         sodipodi:role="line"
+         id="tspan3704"
+         x="197.61281"
+         y="200.45605">ohne OPC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="401.27576"
+       y="200.45605"
+       id="text3706"><tspan
+         sodipodi:role="line"
+         id="tspan3708"
+         x="401.27576"
+         y="200.45605">mit OPC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="60.657379"
+       y="286.44849"
+       id="text3710"><tspan
+         sodipodi:role="line"
+         id="tspan3712"
+         x="60.657379"
+         y="286.44849">Masken-</tspan><tspan
+         sodipodi:role="line"
+         x="60.657379"
+         y="311.44849"
+         id="tspan3714">layout</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="58.075211"
+       y="465.95825"
+       id="text3716"><tspan
+         sodipodi:role="line"
+         id="tspan3718"
+         x="58.075211"
+         y="465.95825">Abbildung</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="421.94055"
+       y="257.87616"
+       id="text3739"><tspan
+         sodipodi:role="line"
+         id="tspan3741"
+         x="421.94055"
+         y="257.87616">Serife</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 386.87625,243.85044 -22.2074,-14.02572"
+       id="path3743" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 442.39474,265.47344 22.2074,74.21946"
+       id="path3745" />
+    <text
+       id="text3747"
+       y="447.57312"
+       x="236.0997"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       xml:space="preserve"><tspan
+         y="447.57312"
+         x="236.0997"
+         id="tspan3749"
+         sodipodi:role="line">Ecken-</tspan><tspan
+         y="472.57312"
+         x="236.0997"
+         sodipodi:role="line"
+         id="tspan3753">verundung</tspan></text>
+    <path
+       id="path3751"
+       d="m 203.37301,479.66398 -26.88264,29.80466"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:DejaVu Sans;-inkscape-font-specification:DejaVu Sans"
+       x="186.42526"
+       y="583.73956"
+       id="text3755"><tspan
+         sodipodi:role="line"
+         id="tspan3757"
+         x="186.42526"
+         y="583.73956">Linien-</tspan><tspan
+         sodipodi:role="line"
+         x="186.42526"
+         y="608.73956"
+         id="tspan3759">verkürzung</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 264.73556,546.28617 -26.88264,29.80466"
+       id="path3761" />
+  </g>
+</svg>

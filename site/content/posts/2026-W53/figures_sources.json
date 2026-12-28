@@ -1,0 +1,8 @@
+{
+ "glass_core.svg": {"source": "직접 작성", "based_on": ["https://www.sammobile.com/news/samsung-electro-mechanics-ai-chips-glass-substrates-pass-test/", "https://www.thelec.kr/news/articleView.html?idxno=67301"], "license": "직접 작성", "note": "기사 사진·그래픽은 쓰지 않음. 공정 순서는 일반 흐름"},
+ "mml_ilt.svg": {"source": "직접 작성", "based_on": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/", "license": "직접 작성", "note": "기고 그림은 쓰지 않음. 윤곽선은 가상 예시"},
+ "oxidation_stress.svg": {"source": "직접 작성", "based_on": "https://arxiv.org/abs/2612.40772v1", "license": "직접 작성", "note": "논문이 arXiv 비독점 라이선스라 원본 그림은 쓰지 않고 내용을 단순화"},
+ "opc.svg": {"title": "File:Optical proximity correction DE.svg", "artist": "Cepheiden", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "page": "https://commons.wikimedia.org/wiki/File:Optical_proximity_correction_DE.svg", "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Optical_proximity_correction_DE.svg", "note": "수정 없음"},
+ "locos_beak.svg": {"title": "File:LOCOS birds beak DE.svg", "artist": "Cepheiden", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:LOCOS_birds_beak_DE.svg", "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/LOCOS_birds_beak_DE.svg", "note": "수정 없음"},
+ "tags.svg": {"source": "직접 작성 (collector/week_input.py 자동 생성)", "license": "직접 작성"}
+}

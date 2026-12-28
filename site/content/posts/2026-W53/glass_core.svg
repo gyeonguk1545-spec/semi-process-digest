@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="432" viewBox="0 0 860 432" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect width="860" height="432" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker></defs>
+<text x="20" y="30" font-size="17" fill="#222" text-anchor="start" font-weight="bold">유리 코어 기판 — 단면과 만드는 순서</text>
+<text x="20" y="60" font-size="14" fill="#222" text-anchor="start" font-weight="bold">(a) 패키지 단면</text>
+<rect x="150" y="78" width="130" height="34" fill="#dbe9f6" stroke="#2b4a6b" />
+<text x="215" y="100" font-size="12.5" fill="#222" text-anchor="middle">AI 칩</text>
+<rect x="310" y="78" width="70" height="34" fill="#e4efe5" stroke="#3c6b42" />
+<text x="345" y="100" font-size="12.5" fill="#222" text-anchor="middle">HBM</text>
+<circle cx="160" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="184" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="208" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="232" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="256" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="328" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="352" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<circle cx="376" cy="119" r="6" fill="#b9bec6" stroke="#666"/>
+<rect x="80" y="126" width="380" height="40" fill="#fdf0d0" stroke="#8a6b08" />
+<rect x="92" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="154" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="216" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="278" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="340" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="402" y="135" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="92" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="154" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="216" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="278" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="340" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="402" y="151" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="80" y="226" width="380" height="40" fill="#fdf0d0" stroke="#8a6b08" />
+<rect x="92" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="154" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="216" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="278" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="340" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="402" y="235" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="92" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="154" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="216" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="278" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="340" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="402" y="251" width="46" height="5" fill="#c8752d" stroke="none" />
+<rect x="80" y="166" width="380" height="60" fill="#d8f0f2" stroke="#2a7f8a" />
+<rect x="116" y="166" width="14" height="60" fill="#c8752d" stroke="#8a4b08" />
+<rect x="182" y="166" width="14" height="60" fill="#c8752d" stroke="#8a4b08" />
+<rect x="248" y="166" width="14" height="60" fill="#c8752d" stroke="#8a4b08" />
+<rect x="314" y="166" width="14" height="60" fill="#c8752d" stroke="#8a4b08" />
+<rect x="380" y="166" width="14" height="60" fill="#c8752d" stroke="#8a4b08" />
+<circle cx="110" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="163" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="216" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="269" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="322" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="375" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<circle cx="428" cy="276" r="9" fill="#b9bec6" stroke="#666"/>
+<path d="M462,146 H496" stroke="#8a6b08" stroke-width="1.2" fill="none" />
+<text x="502" y="150" font-size="12.5" fill="#8a6b08" text-anchor="start">빌드업층: ABF 절연막 + 구리 배선</text>
+<path d="M462,196 H496" stroke="#2a7f8a" stroke-width="1.2" fill="none" />
+<text x="502" y="200" font-size="12.5" fill="#2a7f8a" text-anchor="start">유리 코어</text>
+<path d="M462,246 H496" stroke="#8a6b08" stroke-width="1.2" fill="none" />
+<text x="502" y="250" font-size="12.5" fill="#8a6b08" text-anchor="start">빌드업층 (아래쪽에도 대칭으로)</text>
+<path d="M328,205 L328,214 H496" stroke="#8a4b08" stroke-width="1.2" fill="none" />
+<text x="502" y="218" font-size="12.5" fill="#8a4b08" text-anchor="start">TGV: 유리를 관통하는 구리 전극</text>
+<path d="M80,166 l-14,-10 M80,226 l-14,10" stroke="#c22f2f" stroke-width="2" fill="none" />
+<text x="16" y="192" font-size="12" fill="#c22f2f" text-anchor="start">가장자리</text>
+<text x="16" y="208" font-size="12" fill="#c22f2f" text-anchor="start">균열 위험</text>
+<text x="20" y="322" font-size="14" fill="#222" text-anchor="start" font-weight="bold">(b) 일반적인 공정 순서</text>
+<rect x="20" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="80" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">레이저 조사</text>
+<text x="80" y="381" font-size="11" fill="#555" text-anchor="middle">구멍 낼 자리를 변질</text>
+<path d="M141,366 H157" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="160" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="220" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">습식 식각</text>
+<text x="220" y="381" font-size="11" fill="#555" text-anchor="middle">변질부를 녹여 관통</text>
+<path d="M281,366 H297" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="300" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="360" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">시드층 + 도금</text>
+<text x="360" y="381" font-size="11" fill="#555" text-anchor="middle">구멍을 구리로 채움</text>
+<path d="M421,366 H437" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="440" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="500" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">CMP</text>
+<text x="500" y="381" font-size="11" fill="#555" text-anchor="middle">넘친 구리 제거</text>
+<path d="M561,366 H577" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="580" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="640" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">빌드업 배선</text>
+<text x="640" y="381" font-size="11" fill="#555" text-anchor="middle">ABF·구리 반복 적층</text>
+<path d="M701,366 H717" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="720" y="338" width="120" height="56" fill="#f5f7fa" stroke="#2b6cb0" rx="6"/>
+<text x="780" y="361" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">절단 · 검사</text>
+<text x="780" y="381" font-size="11" fill="#555" text-anchor="middle">미세 균열 확인</text>
+<text x="20" y="418" font-size="11.5" fill="#666" text-anchor="start">층 두께와 전극 간격은 실제 비율이 아니다. 공정 순서는 회사마다 다를 수 있다.</text>
+</svg>
