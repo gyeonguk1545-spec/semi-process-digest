@@ -1,0 +1,20 @@
+{
+ "implanter.svg": {
+  "title": "File:Ion implanter schematic.svg",
+  "artist": "Kjerish",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ion_implanter_schematic.svg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ion_implanter_schematic.svg",
+  "desc": "Schematic of a mass-separating ion implantation setup. Used unmodified."
+ },
+ "implanter_photo.jpg": {
+  "title": "File:Ion implantation machine at LAAS 0521.jpg",
+  "artist": "Guillaume Paumier (user:guillom)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ion_implantation_machine_at_LAAS_0521.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_implantation_machine_at_LAAS_0521.jpg",
+  "desc": "Ion implantation machine front end at LAAS-CNRS, Toulouse. Resized to 960 px wide."
+ }
+}
